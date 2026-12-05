@@ -18,7 +18,7 @@ Wallpaper Artists:
 - Homestuck
 - Niklink (edits for wiki)
 Commentary: |-
-    <i>Andrew Hussie:</i> ([MSPA news post](https://web.archive.org/web/20090812050554/http://www.mspaintadventures.com:80/?game=autosave&s=6&p=002343), excerpt)
+    <i>Andrew Hussie:</i> ([MSPA news post](https://web.archive.org/web/20090812050554/http://www.mspaintadventures.com:80/?game=autosave&s=6&p=002343))
 
     Homestuck songs are finally available for download!
 
@@ -28,7 +28,7 @@ Commentary: |-
 
     edit: also thanks a bunch to [[artist:cindy-dominguez|Cindy]] for helping me set all this up!
 
-    <i>Homestuck:</i> ([Bandcamp about blurb](https://web.archive.org/web/20090815120135/https://homestuck.bandcamp.com/album/homestuck-vol-1))
+    @@ [Bandcamp about blurb](https://web.archive.org/web/20090815120135/https://homestuck.bandcamp.com/album/homestuck-vol-1)
 
     \> Purchase entire album and see what happens.
 
@@ -36,7 +36,7 @@ Commentary: |-
 
     Today is truly your lucky day!
 
-    <i>Homestuck:</i> ([Bandcamp credits blurb](https://web.archive.org/web/20090815120135/https://homestuck.bandcamp.com/album/homestuck-vol-1))
+    @@ [Bandcamp credits blurb](https://web.archive.org/web/20090815120135/https://homestuck.bandcamp.com/album/homestuck-vol-1)
 
     Album tracks by:<br>
     [[artist:curt-blakeslee]]<br>
@@ -48,11 +48,9 @@ Commentary: |-
     [[artist:gabriel-nezovic|Gabe Nezovic]]<br>
     [[artist:kevin-regamey]]
 
-    <i>Homestuck:</i> ([whatpumpkin.com side blurb](https://web.archive.org/web/20100615225737/http://www.whatpumpkin.com/))
+    @@ [whatpumpkin.com side blurb](https://web.archive.org/web/20100615225737/http://www.whatpumpkin.com/)
 
     The first official Homestuck album, which includes the music of [[flash-act:a1|Act 1]] though early [[flash-act:a2|Act 2]]. This is the album that started it all.
----
-Section: Main album
 ---
 Track: Showtime (Piano Refrain)
 Additional Names:
@@ -62,28 +60,31 @@ Bandcamp Track ID: 2262044458
 Bandcamp Artwork ID: a2928401236
 Artists:
 - Kevin Regamey
-Art Tags:
-- John
-- John's home
-- Standing Piano
-Cover Art File Extension: gif
+Track Artwork:
+- File Extension: gif
+  Origin Details: >-
+    From [[flash:77]]
+  Tags:
+  - John
+  - John's home
+  - Standing Piano
 Duration: 2:20
 URLs:
-- https://homestuck.bandcamp.com/track/showtime-piano-refrain-3
-- https://youtu.be/U5ggzIxfGDs
+- https://homestuck.bandcamp.com/track/showtime-piano-refrain-2
+- https://www.youtube.com/watch?v=U5ggzIxfGDs
 Referenced Tracks:
 - Showtime (Original Mix)
 Sheet Music Files:
-- Title: Sheet music by afterthought
-  Files:
-  - 'Showtime (Piano Refrain) - afterthought.pdf'
+- Title: Sheet music
+  Artists: [Kevin Regamey]
+  Files: [Showtime (Piano Refrain) - afterthought.pdf]
 MIDI Project Files:
-- Title: MIDI by joethejrpgmaniac
-  Files:
-  - 'Showtime (Piano Refrain) - joetherpgmaniac.mid'
-- Title: MIDI by lugiaa
-  Files:
-  - 'Showtime (Piano Refrain) - lugiaa.mid'
+- Title: MIDI
+  Artists: [joethejrpgmaniac]
+  Files: [Showtime (Piano Refrain) - joetherpgmaniac.mid]
+- Title: MIDI
+  Artists: [lugiaa]
+  Files: [Showtime (Piano Refrain) - lugiaa.mid]
 Commentary: |-
     <i>Kevin Regamey:</i> (via [[media:misc/commentary-collection.txt|early commentary collection]])
 
@@ -98,30 +99,33 @@ Bandcamp Track ID: 3756188055
 Bandcamp Artwork ID: a2067313438
 Artists:
 - Mark J. Hadley
-Art Tags:
-- Harlequinsprite
-Cover Art File Extension: gif
+Track Artwork:
+- File Extension: gif
+  Origin Details: >-
+    From [[flash:186]] (page 186)
+  Tags:
+  - Harlequinsprite
 Duration: 1:43
 URLs:
-- https://homestuck.bandcamp.com/track/harlequin-3
-- https://youtu.be/Y6LcnuowRc0
+- https://homestuck.bandcamp.com/track/harlequin-2
+- https://www.youtube.com/watch?v=Y6LcnuowRc0
 Sheet Music Files:
-- Title: Piano score by Mark J. Hadley (original composer)
-  Files:
-  - 'Harlequin - Mark J. Hadley (piano score).pdf'
-- Title: Sheet music by Tsuwami
-  Files:
-  - 'Harlequin - Tsuwami.pdf'
+- Title: Piano score
+  Artists: [Mark J. Hadley]
+  Files: [Harlequin - Mark J. Hadley (piano score).pdf]
+- Title: Sheet music
+  Artists: [Tsuwami]
+  Files: [Harlequin - Tsuwami.pdf]
 MIDI Project Files:
-- Title: MIDI by IronInvoker47
-  Files:
-  - 'Harlequin - IronInvoker47.mid'
-- Title: MIDI by Unknown (piano)
-  Files:
-  - 'Harlequin - Unknown (piano).mid'
-- Title: Dn-FamiTracker project file by Maukustus
-  Files:
-  - 'Harlequin - Maukustus.dnm'
+- Title: MIDI
+  Artists: [IronInvoker47]
+  Files: [Harlequin - IronInvoker47.mid]
+- Title: MIDI (piano)
+  Artists: [Unknown Artist]
+  Files: [Harlequin - Unknown (piano).mid]
+- Title: Dn-FamiTracker project
+  Artists: [Maukustus]
+  Files: [Harlequin - Maukustus.dnm]
 Commentary: |-
     <i>Mark J. Hadley:</i> (via [[media:misc/commentary-collection.txt|early commentary collection]])
 
@@ -135,23 +139,27 @@ Bandcamp Track ID: 2219548866
 Bandcamp Artwork ID: a3851231837
 Artists:
 - Malcolm Brown
-Art Tags:
-- Dad
-Cover Art File Extension: gif
+Track Artwork:
+- File Extension: gif
+  Origin Details: >-
+    From [[flash:90]]
+  Tags:
+  - Dad
+  - Cake
 Duration: 2:09
 MIDI Project Files:
-- Title: MIDI by IronInvoker47
-  Files:
-  - 'Showtime (Original Mix) - IronInvoker47.mid'
-- Title: MIDI by MrCheeze
-  Files:
-  - 'Showtime (Original Mix) - MrCheeze.mid'
-- Title: MIDI by Twix Stix (from Sburbmon)
-  Files:
-  - 'Showtime (Original Mix) - Twix Stix.mid'
+- Title: MIDI
+  Artists: [IronInvoker47]
+  Files: [Showtime (Original Mix) - IronInvoker47.mid]
+- Title: MIDI
+  Artists: [MrCheeze]
+  Files: [Showtime (Original Mix) - MrCheeze.mid]
+- Title: MIDI (from Sburbmon)
+  Artists: [Twix Stix]
+  Files: [Showtime (Original Mix) - Twix Stix.mid]
 URLs:
-- https://homestuck.bandcamp.com/track/showtime-original-mix-3
-- https://youtu.be/RKURlfskGsE
+- https://homestuck.bandcamp.com/track/showtime-original-mix-2
+- https://www.youtube.com/watch?v=RKURlfskGsE
 Commentary: |-
     <i>Malcolm Brown:</i> (via [[media:misc/commentary-collection.txt|early commentary collection]])
 
@@ -169,22 +177,25 @@ Bandcamp Artwork ID: a1323568535
 Artists:
 - Michael Guy Bowman
 Duration: 1:36
-Art Tags:
-- Gate
+Track Artwork:
+- Origin Details: >-
+    From [[flash:137]] (page 137)
+  Tags:
+  - Gate
 URLs:
-- https://youtu.be/DKmXadfEnog
+- https://www.youtube.com/watch?v=DKmXadfEnog
 Referenced Tracks:
 - Sburban Jungle
 Sampled Tracks:
 - Sburban Jungle
 Sheet Music Files:
-- Title: Sheet music by Gamehunter
-  Files:
-  - 'Sburban Jungle (Brief Mix) - Gamehunter.pdf'
+- Title: Sheet music
+  Artists: [Gamehunter]
+  Files: [Sburban Jungle (Brief Mix) - Gamehunter.pdf]
 MIDI Project Files:
-- Title: MIDI by Unknown
-  Files:
-  - 'Sburban Jungle (Brief Mix) - Unknown.mid'
+- Title: MIDI
+  Artists: [Unknown Artist]
+  Files: [Sburban Jungle (Brief Mix) - Unknown.mid]
 Commentary: |-
     <i>Michael Guy Bowman:</i> ([Music and Stuff](https://web.archive.org/web/20110326020456/http://www.iambowman.com/music.html))
 
@@ -195,23 +206,26 @@ Bandcamp Track ID: 2263998826
 Bandcamp Artwork ID: a1423086307
 Artists:
 - Andrew Huo
-Art Tags:
-- Rose
-- Rose's home
-- Violin
-Cover Art File Extension: gif
+Track Artwork:
+- File Extension: gif
+  Origin Details: >-
+    From [[flash:222]]
+  Tags:
+  - Rose
+  - Rose's home
+  - Violin
 Contributors:
 - Gabriel Nezovic (mastering)
 Duration: 1:34
 URLs:
-- https://homestuck.bandcamp.com/track/aggrieve-violin-refrain-3
-- https://youtu.be/h46wSFVeWAs
+- https://homestuck.bandcamp.com/track/aggrieve-violin-refrain-2
+- https://www.youtube.com/watch?v=h46wSFVeWAs
 Referenced Tracks:
 - Aggrieve
 Sheet Music Files:
-- Title: Sheet music by Danny Wolf
-  Files:
-  - 'Aggrieve (Violin Refrain) - Danny Wolf.pdf'
+- Title: Sheet music
+  Artists: [Danny Wolf]
+  Files: [Aggrieve (Violin Refrain) - Danny Wolf.pdf]
 Commentary: |-
     <i>Andrew Huo:</i> (via [[media:misc/commentary-collection.txt|early commentary collection]])
 
@@ -223,21 +237,25 @@ Bandcamp Artwork ID: a4230425287
 Duration: 0:38
 Artists:
 - Mark J. Hadley
-Art Tags:
-- Reckoning
-- 'Maple Valley, WA'
+Track Artwork:
+- Origin Details: >-
+    From [[flash:246]]
+  Tags:
+  - Reckoning
+  - John's home
+  - 'Maple Valley, WA'
 URLs:
-- https://homestuck.bandcamp.com/track/sburban-countdown-3
-- https://youtu.be/C3cvihYafCs
+- https://homestuck.bandcamp.com/track/sburban-countdown-2
+- https://www.youtube.com/watch?v=C3cvihYafCs
 Referenced Tracks:
 - Sburban Jungle
 MIDI Project Files:
-- Title: MIDI by IronInvoker47
-  Files:
-  - 'Sburban Countdown - IronInvoker47.mid'
-- Title: MIDI by Unknown
-  Files:
-  - 'Sburban Countdown - Unknown.mid'
+- Title: MIDI
+  Artists: [IronInvoker47]
+  Files: [Sburban Countdown - IronInvoker47.mid]
+- Title: MIDI
+  Artists: [Unknown Artist]
+  Files: [Sburban Countdown - Unknown.mid]
 Commentary: |-
     <i>Mark J. Hadley:</i> (via [[media:misc/commentary-collection.txt|early commentary collection]])
 
@@ -248,29 +266,32 @@ Bandcamp Track ID: 4027745731
 Bandcamp Artwork ID: a1817699328
 Artists:
 - Mark J. Hadley
-Art Tags:
-- Rose
-- Maplehoof
-- Knitting Needles
-Cover Art File Extension: gif
+Track Artwork:
+- File Extension: gif
+  Origin Details: >-
+    From [[flash:388]]
+  Tags:
+  - Rose
+  - Maplehoof
+  - Knitting Needles
 Duration: 2:32
 URLs:
-- https://homestuck.bandcamp.com/track/aggrieve-3
-- https://youtu.be/kgZNDUF64L4
+- https://homestuck.bandcamp.com/track/aggrieve-2
+- https://www.youtube.com/watch?v=kgZNDUF64L4
 Sheet Music Files:
-- Title: Sheet music by Gamehunter
-  Files:
-  - 'Aggrieve - Gamehunter.pdf'
+- Title: Sheet music
+  Artists: [Gamehunter]
+  Files: [Aggrieve - Gamehunter.pdf]
 MIDI Project Files:
-- Title: MIDI by IronInvoker47
-  Files:
-  - 'Aggrieve - IronInvoker47.mid'
-- Title: MIDI by Unknown
-  Files:
-  - 'Aggrieve - Unknown.mid'
-- Title: MIDI by Twix Stix (from Sburbmon)
-  Files:
-  - 'Aggrieve - Twix Stix.mid'
+- Title: MIDI
+  Artists: [IronInvoker47]
+  Files: [Aggrieve - IronInvoker47.mid]
+- Title: MIDI
+  Artists: [Unknown Artist]
+  Files: [Aggrieve - Unknown.mid]
+- Title: MIDI (from Sburbmon)
+  Artists: [Twix Stix]
+  Files: [Aggrieve - Twix Stix.mid]
 Commentary: |-
     <i>Mark J. Hadley:</i> (via [[media:misc/commentary-collection.txt|early commentary collection]])
 
@@ -285,88 +306,176 @@ Bandcamp Artwork ID: a3157557772
 Artists:
 - Buzinkai
 - Curt Blakeslee (fanfare)
-Art Tags:
-- Underlings
-- Rabbit
-- Rag of Souls
-Cover Art File Extension: gif
+Track Artwork:
+- File Extension: gif
+  Origin Details: >-
+    From [[flash:393]]
+  Tags:
+  - Underlings
+  - Rabbit
+  - Rag of Souls
+  - John's home
 Duration: 1:57
 URLs:
-- https://homestuck.bandcamp.com/track/showtime-imp-strife-mix-3
-- https://youtu.be/WQyRS_czmgc
+- https://homestuck.bandcamp.com/track/showtime-imp-strife-mix-2
+- https://www.youtube.com/watch?v=WQyRS_czmgc
 Referenced Tracks:
 - Showtime (Original Mix)
+- track:fanfare
 Sheet Music Files:
-- Title: Piano score by Resound
-  Files:
-  - 'Showtime (Imp Strife Mix) - Resound (piano score).pdf'
+- Title: Piano score
+  Artists: [Resound]
+  Files: [Showtime (Imp Strife Mix) - Resound (piano score).pdf]
 Commentary: |-
     <i>Buzinkai:</i> (via [[media:misc/commentary-collection.txt|early commentary collection]])
 
     I wrote this after listening to the original song for HOURS. I do believe this was what originally got me to send music to [[artist:andrew-hussie|Andrew Hussie]] in a fan-mail and got me writing music for the project. It came down to the thought, "I wonder what that would sound like if I re-wrote it in my software." However, as with most of my obsessions, I got well carried away with it.
+Referencing Sources: |-
+    <i>Erase, Quasar Nebula:</i> ([HSMusic Discord](https://discord.com/channels/749042497610842152/779895315750715422/1531415229433647155), 7/27/2027)
+
+    *[[artist:erase|Erase:]]*<br>
+    yknow im curious that the imp strife one is different did [[artist:curt-blakeslee|blakeslee]] make the original and [[artist:buzinkai|buzinkai]] add it to the end of the final mix of imp strife? cuz thats how it always sounded to me
+
+    *[[artist:quasar-nebula|Lan:]]*<br>
+    The fanfare is written by blakeslee and buzinkai wrote the combat theme. Honestly, I expect someone else in charge of preparing the album (cindy?) may have decided to put the two together as one track, for the purpose of the album.
+
+    Just since a six second fanfare doesn't really work as its own track.<br>
+    And they work together.
+
+    *Erase:*<br>
+    well what im saying is that if you listen the 2 are quite different<br>
+    and the one in the final vol. 1 release sounds more like buzinkai putting the fanfare there at the end rather than them just thowing it on
+
+    *Lan:*<br>
+    Yeah<br>
+    That is possible. Artists did extend their own tracks for the album.
+
+    *Erase:*<br>
+    obviously i have no proof of this other than assumtion but i figured id bring it up
+
+    <audio src="media/misc/archive/Fanfare.mp3">
+
+    *Lan:*<br>
+    like, I think this ONLY sounds different from the track in the album bc. it's Flash-compressed<br>
+    the arrangement & instrumentation sounds identical to me
+
+    > ... and the one in the final vol. 1 release sounds more like buzinkai putting the fanfare there at the end rather than them just thowing it on
+
+    so I'm not convinced it does stand out as more like Buzinkai doing something 'unique' with the track, rather than someone on album prep 'just throwing it on'
+
+    *Erase:*<br>
+    there are some changes for sure
+
+    <audio src="media/misc/fanfare/Untitled project - 2026-Jul-27_3.wav">
+
+    a few different notes in the melody and the strings and other backing sticks around for longer
+
+    also the final square echoes for a bit longer
+
+    i guess what makes me second guess curt blakeslee making the fanfare is the fact that it uses instruments that seem to be like buzinkai customs or at least arent built into pxtone like the strings for example which if my memory serves me correctly she recorded from one of her keyboards(??) i think she said that in the doctor explained vid
+
+    its just a bit odd cuz how would he have gotten ahold of those sounds you could say maybe buzinkai shared them with the other team members but idk we have no proof of that and this is the only time that these weird custom buzinkai sounds are used in anything not officially by her in hs
+
+    *Lan:*<br>
+    Thaaaanks, I certainly can’t deny that reasoning
+
+    Do you think it is reasonable that Buzinkai ported Blakeslee’s fanfare into her pxtone proj for the album, i.e. that yeah Blakeslee composed Fanfare, but we only hear Blakeslee’s (original) version in the flash; the version in the album is programmed & arranged by Buzinkai?
+
+    *Erase:*<br>
+    that is fairly likely<br>
+    i dont think the credit for curt would come out of nowhere
+
+    *Lan:*<br>
+    Here are the credits (likely) as originally written
+
+    <img width="340" src="media/misc/fanfare/old-credits.png">
+
+    This predates Vol. 1 ofc.<br>
+    (the credits were updated to align with the bandcamp/albums later, iirc 2011)
+
+    Fanfare itself has no involvement outside Blakeslee<br>
+    Thus the “arrangement” was originally in terms of Showtime-original-mix only.
+
+    It is IMO most likely the credit was carried over directly to Imp Strife Mix on the album, and so “arrangement” there is *not* an acknowledgement of new work from Buzinkai for the album i.e. in arranging Fanfare as heard at the end.
+
+    That doesn’t at all rule out that Buzinkai is responsible there, just I don’t think the “arrangement” credit on Bandcamp is at all related.
+
+    That is also definitive that Blakeslee wrote Fanfare, almost certainly as we hear it in the flash
+
+    But you identify differences that I can’t hear ON MY PHONE <img src="media/misc/tangup.png" width="18" height="18"> <img src="media/misc/tangup.png" width="18" height="18"> <img src="media/misc/tangup.png" width="18" height="18"> <img src="media/misc/tangup.png" width="18" height="18"> and some of those differences, i.e. strings instrumentation, seem like Buzinkai fingerprint
+
+    And that is pretty clear grounds for listing Fanfare as expressly referenced, as opposed to sampled, in Imp Strife Mix.
 ---
 Track: Nannaquin
 Bandcamp Track ID: 3935873528
 Bandcamp Artwork ID: a0663495851
 Artists:
 - Mark J. Hadley
-Art Tags:
-- Nannasprite
-- John's nanna
+Track Artwork:
+- Origin Details: >-
+    From [[flash:418]]
+  Tags:
+  - Nannasprite
 Duration: 1:24
 URLs:
-- https://homestuck.bandcamp.com/track/nannaquin-3
-- https://youtu.be/Pf5YpbDgCSU
+- https://homestuck.bandcamp.com/track/nannaquin-2
+- https://www.youtube.com/watch?v=Pf5YpbDgCSU
 Referenced Tracks:
 - Harlequin
 MIDI Project Files:
-- Title: MIDI by IronInvoker47
-  Files:
-  - 'Nannaquin - IronInvoker47.mid'
+- Title: MIDI
+  Artists: [IronInvoker47]
+  Files: [Nannaquin - IronInvoker47.mid]
 Commentary: |-
     <i>Mark J. Hadley:</i> (via [[media:misc/commentary-collection.txt|early commentary collection]])
 
-    A [[track:harlequin|"Harlequin"]] remix obviously. In order to give it an old-timey feel, I used sounds of a saloon piano and a muted trumpet. Once it was done, I ran it through a filter to make it sound... less good (pitch warping and reducing the bass) and added a loop of some vinyl pops and cracks. For the soundtrack version, I added the needle coming down onto the record at the beginning, and then I thought it would be fun to end it by having the record skip before the needle is pulled off the record. Needless to say, this was fun to make.
+    A [["Harlequin"]] remix obviously. In order to give it an old-timey feel, I used sounds of a saloon piano and a muted trumpet. Once it was done, I ran it through a filter to make it sound... less good (pitch warping and reducing the bass) and added a loop of some vinyl pops and cracks. For the soundtrack version, I added the needle coming down onto the record at the beginning, and then I thought it would be fun to end it by having the record skip before the needle is pulled off the record. Needless to say, this was fun to make.
 ---
 Track: Skies of Skaia
 Bandcamp Track ID: 2603977158
 Bandcamp Artwork ID: a3958106753
 Artists:
 - Mark J. Hadley
-Art Tags:
-- Skaia
+Track Artwork:
+- Origin Details: >-
+    From [[flash:422]]
+  Tags:
+  - Skaia
 Duration: 2:45
 URLs:
-- https://homestuck.bandcamp.com/track/skies-of-skaia-3
-- https://youtu.be/vwzfyi4OdkU
+- https://homestuck.bandcamp.com/track/skies-of-skaia-2
+- https://www.youtube.com/watch?v=vwzfyi4OdkU
 Sheet Music Files:
-- Title: Piano score by Resound
-  Files:
-  - 'Skies of Skaia - Resound (piano score).pdf'
+- Title: Piano score
+  Artists: [Resound]
+  Files: [Skies of Skaia - Resound (piano score).pdf]
 MIDI Project Files:
-- Title: MIDI by Unknown
-  Files:
-  - 'Skies of Skaia - Unknown.mid'
-- Title: MIDI by Twix Stix (from Sburbmon)
-  Files:
-  - 'Skies of Skaia - Twix Stix.mid'
+- Title: MIDI
+  Artists: [Unknown Artist]
+  Files: [Skies of Skaia - Unknown.mid]
+- Title: MIDI (from Sburbmon)
+  Artists: [Twix Stix]
+  Files: [Skies of Skaia - Twix Stix.mid]
 Commentary: |-
     <i>Mark J. Hadley:</i> (via [[media:misc/commentary-collection.txt|early commentary collection]])
 
     [[artist:andrew-hussie|Andrew]] originally did the first update in the comic [[flash:422|about Skaia]] without music, but when I saw the first look we were given of Skaia, I knew something so central to the story needed a theme song. I envisioned something calm and peaceful, with a mixture of wonder and mystery. I quickly wrote Skies of Skaia and presented it to Andrew, who was able to go back and put the music in place. Writing this was a real highlight for me, and at the time it felt like my greatest accomplishment.
 ---
-Section: Bonus track
+Aside Section: Bonus track
 ---
 Track: Aggrieve (Violin Redux)
 Duration: 0:46
 Artists:
 - Andrew Huo
-Art Tags:
-- Rose
-- Rose's home
-- Violin
-Cover Art File Extension: jpg
+Track Artwork:
+- File Extension: jpg
+  Origin Details: >-
+    From [[flash:222]]
+  Tags:
+  - Rose
+  - Rose's home
+  - Violin
 URLs:
-- https://youtu.be/K0gpSYelM_k
+- https://www.youtube.com/watch?v=K0gpSYelM_k
 Referenced Tracks:
 - Aggrieve (Violin Refrain)

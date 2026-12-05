@@ -23,19 +23,18 @@ Groups:
 - Circlejourney
 - Beyond
 Commentary: |-
-    <i>Circlejourney:</i>
+    <i>Circlejourney:</i> ([Bandcamp about blurb](https://circlejourney.bandcamp.com/album/the-changing-light))
+
     So this is a bit different. About half a year ago, I was made aware of the existence of concept albums. The idea seemed incredibly cool, so I figured I would try making one for my next album...or, well, EP.
 
     It was an organic process, fuelled by the act of living in itself (which is more inspiring than I gave it credit for). There are some songs that could have been on this album but aren't.
 
     The bonus version of the album gets you instrumental versions of the songs as well as the originals. Enjoy!
 ---
-Section: Main album
----
 Track: Summer by the Sea
 Suffix Directory: true
-Main Release: track:summer-by-the-sea
-Always Reference By Directory: true
+Main Release: Summer By The Sea
+Bandcamp Track ID: 711285758
 Duration: 02:24
 URLs:
 - https://circlejourney.bandcamp.com/track/summer-by-the-sea
@@ -44,6 +43,7 @@ URLs:
 - https://music.apple.com/album/summer-by-the-sea/1496548783?i=1496548784
 ---
 Track: Winter Without Snow
+Bandcamp Track ID: 1529517806
 Duration: 03:07
 URLs:
 - https://circlejourney.bandcamp.com/track/winter-without-snow
@@ -74,9 +74,10 @@ Lyrics: |-
     Why did you go
 ---
 Track: Everything Goes
+Bandcamp Track ID: 1376440668
 Duration: 04:24
 Referenced Tracks:
-- Summer by the Sea
+- Summer By The Sea
 - Winter Without Snow
 URLs:
 - https://circlejourney.bandcamp.com/track/everything-goes
@@ -136,6 +137,7 @@ Lyrics: |-
     moment to the breaking light (Always summer by the sea, just like winter without snow)
 ---
 Track: About You
+Bandcamp Track ID: 2913611022
 Duration: 02:28
 Referenced Tracks:
 - The Moon in the Afterglow
@@ -173,6 +175,7 @@ Lyrics: |-
     Live with the scar of years spent afraid to doubt you
 ---
 Track: The Moon in the Afterglow
+Bandcamp Track ID: 4108421968
 Duration: 05:32
 URLs:
 - https://circlejourney.bandcamp.com/track/the-moon-in-the-afterglow
@@ -180,12 +183,12 @@ URLs:
 - https://open.spotify.com/track/45s2AOlL0tStcEXxTQ4f65
 - https://music.apple.com/album/the-moon-in-the-afterglow/1496548783?i=1496548788
 ---
-Section: Bonus tracks
+Aside Section: Bonus tracks
 ---
 Track: Summer by the Sea (instrumental)
 Duration: 2:22
 Referenced Tracks:
-- Summer by the Sea
+- Summer By The Sea
 ---
 Track: Winter Without Snow (instrumental)
 Duration: 3:07

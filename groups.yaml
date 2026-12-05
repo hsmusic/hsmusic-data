@@ -5,19 +5,6 @@ Group: Official Discography
 Directory: official
 URLs:
 - https://homestuck.bandcamp.com/music
-Featured Albums:
-- Homestuck Vol. 1-4
-- Homestuck Vol. 10
-- Beyond Canon
-- AlterniaBound
-- Homestuck Vol. 8
-- Hiveswap Act 1 OST
-- 'coloUrs and mayhem: Universe A'
-- The Wanderers
-- Mobius Trip and Hadron Kaleido
-- Strife!
-- Genesis Frog
-- One Year Older
 Series:
 - Name: Numbered volumes
   Albums:
@@ -80,22 +67,12 @@ Description: |-
     <hr class="split">
     Music was introduced into Homestuck soon after its 2009 launch, in contrast with previous MS Paint Adventures, and it rapidly became an iconic aspect of the story. Homestuck's music contributors flourished into a loose and diverse collective of artists, the Homestuck Music Team; official music albums were released via Bandcamp at a dizzying pace, whether in [[album:homestuck-vol-1|numbered volumes]], [[album:strife|solo efforts]], or [[album:alterniabound|themed compilations]]. Despite their cult success, the team fizzled out after the release of [[album:cherubim|Cherubim]] in 2013, with subsequent official releases mainly being concrete, contracted work for various spin-off efforts.
 
-    On October 25th 2019, the official Bandcamp page was thoroughly restructured without warning, with albums being haphazardly combined into compilations. Unique track artwork was discarded and many albums were left completely unavailable. Currently, HSMusic presents these albums as they were originally released.
+    On October 25th 2019, the official Bandcamp page was thoroughly restructured without warning, with albums being haphazardly combined into compilations. Unique track artwork was discarded and many albums were left completely unavailable. Six years later and following a brief maintenance period, on September 26th 2025, nearly all these releases were restored, and the albums and artwork are available again in their longstanding form.
 ---
 Group: Fandom
-Featured Albums:
-- Land of Fans and Music 5 Act 2
-- P[S]
-- Vinculum Vitae
-- Ophiuchus (Full Suite)
-- Cool and New Greatest Hits
-- album:jailbreak-vol-1
-- Strife 2
-- Vast Error Vol. 1-3
-- Friendsim 2 - Volume 1
-- Pantheon
-- Land of Fans and Music
-- Moons of Theseus
+Exclude From Other Group Album Summaries: true
+Divide Albums By Style: true
+Show Reveal All Warnings Control: false
 Description: |-
     Albums created by the Homestuck fan community, released independently.
     <hr class="split">
@@ -106,19 +83,9 @@ Description: |-
     The community grew ever stronger and larger from there, and the albums below are just a portion of the result. With a fair amount of luck, this wiki has come to be a second home for the albums we share; we encourage you to explore: delve deep, find yourself lost, and discover something new!
 ---
 Group: Beyond
-Featured Albums:
-- Psycholonials
-- Shortcuts
-- '{ Oceanfalls } Vol.4'
-- Qualia
-- UNDERTALE Soundtrack
-- Songs of Rivervale
-- album:solar-sessions
-- Namesake
-- Gravity Makes The Flame Rise
-- CYBER CITY SOUND PAK
-- Paths
-- Triassic Slump
+Exclude From Other Group Album Summaries: true
+Divide Albums By Style: true
+Show Reveal All Warnings Control: false
 Description: |-
     Albums from a musical landscape beyond Homestuck, by artists with roots in the comic's own community.
     <hr class="split">
@@ -126,10 +93,12 @@ Description: |-
     Each of these musicians found roots in Homestuck, in time branching out beyond; the albums in this area of the wiki are a small selection of what they've gone on to create. We encourage you to delve in and explore; every album is its own unique work, and many familiar faces await within!
 ---
 Group: Additional Tracks
+Exclude From Other Group Album Summaries: true
 Description: |-
     Organizational "albums" for grouping tracks that have been referenced by other tracks or featured in flashes and games. Though these aren't real album releases, they contain lots of interesting music and media that have become part of Homestuck's musical landscape!
 ---
-Category: Fan-musician groups
+Category: Fanmusic Groups
+Collapse Groups In Album Sidebars: true
 Color: '#ffec14'
 ---
 Group: Casual Sunday
@@ -165,6 +134,7 @@ Series:
   - '9'
   - _
   - cool and new volume 3
+  - cool and new volume 4
 - Name: Team albums
   Albums:
   - s]hecka jef
@@ -197,6 +167,7 @@ Series:
   - Descent Into Madness
   - inpiscispere
   - HAROLDBOUND
+  - Agents of Eternal Recurrence
 - Name: Singles
   Albums:
   - '[NSFW] Ｐｅｎｕｍｂｒａ オーガズム：百万ドルリミックス（ Ｇｕｎｓｈｏｗ Ｓｉｎｇａｌｏｎｇ ）の小ローン'
@@ -237,11 +208,11 @@ Group: Homestuck Gaiden
 URLs:
 - https://homestuckgaiden.bandcamp.com/
 Description: |-
-    Sharing some of the first unofficial albums, the Homestuck Gaiden was a home for albums not accepted or marked for [[group:official]] release.
+    Sharing some of the first unofficial albums, Homestuck Gaiden was a home for albums not accepted or marked for [[group:official]] release.
 ---
 Group: The Paradox Music Team
 URLs:
-- https://pascalpotatovandenbos.bandcamp.com
+- https://pascalpotatovandenbos.bandcamp.com/
 Description: |-
     "A team of composers and artists who work on a very diverse range of projects. We have a team member for anything at the PMT, and love working on new things that peak our interests."
     <hr class="split">
@@ -266,6 +237,21 @@ Series:
   - 'Unbound: Battle Selection (Original Soundtrack)'
   - 'Unbound: Day Selection (Original Soundtrack)'
   - 'Unbound: Night Selection (Original Soundtrack)'
+- Name: MIDNIGHT JUNGLE
+  Albums:
+  - Midnight Jungle - 『真夜中のジャングル』
+  - 'MIDNIGHT JUNGLE TYPE 1.5: VERTIGO ZONE - 真夜中のジャングル『目眩ゾーン』'
+- Name: PROJECT RAKKA
+  Albums:
+  - RAKKA Vol. 1 ALTIMINTAK
+  - RAKKA Vol. 2 THE SURGES
+  - 'RAKKA: SP1 - OUTSIDE 2'
+  - 'RAKKA: WAKE 01 Opening - ME!'
+  - 'RAKKA: WAKE 01 - SOOT (Original Soundtrack)'
+- Name: Other albums
+  Albums:
+  - What's Your Favorite Song? - EarthBound 2019
+  - Tagging da Riots
 ---
 Group: Unofficial MSPA Fans
 URLs:
@@ -293,14 +279,60 @@ Series:
   - Moons of Theseus
   - Diverging Delicacies
   - FriendSymphony
+  - Fondly Regard Illustration
+  - Kindred Souls
 - Name: Bonus albums
   Albums:
   - '[Super-Unofficial Album] SBURB OST: BONUS DLC!'
   - 'Bee-forus: Seatbelt Safebee'
   - 『H☯MESTUCK VAP☯RWAVE 2016 RUH-RUH-RUH-ＲＥＭＩＸ』アンドレア・ヒューシー・グーグル翻訳
 ---
-Category: Solo musicians
+Category: Solo Musicians
+Collapse Groups In Album Sidebars: true
+Exclude Groups From Other Group Album Summaries: true
 Color: '#fc9003'
+---
+Group: autumnalEquinox
+Directory: autumnal-equinox
+Closely Linked Artists:
+- autumnalEquinox
+URLs:
+- https://autumnaleqvinox.bandcamp.com/
+Description: |-
+    Experimental artist across an array of recent Homestuck fandom projects including [[group:desynced]] and [[group:deconrecon|Vast Error]], and self-proclaimed KGLW freak and metalhead.
+Series:
+- Name: Albums
+  Albums:
+  - BETA
+- Name: Singles
+  Albums:
+  - 4 Pass Olds
+  - Vigor and Tundra
+  - Phantasmal
+  - Just Leave
+  - Terezi Still Owns
+  - 1 in 322,103,112,018 (Incognizable)
+  - Stop Smoking (We care about you)
+  - Wind and Shade
+  - Tangential Acid
+  - Where Dreams Go To Die
+  - In Medias Res - Autumn Cut
+- Name: Homestuck
+  Albums:
+  - Terezi Still Owns
+  - Wind and Shade
+  - BETA
+- Name: Vast Error
+  Albums:
+  - 4 Pass Olds
+  - Vigor and Tundra
+  - Phantasmal
+  - Just Leave
+  - 1 in 322,103,112,018 (Incognizable)
+  - Stop Smoking (We care about you)
+  - Tangential Acid
+  - Where Dreams Go To Die
+  - In Medias Res - Autumn Cut
 ---
 Group: Circlejourney
 Closely Linked Artists:
@@ -327,34 +359,90 @@ Description: |-
 Group: Cristata
 Closely Linked Artists:
 - Cristata
-- Cozmia (alias)
-- FRUITYTEE (alias)
-- hexidecimal (alias)
-- hywell (alias)
 URLs:
-- https://cristata.bandcamp.com
+- https://cristata.bandcamp.com/
 Description: |-
     Artist behind [[album:perfectly-generic-album]] and beyond, and creator of crossover fanventure [Deltastuck](https://mspfa.com/?s=33534&p=1). Releases music under [[artist:cristata|a variety of names]].
+# ---
+# Group: Curt Blakeslee
+# Closely Linked Artists:
+# - Curt Blakeslee
+# URLs:
+# - https://norock.bandcamp.com/
+# - https://soundcloud.com/norockchiptunes
+# Description: |-
+#     Chiptune beats. (FINISH LATER)
+---
+Group: dbnet18
+Closely Linked Artists:
+- dbnet18
+URLs:
+- https://dbnet18.bandcamp.com/
+- https://soundcloud.com/user-201967720
+- https://www.youtube.com/@dbnet18
+- https://dbnet18.neocities.org/
+Description: |-
+    <i>"Creator of Stardust: OMEGA and Deltarune: VESSEL. Former musician of [[group:deconrecon|Vast Error]], [[group:act-omega|Act Omega]], [[album:act-8-volume-1|Act 8]], and [[group:studio-june|Hiveswap: Friendsim 2]]. Makes beep blops sometimes"</i>
+
+    <hr class="split">
+
+    [Description via SoundCloud.](https://soundcloud.com/user-201967720)
 ---
 Group: Devieus
 Closely Linked Artists:
 - Devieus
 URLs:
-- https://devieus.bandcamp.com
+- https://devieus.bandcamp.com/
 - https://weeklybeats.com/devieus
 Description: |-
     Plural 'jack of all trades' from the Netherlands; they wrote a suite of twelve EPs based on each of the trolls' lands, and they've composed a track each week of every second year since 2012.
+---
+Group: Erik Scheele
+Closely Linked Artists:
+- Erik Scheele
+URLs:
+- https://erikscheele.bandcamp.com/
+- https://soundcloud.com/erikscheele
+- https://www.youtube.com/@Jitmakesstuff
+Description: |-
+    Pianist and composer of [[album:one-year-older]], plus dozens of tracks spanning the entire official discography, and a regular fandom presence, too. AKA Jit.
+Series:
+- Name: Composition
+  Show Album Artists: all
+  Albums:
+  - One Year Older
+- Name: Performance
+  Show Album Artists: all
+  Albums:
+  - Sburb
 ---
 Group: Funk McLovin
 Closely Linked Artists:
 - Funk McLovin
 URLs:
 - https://funkmclovin.bandcamp.com/
-- https://www.youtube.com/channel/UCIyu12_DBaAkDfFq-UQuHNw
+- https://www.youtube.com/@FunkMcLovin
 Description: |-
-    <i>"Funk McLovin, AKA Jojo Raber, is some kind of entity. We don't know more than this."</i>
+    <i>"Hear my words and see through my eyes."</i>
+
     <hr class="split">
-    [Description via Bandcamp.](https://funkmclovin.bandcamp.com/)
+
+    [Description via YouTube.](https://www.youtube.com/@FunkMcLovin)
+---
+Group: Gryotharian
+Closely Linked Artists:
+- Gryotharian
+URLs:
+- https://gryotharian.bandcamp.com/
+- https://www.youtube.com/@gryotharian
+Description: |-
+    Toronto-based composer on [[group:unofficial-mspa-fans|UMSPAF]] and [[group:deconrecon|Vast Error]], [[album:chained-official-soundtrack|Chained]], and various other MSPFAs. Draws from inspirations all around: Nine Inch Nails, Lauren Bousfeld, Toby Fox, David Wise, the Follin brothers, Malcolm Brown and more.
+
+    <hr class="split">
+
+    In the artist's words:
+
+    > known for id probly go [[revelations of self importance]], [[weird alchemy]] and [[album:chained-official-soundtrack|the chained soundtrack]]? idk i dont think i have anything thats crazily more popular than anything else. I'm on [[group:unofficial-mspa-fans|umspaf]] and [[group:deconrecon|vast error]] and did soundtracks for a couple much less known mspfas ranging from small and somewhat disastrous to still doesnt exist yet. the thing im most "famous" (heavy quotations) for is probably incredibly low effort snes covers of doctor who songs on youtube. I live in toronto, my inspirations are really all over the place but theres a pretty consistent line of weird semi-experimental noise shit from [[artist:nine-inch-nails|nine inch nails]] to lauren bousfield, mixed with tons of vgm and film soundtrack stuff. [[artist:toby-fox|toby fox]] obviously. [[artist:david-wise|david wise]], follin brothers, the rest of the homestuck soundtrack too (especially [[artist:malcolm-brown|malcolm brown]]). [[artist:murray-gold|murray gold]] and [[artist:ennio-morricone|ennio morricone]].
 ---
 Group: horizon
 Closely Linked Artists:
@@ -363,7 +451,7 @@ URLs:
 - https://ohanadyomene.bandcamp.com/
 - https://www.youtube.com/c/horizonandyomene
 - https://www.youtube.com/channel/UCT1fD1HwqKOat1Rlw19IUyg
-- https://open.spotify.com/artist/1ZJ8zo8gqXAQe41z6b2qT3?si=Kx1oTfz2Q4ezN3w0Y33G3w
+- https://open.spotify.com/artist/1ZJ8zo8gqXAQe41z6b2qT3
 Description: |-
     Singer-composer and storyteller, also writing as OPHELIA ANADYOMENE; soloist behind dozens of many renowned covers including [[track:flare-with-vocals]] and [[track:derse-dreamers-ii]], plus works in other fandoms and emotionally moving, genre-diverse original music.
 ---
@@ -371,12 +459,15 @@ Group: James Dever
 Closely Linked Artists:
 - James Dever
 URLs:
-- https://jamesdever.bandcamp.com
+- https://jamesdever.bandcamp.com/
 - https://soundcloud.com/jamesdevermusic
 Description: |-
     Classically trained composer known for [[track:candles-and-clockwork]] and his solo album [[album:sburb]]. Specialises in impressionistic contemporary classical music.
+
     <hr class="split">
+
     <i>"Born in Denver, Colorado. Bachelor of Music in Music Composition and Percussion Performance from University of Northern Colorado. Accidentally started writing music for Homestuck in 2009. Lover of aleatoric music, minimalism, and impressionism."</i>
+
     [Description via Bandcamp.](https://jamesdever.bandcamp.com/)
 ---
 Group: James Roach
@@ -399,7 +490,6 @@ Description: |-
 Group: Kalibration
 Closely Linked Artists:
 - Kalibration
-- Screamcatcher
 URLs:
 - https://kalibration.bandcamp.com/
 - https://www.youtube.com/kalibration
@@ -414,7 +504,6 @@ Series:
   - Gate
   - x over y
   - Haruspex OST
-  - Flowers of Evil
   - Electricity
   - Chips & Bits vol. 1
   - What a Shame!
@@ -429,6 +518,27 @@ Series:
   - Bird
   - Intermission
 ---
+Group: Marcy Nabors
+Closely Linked Artists:
+- Marcy Nabors
+URLs:
+- https://shadolith.bandcamp.com/
+- https://soundcloud.com/shadolith
+Description: |-
+    Musician behind official tracks like [[Frostbite]], [[Solar Voyage]], and [[Renewed Return]] with a sizeable fandom presence too; long-time collaborator with folk from the music team. She's also contributed to [[group:undertale-and-deltarune|DELTARUNE]] and Real-Time Fandub, and scored [[album:chaos-sisters-original-soundtrack|a game]] and [[album:the-underglow-knowledge-original-soundtrack|a visual novel]], too!
+---
+Group: Maukustus
+Closely Linked Artists:
+- Maukustus
+URLs:
+- https://maukustus.bandcamp.com/
+Description: |-
+    <i>"Cherry flavor advocate"</i>
+
+    <hr class="split">
+
+    [Description via Bandcamp.](https://maukustus.bandcamp.com)
+---
 Group: Michael Guy Bowman
 Closely Linked Artists:
 - Michael Guy Bowman
@@ -436,6 +546,34 @@ URLs:
 - https://bowman.bandcamp.com/
 Description: |-
     Renowned for [[Sburban Jungle]], his official solo album [[album:mobius-trip-and-hadron-kaleido]] and many other hit Homestuck releases, Bowman has gone on to create his own expansive personal discography since.
+Series:
+- Name: Main discography
+  Albums:
+  - Mobius Trip and Hadron Kaleido
+  - Ithaca
+  - Comfortable Bugs
+  - Hush
+  - Archive
+  - Electric Daydreams
+  - Look On My Works Ye Mighty And Despair
+  - Gravity Makes The Flame Rise
+  - Ulterior Motives
+  - Your Majesty
+  - Bowmanstuck
+- Name: Standalone singles
+  Albums:
+  - 128 BPM
+  - On The Thirteenth Day
+  - A Beautiful Forever
+---
+Group: Monckat
+Closely Linked Artists:
+- Monckat
+URLs:
+- https://monckat.bandcamp.com/
+- https://www.youtube.com/channel/UCiDdtlTn-YLxZPl6cWphdrQ
+Description: |-
+    Webcomic/video game artist and sometimes-musician; creator of and main composer for the MSPFA [[group-gallery:the-tapestry|"The Tapestry"]]. Also a contributor to [[group:unofficial-mspa-fans|UMSPAF]], including lots of track art and the visual design for [[album:lofam5]].
 ---
 Group: Nasqueron
 Closely Linked Artists:
@@ -453,14 +591,120 @@ URLs:
 Description: |-
     Best known to Homestuck fans for creating some of its [[Skies of Skaia|foundational]] [[Aggrieve|themes]], and to the internet at large for Slender: The Eight Pages and [[album:slender-the-arrival-soundtrack|its sequel]], Mark J. Hadley is a multitalented composer and independent developer.
 ---
+Group: Pascal van den Bos
+Closely Linked Artists:
+- Pascal van den Bos
+URLs:
+- https://potatoboss.bandcamp.com/
+Description: |-
+    <img link="/group/pascal-van-den-bos/" src="media/misc/pascal.gif" width="225" height="124">
+Series:
+- Name: Homestuck
+  Description: >-
+    Artist-credited releases only, in these lists. Much of Pascal's music is as part of [[group:the-paradox-music-team]], and in team albums there and in other groups!
+  Albums:
+  - The Strider Mixtape
+  - Terminal (Mayonaka's Theme)
+  - The Homestuck Strife Project Vol. 1 (Original Soundtrack)
+- Name: Personal discography
+  Albums:
+  - album:saturn-mission-to-saturn-single
+  - album:deltarune-remixes-pascal
+  - The Divide
+  - She's a Witch! - Astrid Battle Theme
+  - Blue Room
+  - Terminal (Mayonaka's Theme)
+  - Fallen Down Short and Sweet Mix
+  - 'Battle! Rival Hugh Remix: Pokémon BW2 -【リミックス】戦闘！ヒュウ【ポケモンBW2】'
+---
+Group: Raid
+Closely Linked Artists:
+- Raid
+URLs:
+- https://rudecustard.bandcamp.com/
+- https://soundcloud.com/raidsrc
+- https://www.youtube.com/@raidsrc
+Series:
+- Name: Albums
+  Albums:
+  - I Warned You About Stairs
+- Name: Singles
+  Albums:
+  - Doctor (Raid Remix)
+  - Beatdown (Raid Remix)
+  - album:black-raid-remix
+  - Moonslayer
+  - Universal Umbrosity
+  - Flare (Raid Remix)
+Description: |-
+    Jack-of-all-trades musician who also happens to be a biologist, educator, and computer programmer, with an extensive library of Homestuck covers, spanning from [[track:moonslayer]], to his latest album, [[album:i-warned-you-about-stairs]].
+---
+Group: rj lake
+Closely Linked Artists:
+- rj lake
+URLs:
+- https://spellmynamewithabang.bandcamp.com/
+Description: |-
+    AKA Robert J! Lake. Familiar for his many contributions across Homestuck's official discography (like organizing [[album:homestuck-vol-10]]!), for running [[group:homestuck-gaiden]] and playing in [[group:casual-sunday]], and for his extensive personal compilation [[album:stuckhome-syndrome-part-one-v1|Stuckhome Syndrome]]. Currently directing D-CELL GAMES' [UNBEATABLE](https://www.unbeatablegame.com).
+Series:
+- Name: Homestuck
+  Albums:
+  - 'Stuckhome Syndrome Part One V1: Years In the Past'
+- Name: UNBEATABLE
+  Show Album Artists: all
+  Albums:
+  - 'UNBEATABLE: DEMO TAPES'
+  - FUTURE PEOPLE
+  - 'UNBEATABLE: OFF-BEATS'
+  - SLEEPING IN
+  - ALBUM.
+  - 'unbeatable [ost]'
+  - IT'S TIME TO CRIME
+- Name: Game soundtracks
+  Albums:
+  - Omegalodon
+  - Muddledash!
+  - Mr. Bucket Told Me Tunes
+  - 'UNBEATABLE: DEMO TAPES'
+  - dog music
+  - witchstranded
+  - PURGATORY DUNGEONEER
+- Name: More from rj lake
+  Albums:
+  - Songs for Rune
+---
 Group: Solatrus
 Closely Linked Artists:
 - Solatrus
 URLs:
-- https://solatrus.bandcamp.com
+- https://solatrus.bandcamp.com/
 - https://soundcloud.com/solatrus
 Description: |-
     Known primarily for [[track:frost-vol6]] and his solo album [[album:prospit-and-derse]], this artist has been making electronic and orchestral music for many years.
+---
+Group: Svix
+Closely Linked Artists:
+- Svix
+URLs:
+- https://svix.bandcamp.com/
+- https://www.youtube.com/@Svix
+Series:
+- Name: Albums
+  Albums:
+  - Induction
+  - Cyberdemon
+- Name: Singles
+  Albums:
+  - Showtime (Svix Mix)
+  - album:fire-forget
+  - I'm Here for the Future
+  - Audacity
+  - Coastline in December
+  - The Only Other Thing
+  - Sun in Sedona
+  - Waiting for the Night (Svix mix)
+Description: |-
+    Electronica chiptune pop artist, who contributed tracks such as [[track:havoc]], [[track:trepidation]], and [[track:negative-aperture]] in Homestuck's discography, with an ongoing solo discography since 2009.
 ---
 Group: tempest2k
 Closely Linked Artists:
@@ -477,6 +721,37 @@ URLs:
 - https://tenseimusic.bandcamp.com/
 Description: |-
     Metal composer behind hit 2011 release [[album:strife]] and overall guitarist and musician behind a whole host of memorable tracks. He's gone on to release the 2017 sequel [[album:strife-2]] and a variety of other collaborative tracks since Homestuck!
+---
+Group: Thomas Ferkol
+Closely Linked Artists:
+- Thomas Ferkol
+URLs:
+- https://eidolonorpheus.bandcamp.com/
+- https://soundcloud.com/eidolonorpheus
+Description: |-
+    Freelance/freetime composer - orchestral, metal, and often ambient. On top of a range of solo projects, he's particularly prominent across [[album:homestuck-vol-8|Vol. 8]] and [[album:homestuck-vol-9|Vol. 9]], and a regular show in the LOFAMs, too.
+Series:
+- Name: Dwarf Fortress
+  Albums:
+  - Dance of Dregs
+  - Felsite
+  - The Descent of Stone
+- Name: The Earthen Scar
+  Albums:
+  - The Earthen Scar
+  - The Liminal Descent
+  - The Divine Deception
+  - The Earthen Scar Revisited
+- Name: Angelarium
+  Albums:
+  - VESPERS
+  - GRIGORI
+- Name: More from Thomas Ferkol
+  Albums:
+  - Corpseflower Cycle
+  - Elementail
+  - The Carpet Merchant of Konstantiniyya
+  - Dear Children
 ---
 Group: Toby Fox
 Closely Linked Artists:
@@ -502,6 +777,8 @@ Series:
   - DELTARUNE Chapter 2 OST
   - Skies Forever Blue
   - The Greatest Living Show
+  - DELTARUNE Chapters 3+4 OST
+  - DELTARUNE Soundtrack
 - Name: Noted contributions
   Show Album Artists: all
   Albums:
@@ -536,6 +813,8 @@ Series:
   - 'Pokémon Sword & Pokémon Shield + Expansion Pass: Super Music Collection' # effectively 11/8/2019, via https://www.pokemon.com/us/pokemon-news/a-special-letter-and-song-from-undertale-game-creator-toby-fox
   - 'Pokémon Scarlet & Pokémon Violet + The Hidden Treasure of Area Zero: Super Music Collection'
   - Soul of Sovereignty Prelude OST
+  - DELTARUNE Chapters 3+4 OST
+  - DELTARUNE Soundtrack
 - Name: Fan-compiled soundtracks
   Albums:
   - Earthbound Halloween Hack
@@ -561,6 +840,14 @@ Series:
   Albums:
   - improvised touhou music with annoying commentary
   - made up yume nikkis
+- Name: More miscellanenous material
+  Albums:
+  - album:halloween-hammering
+  - album:unused-undertale-songs
+  - album:deltarune-status-update-sept-2022
+  - album:deltarune-ch3-status-update
+  - album:deltarune-ch2-rejected-tracks
+  - album:undertale-deltarune-newsletter-winter-2025
 - Name: With Itoki Hana
   Show Album Artists: all
   Albums:
@@ -592,6 +879,18 @@ Series:
   - 'Pokémon Sword & Pokémon Shield + Expansion Pass: Super Music Collection' # effectively 11/8/2019, via https://www.pokemon.com/us/pokemon-news/a-special-letter-and-song-from-undertale-game-creator-toby-fox
   - 'Pokémon Scarlet & Pokémon Violet + The Hidden Treasure of Area Zero: Super Music Collection'
 ---
+Group: Toris Crow
+Closely Linked Artists:
+- Toris Crow
+URLs:
+- https://toriscrow.bandcamp.com/
+Description: |-
+    <i>"A small bird with a taste for music."</i>
+
+    <hr class="split">
+
+    [Description via Bandcamp.](https://toriscrow.bandcamp.com/)
+---
 Group: what is lost in the mines?
 Closely Linked Artists:
 - WHATISLOSTINTHEMINES
@@ -599,15 +898,14 @@ URLs:
 - https://what.bandcamp.com/
 Description: |-
     <i>"we're all simply fluttering away"</i>
+
     <hr class="split">
+
     [Description via Bandcamp.](https://web.archive.org/web/20201222140725/https://what.bandcamp.com/album/bashful-hearts-out)
 ---
 Group: Xszelor
 Closely Linked Artists:
 - Xszelor
-- Dvojka (alias)
-- Highblood (alias)
-- Realmite (alias)
 URLs:
 - https://thehighblood.bandcamp.com/
 - https://scorpan.bandcamp.com/music
@@ -615,8 +913,8 @@ URLs:
 - https://dvojka.bandcamp.com/music
 - https://valkzaron.bandcamp.com/music
 - https://daedricblessing.bandcamp.com/music
-- https://youtube.com/channel/UC_QWQcPwmurZOIT2ET5lIiQ 
-- https://youtube.com/channel/UCWuy-Anv7SJTs-blebX030Q 
+- https://www.youtube.com/channel/UC_QWQcPwmurZOIT2ET5lIiQ
+- https://www.youtube.com/channel/UCWuy-Anv7SJTs-blebX030Q
 Series:
 - Name: Dvojka
   Albums:
@@ -643,8 +941,22 @@ Series:
 Description: |-
     Death/black metal artist known under many aliases, with their "Highblood" project being entirely focused on Homestuck's purple caste.
 ---
-Category: Fandom projects
+Category: Fandom Projects
+Use Groups For Dividing Reference Lists: true
+Collapse Groups In Album Sidebars: true
 Color: '#c466ff'
+---
+Group: Act Omega
+URLs:
+- https://actomega.bandcamp.com/album/early-access
+- https://mspfa.com/?s=16414
+- https://hsactomega.tumblr.com/
+Description: |-
+    <i>"What happened after the curtains closed? Act Omega is a fan comic aiming to continue the story of Homestuck in as homestuck-like a fashion as possible."</i>
+
+    <hr class="split">
+
+    Description via [Tumblr](https://hsactomega.tumblr.com) and [MSPFA](https://mspfa.com/?s=16414&p=1).
 ---
 Group: 8reath of light
 URLs:
@@ -661,12 +973,22 @@ Series:
   - foreign bodies
   - Flare (Space to Breathe Mix)
 Description: |-
-    fan music 8ased on [godfeels](https://archiveofourown.org/series/1475819), the canon-divergent homestuck fanfic by sarah zedig.
+    <i>"fan music 8ased on [godfeels](https://archiveofourown.org/series/1475819), the canon-divergent homestuck fanfic by sarah zedig."</i>
 
     <hr class="split">
 
-    [Description via Bandcamp.](https://8reath-of-light.bandcamp.com/)<br>
+    [Description via 8andcamp.](https://8reath-of-light.bandcamp.com/)<br>
     Ran and contributed to by [[artist:ash-taylor]].
+---
+Group: Cheezquest
+URLs:
+- https://cheezquest.bandcamp.com/
+Description: |-
+    "Hey! Welcome to Cheezquest. This is the page where I post music related to the non-existent Homestuck fan-comic by the same name. Songs in these albums are from the perspective of a character in the story, Scot, the Witch of Time."
+
+    <hr class="split">
+
+    [Description via Bandcamp.](https://cheezquest.bandcamp.com/)<br>
 ---
 Group: Deconreconstruction
 Directory: deconrecon
@@ -684,9 +1006,10 @@ Series:
   - Vast Error Vol. 4
   - 'Vast Error Vol. 5: Side 1'
   - 'Vast Error Vol. 5: Side 2'
+  - Vast Error Vol. 6
 - Name: Team albums
   Albums:
-  - Running for Eons
+  - Running For Eons
   - Catch 322
   - 'Dead Shufflers: Anything Goes'
   - Corporate Holiday Hits
@@ -697,11 +1020,18 @@ Series:
   Show Album Artists: all
   Albums:
   - Repiton
-  - Reminders of You [Beta]
+  - Reminders Of You [Beta]
   - Empyreal Rhapsody
   - Faux Dramatica
   - Fighting Further
   - Duodenary
+- Name: Snowbound Blood
+  Albums:
+  - Snowbound Blood (Original Game Soundtrack)
+- Name: Sound tests
+  Albums:
+  - Sound Test I
+  - Sound Test II
 Description: |-
     Studio consisting of many creators from the Homestuck fan community and beyond, responsible for [Vast Error](https://www.deconreconstruction.com/vasterror/1), [its spinoffs](https://deconreconstruction.itch.io/snowbound-blood), and other projects.
     <hr class="split">
@@ -712,6 +1042,27 @@ URLs:
 - https://mspfa.com/?s=28296
 - https://desynced.bandcamp.com/
 - https://twitter.com/_Desynced_
+Series:
+- Name: Numbered volumes
+  Albums:
+  - Desynced Vol. 1
+  - Desynced Vol. 2
+- Name: Numbered anthologies
+  Albums:
+  - Anthology I
+  - Anthology II
+- Name: Team albums
+  Albums:
+  - Election Season
+  - Nibiru
+  - Renew Your Rites
+- Name: Solo albums
+  Show Album Artists: all
+  Albums:
+  - Pantheon
+  - Noirscape
+  - Curtain Call - Maragi Radi
+  - incertain Calls - Nelrith Jynn
 Description: |-
     A fanventure by a talented team of authors, artists and musicians, in the works since 2017 and updating since early 2020!
 ---
@@ -721,7 +1072,7 @@ URLs:
 - https://freeroamfanventure.bandcamp.com/
 - https://freeroam-fanadventure.tumblr.com/
 Description: |-
-    For a group of nine friends, a familiar game puts all that they love in jeopardy and together they must forge a path to success while pulling away at the curtains of a grander mystery that threatens their chances for victory.
+    <i>"For a group of nine friends, a familiar game puts all that they love in jeopardy and together they must forge a path to success while pulling away at the curtains of a grander mystery that threatens their chances for victory."</i>
 
     <hr class="split">
 
@@ -737,6 +1088,17 @@ Description: |-
     Redditstuck is a SBURBventure about what happens when a session has too many players. *Way* too many players.
     <hr class="split">
     In 2014, user NotADwarf9400 made a post in /r/homestuck proposing a fanventure inspired by the subreddit's tight-knit community. Within a year, a whole team of volunteer writers, artists, and musicians had been assembled. Ten years later, Redditstuck is still updating.
+---
+Group: SBARGv2
+Closely Linked Artists:
+- lavenderSiren
+URLs:
+- https://sbargv2.bandcamp.com/music
+- https://sbargv2.tumblr.com/
+- https://discord.gg/Ykh6hrf
+- https://mspfa.com/?s=38989
+Description: |-
+    An ARG and roleplay group that forked off of the original SBARG after it ended. Still going today under new season names, although it has drifted more towards being multifandom than just Homestuck over the years.
 ---
 Group: Stalemate
 URLs:
@@ -758,6 +1120,27 @@ Description: |-
     <hr class="split">
     Since 2021, every edition of SAHCon has featured the premiere of a new fan album created for the event, featuring a variety of musicians.
 ---
+Group: Studio June
+URLs:
+- https://www.studiojunegames.com/
+- https://studiojune.itch.io/
+- https://studiojune.bandcamp.com/
+Description: |-
+    Studio ran by a diverse mass of creators from Homestuck's fandom and beyond, responsible for the fanmade sequel to Hiveswap Friendsim, [Friendsim 2](https://www.friendsim2.com), and other beyond projects, done with dedication for making thoughtful spectulative narrative content for a changing world.
+
+    <hr class="split">
+
+    [Description based on website description.](https://www.studiojunegames.com/)
+---
+Group: Sunday Night Strifin'
+URLs:
+- https://strifinsoundteam.bandcamp.com/
+- https://gamebanana.com/mods/459476
+Description: |-
+    Dubiously Canon? More likely than you think.
+    <hr class="split">
+    Friday Night Funkin' mod following the story of a post-Pesterquest timeline. Additionally, features numerous crossovers with other fanventures and fanprojects, such as KGTAC, Heinoustuck and Sburban Showtime.
+---
 Group: SVERT
 URLs:
 - https://svertofficialsoundtrack.bandcamp.com/
@@ -770,13 +1153,29 @@ Group: The Genesis Project
 URLs:
 - https://genesis-project.bandcamp.com/
 - https://genesis-project-news.tumblr.com/
+- https://store.steampowered.com/app/1610900/The_Genesis_Project/
 - https://www.sburb.me/
 Description: |-
-    A Unity-based game project made by a team of Homestuck fans to replicate Sburb.
+    <i>"A Unity-based game project made by a team of Homestuck fans to replicate Sburb."</i>
+
     <hr class="split">
-    Quoting its official site, The Genesis Project is...
-    <blockquote>...from a 2.5d perspective, with RPG mechanics. There's a big focus on character customization, short play sessions that allow you to explore all options in game, and playing with others through a multiplayer system.</blockquote>
-    While still in development, it's completely free to [download](https://www.sburb.me/download/) and play on any common OS!
+
+    [Description via the project website.](https://www.sburb.me/about/) Also quoting there, The Genesis Project is...
+
+    > ...from a 2.5d perspective, with RPG mechanics. There's a big focus on character customization, short play sessions that allow you to explore all options in game, and playing with others through a multiplayer system.
+
+    While still in early access, it's completely free to [download and play](https://store.steampowered.com/app/1610900/The_Genesis_Project/) today!
+---
+Group: The Tapestry
+URLs:
+- https://mspfa.com/?s=21688&p=1
+- https://thetapestrymspfa.tumblr.com/
+Description: |-
+    <i>"A sci-fi adventure following some alien kids on an alien world, as they begin to play a mysterious game."</i>
+
+    <hr class="split">
+
+    [Description via MSPFA.](https://mspfa.com/?s=21688&p=1)
 ---
 Group: Tumblrstuck/bent
 Directory: tumblrstuck-bent
@@ -787,7 +1186,9 @@ Description: |-
     <hr class="split">
     Mainly based on the MSPA conjunction tumblr based fan-adventures "Malbent" and "Glitchedstuck".
 ---
-Category: Projects beyond Homestuck
+Category: Projects Beyond Homestuck
+Use Groups For Dividing Reference Lists: true
+Collapse Groups In Album Sidebars: true
 Color: '#32c7fe'
 ---
 Group: Oceanfalls
@@ -809,6 +1210,7 @@ Series:
   - 'Oceanfables: Ray of Light'
   - 'Oceanfables: Ethological'
   - 'Foresight & Retrospect'
+  - 'Oceanfables: Sovereign Lunacy'
 - Name: More Oceanfalls
   Albums:
   - Contritum
@@ -817,6 +1219,26 @@ Description: |-
     A scrapped game project turned into a webcomic, created by [[artist:nights]].
     <hr class="split">
     One of many webcomics drawing early inspiration from Homestuck and the MSPA format, Oceanfalls stands out for being a totally distinct story from the world of Homestuck and SBURB, and it has its own community of fan musicians and artists contributing to its album-spanning soundtrack!
+---
+Group: PROJECT RAKKA
+URLs:
+- https://store.steampowered.com/curator/45653034
+- https://www.theparadoxmusicteam.com/rakka
+Description: |-
+    "A homage to the gritty fiction of the ’90s. “RAKKA: WAKE 01 - SOOT” unfolds as an episodic, linear visual novel that blends paper-cut style comics, animation, music and dialogue into a slow-burn mystery thriller that dares you to dig deeper — even when you really, really shouldn’t."
+    <hr class="split">
+    "Rakka distinguishes itself with its breadth of hand-drawn assets, detailed backgrounds, charming character art, and unique paper-cut style. Complimented by the art is the incredible original soundtrack; spearheaded by the minds behind [[group:the-paradox-music-team|The PMT]], it oozes indie charm. Both serve in tandem, dragging the player into the character and dialogue driven world of Rakka. Think you can make it to its thrilling conclusion?"
+    [Description via the official site.](https://www.theparadoxmusicteam.com/rakka)
+Series:
+- Name: Albums
+  Albums:
+  - RAKKA Vol. 1 ALTIMINTAK
+  - RAKKA Vol. 2 THE SURGES
+  - 'RAKKA: WAKE 01 - SOOT (Original Soundtrack)'
+- Name: Singles
+  Albums:
+  - 'RAKKA: SP1 - OUTSIDE 2'
+  - 'RAKKA: WAKE 01 Opening - ME!'
 ---
 Group: Psycholonials
 URLs:
@@ -827,6 +1249,32 @@ Description: |-
     <hr class="split">
     Heavily influenced by COVID-19 lockdowns, the George Floyd protests, and other controversies of mid-2020, Psycholonials is Andrew Hussie's first post-Homestuck original work, releasing from February 3rd to April 20th, 2021. It features music by [[artist:clark-powell|Clark Powell]], often repurposed from her [[group:clark-powell|previous independent efforts]].
     Each of Psycholonials' 9 chapters was released alongside an EP album containing music featured in that chapter. On the game's third anniversary, coinciding with the game becoming free, the EPs were removed from Bandcamp, with the now heavily-discounted full soundtrack remaining available.
+---
+Group: UNBEATABLE
+Closely Linked Artists:
+- UNBEATABLE
+- D-CELL GAMES
+- D-CELL SOUND TEAM
+URLs:
+- https://dcellgames.bandcamp.com/
+- https://bsky.app/profile/dcellgames.com
+- https://www.unbeatablegame.com/
+Description: |-
+    <i>"A game where music is illegal - and you do crimes"</i>
+    <hr class="split">
+    "Unbeatable is a stunning hand-drawn anime inspired rhythm adventure game. Experience what it means to be a band on the run - music is illegal in this world, but you won’t let that stop you."
+Series:
+- Name: Albums
+  Albums:
+  - 'UNBEATABLE: DEMO TAPES'
+  - 'UNBEATABLE: OFF-BEATS'
+  - ALBUM.
+  - unbeatable [ost]
+- Name: Singles
+  Albums:
+  - FUTURE PEOPLE
+  - SLEEPING IN
+  - IT'S TIME TO CRIME
 ---
 Group: UNDERTALE & DELTARUNE
 URLs:
@@ -839,3 +1287,169 @@ Description: |-
     Besides being an acclaimed game with its own much-deserved passionate fanbase, the soundtrack of UNDERTALE - single-handedly composed by [[artist:toby-fox]], who also developed the game largely on his own - is well recognized for its extensive use of leitmotifs. Musical themes are reused all throughout the soundtrack; several have even made their way beyond their original context and been referenced by fan musicians in their own Homestuck tracks!
     DELTARUNE is Toby Fox's current project, a continuation of sorts set in an alternate reality; the first chapter has been released for free, and the remaining chapters (and their soundtrack) will be released as a set when the game is complete.
     Much as Homestuck's discography helped foster a community of creation and collaboration, the music and reach of UNDERTALE and DELTARUNE have inspired countless up-and-coming musicians to create remixes and delve into music creation with their own talents and ideas.
+Series:
+- Name: Mainline soundtracks
+  Albums:
+  - UNDERTALE Soundtrack
+  - DELTARUNE Soundtrack
+- Name: Special release soundtracks
+  Albums:
+  - UNDERTALE Soundtrack (CD)
+  - UNDERTALE Collector's Edition Soundtrack
+  - UNDERTALE Complete OST
+- Name: Additional releases
+  Albums:
+  - Undertale Demo OST
+  - UNDERTALE FAN SELECTION CD
+  - UNDERTALE + deltarune FAN ENCORE CD
+  - Mad Mew Mew (from UNDERTALE)
+- Name: DELTARUNE, chapter-by-chapter
+  Albums:
+  - DELTARUNE Chapter 1 OST
+  - DELTARUNE Chapter 2 OST
+  - DELTARUNE Chapters 3+4 OST
+- Name: Newsletter clippings
+  Albums:
+  - album:unused-undertale-songs
+  - album:deltarune-status-update-sept-2022
+  - album:deltarune-ch3-status-update
+  - album:deltarune-ch2-rejected-tracks
+  - album:undertale-deltarune-newsletter-winter-2025
+---
+Category: Video Game Franchises
+Use Groups For Dividing Reference Lists: true
+Collapse Groups In Album Sidebars: true
+Exclude Groups From Other Group Album Summaries: true
+Color: '#f5fc8e'
+---
+Group: Ace Attorney
+---
+Group: Assassin's Creed
+---
+Group: beatmania
+---
+Group: Bionicle
+---
+Group: BlazBlue
+---
+Group: Bomberman
+---
+Group: Brandish
+---
+Group: Chrono
+---
+Group: Danganronpa
+---
+Group: Dark Souls
+---
+Group: Darkest Dungeon
+---
+Group: DonPachi
+---
+Group: The Elder Scrolls
+---
+Group: Final Fantasy
+---
+Group: Friday Night Funkin'
+Series:
+- Name: Official game
+  Albums:
+  - Friday Night Funkin'
+- Name: Fan mods
+  Albums:
+  - album:fnf-online-vs
+  - album:fnf-chaos-nightmare
+  - album:fnf-nusky-skyverse-demo
+  - album:fnf-hit-single
+  - album:fnf-party-week
+  - album:fnf-cerulean-symphony
+---
+Group: Grand Theft Auto
+---
+Group: Halo
+---
+Group: Kingdom Hearts
+---
+Group: The Legend of Zelda
+---
+Group: Lethal League
+---
+Group: Megami Tensei
+---
+Group: Metal Gear
+---
+Group: Mother
+---
+Group: Pokémon
+Series:
+- Name: Game soundtracks
+  Albums:
+  - 'Pokémon Scarlet & Pokémon Violet + The Hidden Treasure of Area Zero: Super Music Collection'
+  - 'Pokémon Sword & Pokémon Shield + Expansion Pass: Super Music Collection'
+- Name: Singles
+  Albums:
+  - Celestial
+- Name: Other games
+  Albums:
+  - Pokémon Red & Pokémon Blue
+  - Pokémon Gold & Pokémon Silver
+  - Pokémon Crystal
+  - Pokémon Ruby & Pokémon Sapphire
+  - Pokémon FireRed & Pokémon LeafGreen
+  - Pokémon Diamond & Pokémon Pearl
+  - Pokémon Platinum
+  - Pokémon Black & Pokémon White
+  - Pokémon Black 2 & Pokémon White 2
+  - Pokémon X & Pokémon Y
+  - Pokémon Omega Ruby & Pokémon Alpha Sapphire
+  - Pokémon Sun & Pokémon Moon
+  - Pokémon Ultra Sun & Pokémon Ultra Moon
+  - Pokémon Scarlet & Pokémon Violet
+---
+Group: Portal
+---
+Group: Rayman
+---
+Group: Ridge Racer
+Series:
+- Name: In-game VGM
+  Albums:
+  - Ridge Racer 2
+  - 'R4: Ridge Racer Type 4'
+- Name: Other soundtracks
+  Albums:
+  - RIDGE LASER
+---
+Group: Silent Hill
+---
+Group: Sonic the Hedgehog
+---
+Group: Touhou Project
+Series:
+- Name: In-game VGM
+  Albums:
+  - Touhou Gensoukyou ~ Lotus Land Story
+  - Touhou Kaikidan ~ Mystic Square
+  - Touhou Koumakyou ~ the Embodiment of Scarlet Devil
+  - Touhou Youyoumu ~ Perfect Cherry Blossom
+  - Touhou Fuujinroku ~ Mountain of Faith
+  - Touhou Chireiden ~ Subterranean Animism
+  - Touhou Seirensen ~ Undefined Fantastic Object
+  - Touhou Kanjuden ~ Legacy of Lunatic Kingdom
+- Name: Other game soundtracks
+  Albums:
+  - Yougakudan no Rekishi 5 ~ Akyu's Untouched Score vol.5
+---
+Group: When They Cry
+Series:
+- Name: Higurashi When They Cry
+  Albums:
+  - Higurashi When They Cry Kai "Meakashi"
+- Name: Umineko When They Cry
+  Albums:
+  - 'Umineko When They Cry Episode 1: Legend of the golden witch'
+  - 'Umineko When They Cry Episode 2: Turn of the golden witch'
+  - 'Umineko When They Cry Chiru Episode 5: End of the golden witch'
+---
+Group: More standalone video games
+Directory: more-vgm

@@ -1,4 +1,5 @@
 Album: Vast Error Vol. 2
+Directory Suffix: vast-error
 Date: July 15, 2017
 Date Added: October 25, 2023
 URLs:
@@ -7,31 +8,38 @@ Cover Artists:
 - Sparaze
 Cover Art File Extension: png
 Track Art File Extension: png
-Cover Art Dimensions: 1402x1401
+Art Tags:
+- White Noise (Vast Error)
+- Repiton (Vast Error)
 Color: '#B0B0B0'
 Groups:
 - Deconreconstruction
 - Fandom
----
-Section: Main album
 ---
 Track: The Day After Spring Began
 Artists:
 - pragmaticNihilist
 Cover Artists:
 - Firewolf
+Art Tags:
+- Laivan (Vast Error)
 Duration: 03:00
 URLs:
 - https://vasterror.bandcamp.com/track/the-day-after-spring-began-2
+- https://www.youtube.com/watch?v=Cr5dogJ-6mk
 ---
 Track: A New World
 Artists:
 - dbnet18
 Cover Artists:
 - Captainquestion
+Art Tags:
+- Arcjec (Vast Error)
+- LoMaM (Vast Error)
 Duration: 01:42
 URLs:
 - https://vasterror.bandcamp.com/track/a-new-world-2
+- https://www.youtube.com/watch?v=5Z6Zfaq_8qI
 Referenced Tracks:
 - Explore
 ---
@@ -39,7 +47,10 @@ Track: Wrapped Around Your Fin
 Artists:
 - Ian Kraemer
 Cover Artists:
-- Unknown Artist
+- ChasingStarlightz
+Art Tags:
+- Dismas (Vast Error)
+- Murrit (Vast Error)
 Duration: 05:06
 URLs:
 - https://archive.org/details/VastError_Volume2/03+Wrapped+Around+Your+Fin.mp3
@@ -49,6 +60,9 @@ Artists:
 - pragmaticNihilist
 Cover Artists:
 - ValkyrieMoon
+Art Tags:
+- Murrit (Vast Error)
+- Scathing Sharper (Vast Error)
 Referenced Tracks:
 - track:i-dont-want-to-set-the-world-on-fire-ink-spots
 Lyrics: |-
@@ -62,41 +76,61 @@ Lyrics: |-
 Duration: 04:28
 URLs:
 - https://vasterror.bandcamp.com/track/mantle-piece-2
+- https://www.youtube.com/watch?v=9hKJZvARX5w
 ---
 Track: Terran Wanderer
 Artists:
 - Husr
 Cover Artists:
 - Radical Dude 42
+Art Tags:
+- Arcjec (Vast Error)
+- Repiton (Vast Error)
 Duration: 02:13
 URLs:
 - https://vasterror.bandcamp.com/track/terran-wanderer-2
+- https://www.youtube.com/watch?v=2UnuW9nIfr4
+- https://soundcloud.com/user-371879520/terran-wanderer
+Commentary: |-
+    <i>Husr:</i> ([SoundCloud description](https://soundcloud.com/user-371879520/terran-wanderer), 5/16/2017)
+
+    A troublesome trek through the cold and desolate mountains.
 ---
 Track: Bias
-Directory: bias-vast-error
+Suffix Directory: true
 Always Reference By Directory: true
 Artists:
 - sympolite
 Cover Artists:
 - Joyfulldreams
+Art Tags:
+- Dismas (Vast Error)
 Duration: 03:00
 URLs:
 - https://vasterror.bandcamp.com/track/bias-2
+- https://www.youtube.com/watch?v=ehGQEU45wt0
 ---
 Track: Ferocity Weaving
 Artists:
 - Kal-la-kal-la
 Cover Artists:
 - Nights
+Art Tags:
+- Taz (Vast Error)
 Duration: 05:02
 URLs:
 - https://vasterror.bandcamp.com/track/ferocity-weaving-2
+- https://www.youtube.com/watch?v=c1vd0DRNKXM
+- https://soundcloud.com/kal-la-kal-la/ferocity-weaving
 ---
 Track: Cell Block
 Artists:
 - Ian Kraemer
 Cover Artists:
 - Aeritus
+Art Tags:
+- Albion (Vast Error)
+- Albion's guardian (Vast Error)
 Duration: 03:56
 URLs:
 - https://archive.org/details/VastError_Volume2/08+Cell+Block.mp3
@@ -106,46 +140,81 @@ Artists:
 - Husr
 Cover Artists:
 - Rain847
+Art Tags:
+- Dismas (Vast Error)
+- Dismas's lusus (Vast Error)
 Duration: 01:36
 URLs:
 - https://vasterror.bandcamp.com/track/youd-do-it-for-randolph-scott-2
+- https://www.youtube.com/watch?v=8WQJljBHmGM
+- https://soundcloud.com/user-371879520/youd-do-it-for-randolph-scott-wav
+Commentary: |-
+    <i>Husr:</i> ([SoundCloud description](https://soundcloud.com/user-371879520/youd-do-it-for-randolph-scott-wav), 8/14/2017)
+
+    Husr is only pawn in game of life.
 ---
 Track: Extra Worse
 Artists:
-- Robert J! Lake
+- rj lake
 Cover Artists:
 - Joyfulldreams
+Art Tags:
+- Murrit (Vast Error)
+- Bart Simpson
 Referenced Tracks:
 - track:miserlou
 - Do the Bartman
 Duration: 01:44
 URLs:
 - https://vasterror.bandcamp.com/track/extra-worse-2
+- https://www.youtube.com/watch?v=AmtfXcAuRt0
 ---
-Track: On Repeat (Intermission)
-Directory: on-repeat
+Track: 'INTERMISSION: On Repeat'
+Additional Names:
+- Name: >-
+    On Repeat (Intermission)
+  Annotation: >-
+    album download
 Artists:
 - sympolite
 Duration: 01:45
 URLs:
-- https://archive.org/details/VastError_Volume2/11+On+Repeat+(Intermission).mp3
+- https://vasterror.bandcamp.com/track/on-repeat
+- https://www.youtube.com/watch?v=m8moDstNgYE
 ---
 Track: Final Bow
+Additional Names:
+- Name: >-
+    Final Bow (Curtain Call pN Remix)
+  Annotation: >-
+    [SoundCloud](https://soundcloud.com/pragmaticnihilist/final-bow)
 Artists:
 - pragmaticNihilist
 Cover Artists:
 - Cakelets
+Art Tags:
+- Arcjec (Vast Error)
+- Murrit (Vast Error)
+- Dismas (Vast Error)
+- Laivan (Vast Error)
+- Taz (Vast Error)
+- Albion (Vast Error)
 Referenced Tracks:
 - Curtain Call
 Duration: 02:10
 URLs:
 - https://vasterror.bandcamp.com/track/final-bow-2
+- https://www.youtube.com/watch?v=_zM5oTFjeBw
+- https://soundcloud.com/pragmaticnihilist/final-bow
 ---
 Track: Slight Crisis
 Artists:
 - Ian Kraemer
 Cover Artists:
 - Radical Dude 42
+Art Tags:
+- White Noise (Vast Error)
+- The Static (Vast Error)
 Duration: 05:24
 URLs:
 - https://archive.org/details/VastError_Volume2/13+Slight+Crisis.mp3
@@ -155,33 +224,56 @@ Artists:
 - dbnet18
 Cover Artists:
 - ChasingStarlightz
+Art Tags:
+- Albion (Vast Error)
 Duration: 01:37
 URLs:
 - https://vasterror.bandcamp.com/track/starry-night-2
+- https://www.youtube.com/watch?v=dF9wJ9ftCgA
 ---
 Track: Code Red And Existential Dread
 Artists:
 - pragmaticNihilist
 Cover Artists:
 - Gene
+Art Tags:
+- Arcjec (Vast Error)
 Duration: 04:06
 URLs:
 - https://vasterror.bandcamp.com/track/code-red-and-existential-dread-2
+- https://www.youtube.com/watch?v=vSRZu_qLpQI
+- https://soundcloud.com/pragmaticnihilist/code-red-and-existential-dread
+Commentary: |-
+    <i>pragmaticNihilist:</i> ([SoundCloud description](https://soundcloud.com/pragmaticnihilist/code-red-and-existential-dread), 5/13/2017)
+
+    Theme of the Land of Mirage and Monochrome
 ---
 Track: Polkafighter!
 Artists:
 - dbnet18
 Cover Artists:
 - Joyfulldreams
+Art Tags:
+- Weird Al (Vast Error)
+- Serpaz (Vast Error)
 Duration: 01:22
 URLs:
 - https://vasterror.bandcamp.com/track/polkafighter-2
+- https://www.youtube.com/watch?v=moaMKllbLxA
 ---
 Track: Dial Tone
 Artists:
 - Ian Kraemer
 Cover Artists:
-- Unknown Artist
+- Radical Dude 42
+Art Tags:
+- Reckoning  # ? looks similar but unsure if it serves
+             # the same purpose in VE  -via Lilith
+  # i would tag reckoning i guess because thats whats being invoked,
+  # i imagine rd maybe didnt know that wasnt how VE worked at the time
+  # i think it wasnt until vol 4 that the way it worked in ve was revealed
+  #   -via t2k [just for yaml]
+- Arcjec (Vast Error)
 Duration: 02:51
 URLs:
 - https://archive.org/details/VastError_Volume2/17+Dial+Tone.mp3
@@ -191,11 +283,15 @@ Artists:
 - psithurist
 Cover Artists:
 - Radical Dude 42
+Art Tags:
+- Arcjec (Vast Error)
+- Taz (Vast Error)
 Referenced Tracks:
 - Curtain Call
 Duration: 02:26
 URLs:
 - https://vasterror.bandcamp.com/track/curtain-call-psithurists-the-game-isnt-sgrub-remix-2
+- https://www.youtube.com/watch?v=3nKxyOcgg00
 ---
 Track: Striving For A Future
 Artists:
@@ -203,16 +299,37 @@ Artists:
 Cover Artists:
 - Sam Garcia
 Art Tags:
+- Arcjec (Vast Error)
+- Taz (Vast Error)
+- Laivan (Vast Error)
+- Murrit (Vast Error)
+- Dismas (Vast Error)
+- Albion (Vast Error)
+- Repiton (Vast Error)
 - 'cw: blood (abstract)'
 Duration: 02:07
 URLs:
 - https://vasterror.bandcamp.com/track/striving-for-a-future-2
+- https://www.youtube.com/watch?v=s6aRGGFedgA
 ---
 Track: Sortir
 Artists:
 - Husr
 Cover Artists:
 - Sparaze
+Art Tags:
+- Arcjec (Vast Error)
+- Taz (Vast Error)
+- Laivan (Vast Error)
+- Ellsee (Vast Error)
+- Murrit (Vast Error)
+- Jentha (Vast Error)
+- Dismas (Vast Error)
+- Calder (Vast Error)
+- Serpaz (Vast Error)
+- Albion (Vast Error)
+- Sova (Vast Error)
+- Occeus (Vast Error)
 Referenced Tracks:
 - Sortir (Alpha Demo)
 - Curtain Call
@@ -222,20 +339,30 @@ Referenced Tracks:
 Duration: 03:46
 URLs:
 - https://vasterror.bandcamp.com/track/sortir-2
+- https://www.youtube.com/watch?v=CYhXLsNe8EI
+- https://soundcloud.com/user-371879520/sortir
+Commentary: |-
+    <i>Husr:</i> ([SoundCloud description](https://soundcloud.com/user-371879520/sortir), 5/16/2017)
+
+    To go out.
 ---
 Track: Waltz In The Static Void
 Artists:
 - dbnet18
 Cover Artists:
 - Bluebird
+Art Tags:
+- White Noise (Vast Error)
+- The Static (Vast Error)
 Duration: 01:54
 URLs:
 - https://vasterror.bandcamp.com/track/waltz-in-the-static-void-2
+- https://www.youtube.com/watch?v=CLpctu97beI
 ---
-Section: Bonus track
+Aside Section: Bonus track
 ---
 Track: Revelations
-Directory: revelations-vast-error
+Suffix Directory: true
 Additional Names:
 - Name: >-
     BONUS: Revelations
@@ -248,3 +375,4 @@ Referenced Tracks:
 Duration: 02:21
 URLs:
 - https://vasterror.bandcamp.com/track/revelations
+- https://www.youtube.com/watch?v=9JocVvR6XxY

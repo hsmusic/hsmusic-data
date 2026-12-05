@@ -3,6 +3,7 @@ Artists:
 - Circlejourney
 Date: October 30, 2021
 Date Added: April 13, 2024
+Hide Track Section Durations: true
 URLs:
 - https://circlejourney.bandcamp.com/album/flyways
 - https://www.youtube.com/playlist?list=OLAK5uy_kn7zHtQuIZfiFsUCDIdFRoO4RedfPmzNI
@@ -20,10 +21,14 @@ Groups:
 - Circlejourney
 - Beyond
 Commentary: |-
-    <i>Circlejourney:</i>
+    <i>Circlejourney:</i> ([Bandcamp about blurb](https://circlejourney.bandcamp.com/album/flyways))
+
     This is a song about migrating and starting life over after hitting a breakpoint - a single continuous 15-minute track in four parts, structured like a symphony (and yet not).
 ---
+Section: Separate parts
+---
 Track: Rise With the Sun
+Bandcamp Track ID: 581072395
 Duration: 04:11
 URLs:
 - https://circlejourney.bandcamp.com/track/rise-with-the-sun
@@ -32,6 +37,7 @@ URLs:
 - https://music.apple.com/album/rise-with-the-sun/1597858331?i=1597858332
 ---
 Track: Growing Without You
+Bandcamp Track ID: 3863984346
 Duration: 03:15
 URLs:
 - https://circlejourney.bandcamp.com/track/growing-without-you
@@ -40,6 +46,7 @@ URLs:
 - https://music.apple.com/album/walk-into-the-light/1597858331?i=1597858336
 ---
 Track: Walk Into the Light
+Bandcamp Track ID: 121014332
 Duration: 02:46
 URLs:
 - https://circlejourney.bandcamp.com/track/walk-into-the-light
@@ -48,6 +55,7 @@ URLs:
 - https://music.apple.com/album/walk-into-the-light/1597858331?i=1597858336
 ---
 Track: How Far You've Wandered
+Bandcamp Track ID: 2314537520
 Duration: 04:47
 Referenced Tracks:
 - Rise With the Sun
@@ -59,7 +67,13 @@ URLs:
 - https://open.spotify.com/track/25vi2UJlSv7hzkIIUhOSyU
 - https://music.apple.com/album/how-far-youve-wandered/1597858331?i=1597858337
 ---
+Section: Full track
+Description: >-
+    Exclusive to the Bandcamp release, though not a bonus or hidden track.
+---
 Track: Flyways (Full)
+Bandcamp Track ID: 4010743889
+Count In Artist Totals: false
 Duration: 15:02
 Sampled Tracks:
 - Rise With the Sun
@@ -69,5 +83,6 @@ Sampled Tracks:
 URLs:
 - https://circlejourney.bandcamp.com/track/flyways-full
 Commentary: |-
-    <i>Circlejourney:</i>
+    <i>Circlejourney:</i> ([Bandcamp about blurb](https://circlejourney.bandcamp.com/track/flyways-full))
+
     It's all four tracks in a single file...if you prefer to listen to it like that without the breaks

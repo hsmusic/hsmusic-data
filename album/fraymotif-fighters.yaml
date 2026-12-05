@@ -1,6 +1,6 @@
 Album: FRAYMOTIF FIGHTERS
 Date: July 20, 2024
-Date Added: January 29, 2025
+Date Added: January 30, 2025
 URLs:
 - https://sahcon.bandcamp.com/album/fraymotif-fighters
 - https://www.youtube.com/watch?v=LhCf6atTmlA
@@ -18,6 +18,7 @@ Cover Art File Extension: png
 Banner File Extension: png
 Banner Dimensions: 975x180
 Banner Style: |-
+    --short-banner-alignment: 52%;
     image-rendering: pixelated;
     image-rendering: crisp-edges;
 Art Tags:
@@ -35,13 +36,14 @@ Additional Files:
 - Title: Bandcamp banner
   Files:
   - banner.png
-Credit Sources: |-
-    <i>Stuck at Home Con:</i> ([Bandcamp credits blurb](https://sahcon.bandcamp.com/album/fraymotif-fighters))
+Crediting Sources: |-
+    @@ [Bandcamp credits blurb](https://sahcon.bandcamp.com/album/fraymotif-fighters)
 
     Fraymotif Fighters was produced by the SAHCon music team, let by [[artist:yoitscro]], and [[artist:funk-mclovin]] with help from [[artist:rainy]] with music and [[artist:gr1mv4d3r]], [[artist:akisephila]], [[artist:metianull]], and [[artist:anticore2k]] with art.
 ---
 Track: Fraymotif Fighters (Title Theme)
 Directory: fraymotif-fighters
+Bandcamp Track ID: 1008421902
 Artists:
 - Funk McLovin
 Duration: 2:03
@@ -58,8 +60,8 @@ Commentary: |-
     <i>Funk McLovin:</i> ([Bandcamp about blurb](https://sahcon.bandcamp.com/track/fraymotif-fighters-title-theme))
 
     this is based on the smash 4 theme. i love the smash themes. even though i think fraymotif fighters would be a street fighter 2 style fighting game.
-Credit Sources: |-
-    <i>Funk McLovin:</i> ([Bandcamp about blurb](https://sahcon.bandcamp.com/track/fraymotif-fighters-title-theme), excerpt)
+Referencing Sources: |-
+    <i>Funk McLovin:</i> ([Bandcamp about blurb](https://sahcon.bandcamp.com/track/fraymotif-fighters-title-theme))
 
     this is based on the smash 4 theme. [...]
 ---
@@ -70,6 +72,7 @@ Additional Names:
     Thats What Im Class'pectin'
   Annotation: >-
     [SoundCloud](https://soundcloud.com/guffy3/fraymotif-fighters-thats-what-im-classpectin), minus album name
+Bandcamp Track ID: 1366867519
 Artists:
 - Guffy
 Duration: 1:56
@@ -129,38 +132,36 @@ Commentary: |-
 
     in the back part i got it to spell out every aspect, isnt that neat?
 
-    i wanted to do more with troll themes, but i just kinda shoved a [[track:rex-duodecim-angelus|rex duodecim angelus]] in there by the start and end, while the middle gets [[track:showtime-original-mix|showtime]], [[track:aggrieve|aggrieve]], [[track:beatdown-strider-style|beatdown]] and [[track:dissension-original|dissension]] for the kids.
+    i wanted to do more with troll themes, but i just kinda shoved a [[rex duodecim angelus]] in there by the start and end, while the middle gets [[track:showtime-original-mix|showtime]], [[aggrieve]], [[track:beatdown-strider-style|beatdown]] and [[track:dissension-original|dissension]] for the kids.
 
     the horns were the last moment thing i added, and literally add like 15 minutes onto the load time of the session?? its rough out here in pro tools land. i just wanted something to fill space because it felt empty without it, ESPECIALLY the intro.
 
     oh yeah theres also an old vinyl sound going in the background bc there was a texture in those thps3 tracks which was missing and this seemed to give it that? it also helped with the spindown at the end lol
 
-    oh also post deadline i added an organ with some [[track:homestuck-anthem|homestuck anthem]] or whatever
+    oh also post deadline i added an organ with some [[homestuck anthem]] or whatever
 
     mama mia
 
     <i>Guffy:</i> ([HSMusic Discord](https://discord.com/channels/749042497610842152/749067042250031214/1325072771147108473), 1/4/2025)
 
-    i do see you have [[track:homestuck-anthem|Homestuck Anthem]] `# per commentary?`<br>
+    i do see you have [[Homestuck Anthem]] `# per commentary?`<br>
     its in the organ under the aspect spelling out part<br>
     its a little fucked up but its There
 
-    (it could also just be [[track:homestuck|Homestuck]] but i dont remember)<br>
+    (it could also just be [[Homestuck]] but i dont remember)<br>
     (i wrote this thing within like a 16 hour span)
-Credit Sources: |-
-    <i>Guffy:</i> ([Bandcamp about blurb](https://sahcon.bandcamp.com/track/thats-what-im-classspectin-character-select), excerpt)
+Referencing Sources: |-
+    <i>Guffy:</i> ([Bandcamp about blurb](https://sahcon.bandcamp.com/track/thats-what-im-classspectin-character-select))
 
-    [... i] didnt have much time before the deadline lmao? deadline is in a few hours as i write this and i started the track maybe 16 hours ago [...]
-
-    oh also post deadline i added an organ with some [[track:homestuck-anthem|homestuck anthem]] or whatever
+    oh also post deadline i added an organ with some [[homestuck anthem]] or whatever
 
     <i>Guffy:</i> ([HSMusic Discord](https://discord.com/channels/749042497610842152/749067042250031214/1325072771147108473), 1/4/2025)
 
-    i do see you have [[track:homestuck-anthem|Homestuck Anthem]] `# per commentary?`<br>
+    i do see you have [[Homestuck Anthem]] `# per commentary?`<br>
     its in the organ under the aspect spelling out part<br>
     its a little fucked up but its There
 
-    (it could also just be [[track:homestuck|Homestuck]] but i dont remember) [...]
+    (it could also just be [[Homestuck]] but i dont remember) [...]
 ---
 Track: KrabKlash (vs. Karkat)
 Directory: krabklash
@@ -169,6 +170,7 @@ Additional Names:
     KrabKlash
   Annotation: >-
     [SoundCloud](https://soundcloud.com/user-286022888/krabklash)
+Bandcamp Track ID: 266601870
 Artists:
 - gr1mv4d3r
 Duration: 1:17
@@ -182,11 +184,11 @@ Referenced Tracks:
 Commentary: |-
     <i>gr1mv4d3r:</i> ([Bandcamp about blurb](https://sahcon.bandcamp.com/track/krabklash-vs-karkat))
 
-    this is basically just how I envisioned [[track:karkats-theme|karkat’s theme]] (by toby fox) sounding if it was arranged into the style of a fighting game esque track. the middle section references a bit of [[track:sburban-jungle|suburban jungle]] (by michael guy bowman) and there’s a section after that referencing my own track [[track:chr0mmat1kk|chr0mat1kk]] from my fanventure called paradox struck. [you all should read paradox struck.](https://mspfa.com/?s=50076&p=1)
-Credit Sources: |-
-    <i>gr1mv4d3r:</i> ([Bandcamp about blurb](https://sahcon.bandcamp.com/track/krabklash-vs-karkat), excerpt)
+    this is basically just how I envisioned [[karkat’s theme]] (by toby fox) sounding if it was arranged into the style of a fighting game esque track. the middle section references a bit of [[track:sburban-jungle|suburban jungle]] (by michael guy bowman) and there’s a section after that referencing my own track [[track:chr0mmat1kk|chr0mat1kk]] from my fanventure called paradox struck. [you all should read paradox struck.](https://mspfa.com/?s=50076&p=1)
+Referencing Sources: |-
+    <i>gr1mv4d3r:</i> ([Bandcamp about blurb](https://sahcon.bandcamp.com/track/krabklash-vs-karkat))
 
-    this is basically just how I envisioned [[track:karkats-theme|karkat’s theme]] (by [[artist:toby-fox|toby fox]]) sounding if it was arranged into the style of a fighting game esque track. the middle section references a bit of [[track:sburban-jungle|suburban jungle]] (by [[artist:michael-guy-bowman|michael guy bowman]]) and there’s a section after that referencing my own track [[track:chr0mmat1kk|chr0mat1kk]] from my fanventure called [paradox struck](https://mspfa.com/?s=50076&p=1). [...]
+    this is basically just how I envisioned [[karkat’s theme]] (by [[artist:toby-fox|toby fox]]) sounding if it was arranged into the style of a fighting game esque track. the middle section references a bit of [[track:sburban-jungle|suburban jungle]] (by [[artist:michael-guy-bowman|michael guy bowman]]) and there’s a section after that referencing my own track [[track:chr0mmat1kk|chr0mat1kk]] from my fanventure called [paradox struck](https://mspfa.com/?s=50076&p=1). [...]
 ---
 Track: Gale-Force (vs. John)
 Directory: gale-force
@@ -197,6 +199,7 @@ Additional Names:
     Gale-Force
   Annotation: >-
     [SoundCloud](https://soundcloud.com/guffy3/fraymotif-fighters-gale-force), minus album name
+Bandcamp Track ID: 1151150712
 Artists:
 - Guffy
 Duration: 2:15
@@ -219,7 +222,7 @@ Commentary: |-
 
     yoko shimomura's work has this powerful, but beautiful sounding piano, and since i'm doing stuff for John this is a good time for piano
 
-    im borrowing bits from [[track:showtime-original-mix|showtime]], [[track:doctor|doctor]], [[track:sburban-jungle|sburban something]], and [[track:harlequin|harlequin]] in places
+    im borrowing bits from [[track:showtime-original-mix|showtime]], [[doctor]], [[track:sburban-jungle|sburban something]], and [[harlequin]] in places
 
     there was an electric guitar i had which i felt happy with in the intro but Pro Tools crashed and my backup lost a bunch of changes i had made to it i couldnt recover, so it had to say goodbye :(
 
@@ -229,15 +232,15 @@ Commentary: |-
 
     also endings are HARD sometimes dude.
 
-    <i>Guffy:</i> ([HSMusic Discord](https://discord.com/channels/749042497610842152/749067042250031214/1325071423194271807), excerpt, 1/3/2025)
+    <i>Guffy:</i> ([HSMusic Discord](https://discord.com/channels/749042497610842152/749067042250031214/1325071423194271807), 1/3/2025)
 
     yo i wrote this and im doing my best to remember whats what
 
     - 0:00-0:10 - i dont remember if this is a direct reference oops
-    - 0:10-0:13 - [[track:showtime-piano-refrain|showtime (piano refrain)]]
-    - 0:12-0:35 - [[track:doctor|doctor]] [the organ, the piano runs are just embellishment]
+    - 0:10-0:13 - [[showtime (piano refrain)]]
+    - 0:12-0:35 - [[doctor]] [the organ, the piano runs are just embellishment]
     - 0:48-1:10 - ??? [NO IDEA as of this moment, going through backups to try pick it apart]
-    - 1:36-2:00 - [[track:harlequin|harlequin]]
+    - 1:36-2:00 - [[harlequin]]
 
     thankfully i have 150 backups, apparently
 
@@ -248,26 +251,26 @@ Commentary: |-
 
     oh the organ part in that might be arranged from harlequin
 
-    <i>Guffy:</i> ([HSMusic Discord](https://discord.com/channels/749042497610842152/749067042250031214/1325071423194271807), excerpt, 1/4/2025)
+    <i>Guffy:</i> ([HSMusic Discord](https://discord.com/channels/749042497610842152/749067042250031214/1325071423194271807), 1/4/2025)
 
     alright so for gale force its like
 
     - 0:00–0:10 ??? [no reference i think? i do not Remember]
-    - 0:10-0:13 [[track:showtime-piano-refrain|showtime (piano refrain)]]
-    - 0:12-0:35 [[track:doctor|doctor]] [the organ], [[track:showtime-piano-refrain|showtime (piano refrain)]] [the end of some of the piano runs]
-    - 0:35-0:47 [[track:showtime-piano-refrain|showtime (piano refrain)]] [i think this is the piano refrain? [[track:showtime-original-mix|the original mix]] has different embellishments and the refrain specific phrase ending i keep quoting that the original mix doesnt have]
+    - 0:10-0:13 [[showtime (piano refrain)]]
+    - 0:12-0:35 [[doctor]] [the organ], [[showtime (piano refrain)]] [the end of some of the piano runs]
+    - 0:35-0:47 [[showtime (piano refrain)]] [i think this is the piano refrain? [[track:showtime-original-mix|the original mix]] has different embellishments and the refrain specific phrase ending i keep quoting that the original mix doesnt have]
     - 0:47–0:58 ??? [i genuinely have NO idea what this is. could be filler? could be pre-emptive chords for the next part? i have 150 backups of this track working on it and theres an ominous gap where this section was worked on]
-    - 0:58–1:10 [[track:harlequin|harlequin]] [pitch changed and note length fuckery]
+    - 0:58–1:10 [[harlequin]] [pitch changed and note length fuckery]
     - 1:10–1:33 [[track:sburban-jungle|Sburban (something)]]
-    - 1:22–1:36 [[track:showtime-piano-refrain|showtime (piano refrain)]] [again :)]
-    - 1:36–2:00 [[track:harlequin|harlequin]] [this time quicker paced than the first tee hee]
+    - 1:22–1:36 [[showtime (piano refrain)]] [again :)]
+    - 1:36–2:00 [[harlequin]] [this time quicker paced than the first tee hee]
     - 2:02- ??? [this is just the intro again, but without the showtime ending]
-Credit Sources: |-
-    <i>Guffy:</i> ([Bandcamp about blurb](https://sahcon.bandcamp.com/track/gale-force-vs-john), excerpt)
+Referencing Sources: |-
+    <i>Guffy:</i> ([Bandcamp about blurb](https://sahcon.bandcamp.com/track/gale-force-vs-john))
 
     so i took the chance to do something ive wanted to for a while, emulate some kinda yoko shimomura style stuff [...]
 
-    im borrowing bits from [[track:showtime-original-mix|showtime]], [[track:doctor|doctor]], [[track:sburban-jungle|sburban something]], and [[track:harlequin|harlequin]] in places [...]
+    im borrowing bits from [[track:showtime-original-mix|showtime]], [[doctor]], [[track:sburban-jungle|sburban something]], and [[harlequin]] in places [...]
 
     i got stuck with this track a lot and i feel like you can probably hear it by the way its kinda segmented around where i started playing with motifs and sections from other john-related songs but i'd like to think it works out.
 
@@ -277,6 +280,7 @@ Credit Sources: |-
 ---
 Track: Wicked Wax Warrior (vs. Dave)
 Directory: wicked-wax-warrior
+Bandcamp Track ID: 1678713821
 Artists:
 - anticore2k
 Duration: 1:30
@@ -291,7 +295,8 @@ Additional Names:
 - Name: >-
     Even In Battle
   Annotation: >-
-    [SoundCloud](https://soundcloud.com/latadenata/even-in-battle)
+    [SoundCloud](https://web.archive.org/web/20250510003004/https://soundcloud.com/latadenata/even-in-battle)
+Bandcamp Track ID: 3475357677
 Artists:
 - Latadenata
 Duration: 2:51
@@ -312,7 +317,7 @@ Commentary: |-
 
     one thing i knew i had to do was using those typical soundfont orchestra hits you can hear in a lot of retro videogame music to give it some intensity just as a real fight would, well i mean, i guess they’re mostly intense idk i have never been to a fight maybe i should try
 
-    the next thing for me was using the two songs i find more recognizable for rose: [[track:even-in-death|Even in death]] and [[track:derse-dreamers|Derse Dreamers]]
+    the next thing for me was using the two songs i find more recognizable for rose: [[Even in death]] and [[Derse Dreamers]]
 
     of course, derse dreamers is (allegedly) dave’s theme too, but who looks bigger on the cover art? exactly.
 
@@ -321,14 +326,14 @@ Commentary: |-
     i mostly tried to use violins and pianos since those are the two instruments i find most fitting for rose (and also used staccato violins to emphasize intensity and raw epicness)
 
     for the bass and the even in death main melody i used more retro-like sounds (touhou soundfont bass and a generic square layered with a soundfont piano-y thingy) since i find fighting games are usually generally thought more as 2D retro pixelart games than anything.
-Credit Sources: |-
-    <i>Latadenata:</i> ([Bandcamp about blurb](https://sahcon.bandcamp.com/track/even-in-battle-vs-rose), excerpt)
+Referencing Sources: |-
+    <i>Latadenata:</i> ([Bandcamp about blurb](https://sahcon.bandcamp.com/track/even-in-battle-vs-rose))
 
     [...] I was kinda new to this “fighting game music style”, making it hard for me to picture how the song would go
 
     one thing i knew i had to do was using those typical soundfont orchestra hits you can hear in a lot of retro videogame music to give it some intensity just as a real fight would [...]
 
-    the next thing for me was using the two songs i find more recognizable for rose: [[track:even-in-death|Even in death]] and [[track:derse-dreamers|Derse Dreamers]] [...] i pretty much just used their beginning melodies as the main melodies of each part because they’re recognizable and are also hard as fuck [...]
+    the next thing for me was using the two songs i find more recognizable for rose: [[Even in death]] and [[Derse Dreamers]] [...] i pretty much just used their beginning melodies as the main melodies of each part because they’re recognizable and are also hard as fuck [...]
 
     for the bass and the even in death main melody i used more retro-like sounds (touhou soundfont bass and a generic square layered with a soundfont piano-y thingy) [...]
 ---
@@ -339,6 +344,7 @@ Additional Names:
     HADRON COLLIDER (vs JADE)
   Annotation: >-
     [SoundCloud](https://soundcloud.com/metianull/hadron-collider)
+Bandcamp Track ID: 754947674
 Artists:
 - METIANULL
 Duration: 2:55
@@ -360,6 +366,7 @@ Additional Names:
     Sugar Rush (Vs. Jane)
   Annotation: >-
     [YouTube](https://www.youtube.com/watch?v=39KXnY8KynY), minus album name
+Bandcamp Track ID: 515172788
 Artists:
 - Rainy
 Duration: 2:20
@@ -370,18 +377,18 @@ Referenced Tracks:
 - First Steps
 - track:lifesaver-stlap2
 Commentary: |-
-    <i>Rainy:</i> ([YouTube description](https://www.youtube.com/watch?v=39KXnY8KynY), excerpt)
+    <i>Rainy:</i> ([YouTube description](https://www.youtube.com/watch?v=39KXnY8KynY))
 
     I was asked to write commentary for the two tracks, so here you go. I’ve always had a soft spot for Jane, so taking on the task of writing a strife theme for here was something I didn’t even need to think about. As one can probably hear, the track has heavy influence from the Kirby series. The goofy, saccharine sound of those soundtracks fit Jane’s silly personality, so I had to go for it. I initially wanted to do something more in the style of Flashygoodness but gave up lol. This song also sees me revisiting a fansong I wrote in 2018 called [[track:lifesaver-stlap2|“Lifesaver”]] which was on the now delisted album [[album:stlap2|Stable Timeloops and Paradoxes 2]]. Coming back to melodies that I wrote 6 years ago feels odd but doing really made me appreciate how far I’ve come since then.
-Credit Sources: |-
-    <i>Rainy:</i> ([YouTube description](https://www.youtube.com/watch?v=39KXnY8KynY), excerpt)
+Referencing Sources: |-
+    <i>Rainy:</i> ([YouTube description](https://www.youtube.com/watch?v=39KXnY8KynY))
 
     [...] As one can probably hear, the track has heavy influence from the Kirby series. The goofy, saccharine sound of those soundtracks fit Jane’s silly personality, so I had to go for it. [...]
 
-    <i>Rainy:</i> ([YouTube description](https://www.youtube.com/watch?v=39KXnY8KynY), excerpt)
+    <i>Rainy:</i> ([YouTube description](https://www.youtube.com/watch?v=39KXnY8KynY))
 
     References:<br>
-    [[track:first-steps|"First Steps"]] by [[artist:david-ellis]]<br>
+    [[="First Steps"]] by [[artist:david-ellis]]<br>
     [[track:lifesaver-stlap2|"Lifesaver"]] by [[artist:rainy]]
 ---
 Track: Hopy Orders (Be JUST Be HEROIC or be DEAD)
@@ -390,6 +397,7 @@ Additional Names:
     Hopy Orders (Be JUST or be HEROIC or be DEAD.)
   Annotation: >-
     [SoundCloud](https://soundcloud.com/tee-vee-novae/hopy-orders)
+Bandcamp Track ID: 3920601855
 Artists:
 - Tee-vee
 Duration: 3:07
@@ -401,15 +409,15 @@ Referenced Tracks:
 - Stress
 - Moonsetter
 Commentary: |-
-    <i>Tee-vee:</i> ([Bandcamp about blurb](https://sahcon.bandcamp.com/track/hopy-orders-be-just-be-heroic-or-be-dead), excerpt)
+    <i>Tee-vee:</i> ([Bandcamp about blurb](https://sahcon.bandcamp.com/track/hopy-orders-be-just-be-heroic-or-be-dead))
 
     A battle theme featuring a bunch of Dirk-centric themes. I've always loved [[Now I'm a Villain]] from Beyond Canon and it was the perfect time for me to do something using bits from this song.
 
     I didn't have that many references or inspirations making this track, the guitars make it somewhat Daisuke Ishiwatari sounding I suppose but honestly the title I came up with afterwards is the most Guilty Gear inspired thing here actually haha. The middle section was more inspired by the more industrial tracks from Tekken games but I feel like it ended up sounding more like something between Mortal Kombat and Persona 2.
 
     Except for the guitars, all instruments are either from the Roland Cloud JV-1080 plugin or loops from Distorted Reality, Methods of Mayhem and [[flash:338|Dave's beat machine]].
-Credit Sources: |-
-    <i>Tee-vee:</i> ([Bandcamp about blurb](https://sahcon.bandcamp.com/track/hopy-orders-be-just-be-heroic-or-be-dead), excerpt)
+Referencing Sources: |-
+    <i>Tee-vee:</i> ([Bandcamp about blurb](https://sahcon.bandcamp.com/track/hopy-orders-be-just-be-heroic-or-be-dead))
 
     A battle theme featuring a bunch of Dirk-centric themes. I've always loved [[Now I'm a Villain]] from [[album:beyond-canon|Beyond Canon]] [...]
 
@@ -417,15 +425,16 @@ Credit Sources: |-
 
     Except for the guitars, all instruments are either from the Roland Cloud JV-1080 plugin or loops from Distorted Reality, Methods of Mayhem and [[flash:338|Dave's beat machine]].
 
-    <i>Tee-vee:</i> ([Bandcamp about blurb](https://sahcon.bandcamp.com/track/hopy-orders-be-just-be-heroic-or-be-dead), excerpt)
+    <i>Tee-vee:</i> ([Bandcamp about blurb](https://sahcon.bandcamp.com/track/hopy-orders-be-just-be-heroic-or-be-dead))
 
     References:<br>
-    [[track:now-im-a-villain|Now I'm a Villain]] by [[artist:david-ellis]]<br>
-    [[track:stress|Stress]] by [[artist:buzinkai]] and [[artist:toby-fox]]<br>
-    [[track:moonsetter|Moonsetter]] by [[artist:toby-fox]]
+    [[Now I'm a Villain]] by [[artist:david-ellis]]<br>
+    [[Stress]] by [[artist:buzinkai]] and [[artist:toby-fox]]<br>
+    [[Moonsetter]] by [[artist:toby-fox]]
 ---
 Track: Nyantusion (vs. Roxy)
 Directory: nyantusion
+Bandcamp Track ID: 4064543668
 Artists:
 - Funk McLovin
 Duration: 1:38
@@ -443,6 +452,7 @@ Additional Names:
     What a Daring Hunt! (Vs. Jake)
   Annotation: >-
     [YouTube](https://www.youtube.com/watch?v=39KXnY8KynY), minus album name
+Bandcamp Track ID: 1783301373
 Artists:
 - Rainy
 Duration: 2:46
@@ -452,31 +462,32 @@ URLs:
 Referenced Tracks:
 - Dissension (Original)
 Commentary: |-
-    <i>Rainy:</i> ([YouTube description](https://www.youtube.com/watch?v=P1mlA031u60), excerpt)
+    <i>Rainy:</i> ([YouTube description](https://www.youtube.com/watch?v=P1mlA031u60))
 
     I knew I wanted Jake’s theme to pull influence from dramatic sounding anime and game music. When I was writing the track, it was around the time the Marvel vs Capcom collection got announced and was discovering the Marvel Super Heroes soundtrack by Yuki Iwai for the first time. Consequently, this song took heavy inspiration from Captain America’s theme with some additional influence from the Mega Man X soundtrack. Jake's the kind of dork who I could imagine running around his room singing anime openings while imagining himself in epic fights, so I wanted to channel that energy into the song. Of the two tracks I did for this album, this is handily my favorite of them.
-Credit Sources: |-
-    <i>Rainy:</i> ([YouTube description](https://www.youtube.com/watch?v=P1mlA031u60), excerpt)
-
-    [...] When I was writing the track, it was around the time the Marvel vs Capcom collection got announced and was discovering the Marvel Super Heroes soundtrack by Yuki Iwai for the first time. Consequently, this song took heavy inspiration from Captain America’s theme with some additional influence from the Mega Man X soundtrack. [...]
-
-    <i>Rainy:</i> ([YouTube description](https://www.youtube.com/watch?v=P1mlA031u60), excerpt)
-
-    References:<br>
-    "Dissension" by [[artist:david-ko]]
 
     <i>Quasar Nebula:</i> (wiki editor, 10/5/2024)
 
     Bandcamp commentary on this track appears to be accidentally duplicated from Tee-vee's track [[track:hopy-orders-be-just-be-heroic-or-be-dead]], so it's not included here.
 
-    <i>Rainy:</i> ([HSMusic Discord](https://discord.com/channels/749042497610842152/779895315750715422/1292114043204665457))
+    <i>Rainy:</i> ([HSMusic Discord](https://discord.com/channels/749042497610842152/779895315750715422/1292114043204665457), 10/5/2024)
 
     Yeah I don't know what happened to my commentary for both songs because I'm pretty sure one of them is copy and pasted from another song I didn't work on
 
     If you want my commentary just check my YouTube uploads cause it has all of that there
+Referencing Sources: |-
+    <i>Rainy:</i> ([YouTube description](https://www.youtube.com/watch?v=P1mlA031u60))
+
+    [...] When I was writing the track, it was around the time the Marvel vs Capcom collection got announced and was discovering the Marvel Super Heroes soundtrack by Yuki Iwai for the first time. Consequently, this song took heavy inspiration from Captain America’s theme with some additional influence from the Mega Man X soundtrack. [...]
+
+    <i>Rainy:</i> ([YouTube description](https://www.youtube.com/watch?v=P1mlA031u60))
+
+    References:<br>
+    "Dissension" by [[artist:david-ko]]
 ---
 Track: Try Me, L8ser!!!!!!!! (vs. Vriska)
 Directory: try-me-l8ser
+Bandcamp Track ID: 2752303998
 Artists:
 - GRYSCL
 Duration: 2:42
@@ -489,6 +500,7 @@ URLs:
 ---
 Track: Objection; The Opposing Counsel is No Longer Alive (vs. Terezi)
 Directory: objection-the-opposing-counsel-is-no-longer-alive
+Bandcamp Track ID: 1821356658
 Artists:
 - SleeveAce22
 Duration: 2:00
@@ -503,17 +515,17 @@ Additional Names:
 - Name: >-
     Bloodsucker Brawl (SAHcon)
   Annotation: >-
-    [SoundCloud](https://soundcloud.com/witchs-cadence/fraymotif-fighters-bloodsucker-brawl-sahcon), minus album name
+    [SoundCloud](https://web.archive.org/web/20250313190141/https://soundcloud.com/witchs-cadence/fraymotif-fighters-bloodsucker-brawl-sahcon), minus album name
 - Name: >-
     Bloodsucker brawl
   Annotation: >-
     [composer's YouTube title](https://www.youtube.com/watch?v=TLM03OY7ARM), minus album name & quotes
+Bandcamp Track ID: 120666171
 Artists:
 - Witch's Cadence
 Duration: 2:53
 URLs:
 - https://sahcon.bandcamp.com/track/bloodsucker-brawl-vs-kanaya
-- https://soundcloud.com/witchs-cadence/fraymotif-fighters-bloodsucker-brawl-sahcon
 - https://www.youtube.com/watch?v=TLM03OY7ARM
 Commentary: |-
     <i>Witch's Cadence:</i> ([Bandcamp about blurb](https://sahcon.bandcamp.com/track/bloodsucker-brawl-vs-kanaya) / [YouTube description](https://www.youtube.com/watch?v=TLM03OY7ARM))
@@ -522,15 +534,16 @@ Commentary: |-
 
     It's a kanaya song, and I was recommended to do something gothic for her, so of course there's some church organs. Oh also I played a lot of guitar in this. Some of it is kinda goofy in it's execution but it's whatever. Still really happy with how it turned out even if it was a little rushed, and is kinda messy. But. . .<br>
     I'll take the few wins that I can get!!
-Credit Sources: |-
-    <i>Witch's Cadence:</i> ([Bandcamp about blurb](https://sahcon.bandcamp.com/track/bloodsucker-brawl-vs-kanaya), excerpt)
 
-    It's a kanaya song, and I was recommended to do something gothic for her, so of course there's some church organs. [...]
+    <i>Witch's Cadence:</i> ([SoundCloud description](https://web.archive.org/web/20250313190141/https://soundcloud.com/witchs-cadence/fraymotif-fighters-bloodsucker-brawl-sahcon))
+
+    SAHcon this guitar riff, BITCH
 ---
 Track: 'Midnight Carnage (BOSS: Bec Noir)'
 Directory: midnight-carnage
 Additional Names:
 - MIDNIGHT CARNAGE (name in commentary)
+Bandcamp Track ID: 2325492515
 Artists:
 - Levc
 Duration: 4:11
@@ -549,17 +562,17 @@ Commentary: |-
 
     A song dedicated Jack Noir (D.O.G. Mode)
 
-    I wanted to make a song that makes you feel cool while fighting. So the use of metal guitars + Jazz was a really good choice to evoke that feeling while also fitting into the Jack aesthetic. This is also why I didn't go with a straight version of the [[track:black|"BLACK"]] motif.
+    I wanted to make a song that makes you feel cool while fighting. So the use of metal guitars + Jazz was a really good choice to evoke that feeling while also fitting into the Jack aesthetic. This is also why I didn't go with a straight version of the [["BLACK"]] motif.
 
     While totally cool, it is a really cheesy pick to go with the really straight forward version of the iconic melody. It needs to make you feel like ANIME IS REAL. So a song that takes that motif and "evolves" it will make you ASCEND to the sky as you wavedash into that bastard. (IDK about fighting game lingo...)
 
     Oh, and it's also based on [[track:walk-stab-walk-r-and-e|"Walk-Stab-Walk"]] because, of course it would.
 
     ([[artist:funk-mclovin|Funk]] said it would work with some lyrics, can someone do that pls? thanks.)
-Credit Sources: |-
-    <i>Levc:</i> ([Bandcamp about blurb](https://sahcon.bandcamp.com/track/midnight-carnage-boss-bec-noir), excerpt)
+Referencing Sources: |-
+    <i>Levc:</i> ([Bandcamp about blurb](https://sahcon.bandcamp.com/track/midnight-carnage-boss-bec-noir))
 
-    I wanted to make a song that makes you feel cool while fighting. [...] This is also why I didn't go with a straight version of the [[track:black|"BLACK"]] motif.
+    I wanted to make a song that makes you feel cool while fighting. [...] This is also why I didn't go with a straight version of the [["BLACK"]] motif.
 
     While totally cool, it is a really cheesy pick to go with the really straight forward version of the iconic melody. It needs to make you feel like ANIME IS REAL. So a song that takes that motif and "evolves" it will make you ASCEND to the sky as you wavedash into that bastard. [...]
 
@@ -569,14 +582,15 @@ Credit Sources: |-
 
     Just noticed something <br>
     Midnight carnage doesn't list it but it 100% references levc's other song, "The one who should pay is"<br>
-    errr I mean [[track:the-person-that-should-pay-is|the person that should pay is]]<br>
+    errr I mean [[the person that should pay is]]<br>
     That's the og on his channel
 
     <i>Witch's Cadence:</i> ([HSMusic Discord](https://discord.com/channels/749042497610842152/749067042250031214/1326197636323217420), 1/6/2025)
 
-    The main little bit of [[track:the-person-that-should-pay-is|the person that should pay is]] plays like right after 1:00
+    The main little bit of [[the person that should pay is]] plays like right after 1:00
 ---
 Track: Pumpkin Party in Sea Hitler's Water Apocalypse (1982 Cabinet Rip)
+Bandcamp Track ID: 4221441023
 Artists:
 - Tokes Chum
 Contributors:
@@ -594,8 +608,8 @@ Commentary: |-
     <i>Funk McLovin:</i> ([Bandcamp about blurb](https://sahcon.bandcamp.com/track/pumpkin-party-in-sea-hitlers-water-apocalypse-1982-cabinet-rip))
 
     FUNK'S NOTE: I don't know who made this. I believe it's one of the other artists using a pseudonym. "Tokes Chum" the artist is an acronym of Homestuck. LOL
-Credit Sources: |-
-    <i>Funk McLovin:</i> ([Bandcamp about blurb](https://sahcon.bandcamp.com/track/pumpkin-party-in-sea-hitlers-water-apocalypse-1982-cabinet-rip), excerpt)
+Crediting Sources: |-
+    <i>Funk McLovin:</i> ([Bandcamp about blurb](https://sahcon.bandcamp.com/track/pumpkin-party-in-sea-hitlers-water-apocalypse-1982-cabinet-rip))
 
     I don't know who made this. I believe it's one of the other artists using a pseudonym. [...]
 ---
@@ -606,6 +620,7 @@ Additional Names:
     The Rainbow Maw (Vs. Lord English)
   Annotation: >-
     [SoundCloud](https://soundcloud.com/akisephila/the-rainbow-maw), minus album name
+Bandcamp Track ID: 1442234136
 Artists:
 - Akisephila
 Duration: 3:16
@@ -627,6 +642,7 @@ Directory: one-last-strife-credits
 Additional Names:
 - Name: One Last Strife (16bit)
   Annotation: name in commentary
+Bandcamp Track ID: 2603717612
 Artists:
 - Levc
 Duration: 3:05

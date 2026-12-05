@@ -5,15 +5,15 @@ Artists:
 Date: August 1, 2012
 Date Added: November 15, 2019
 URLs:
-- https://homestuck.bandcamp.com/album/symphony-impossible-to-play-with-medium
+- https://homestuck.bandcamp.com/album/symphony-impossible-to-play
 - https://www.youtube.com/watch?v=CGj-hDDFktI
 - https://www.youtube.com/playlist?list=PLnVpmehyaOFbZGlJ_NhUuG0yPfBRzFpfv
 Cover Artists:
 - Tavia Morra
 Cover Art File Extension: png
 Art Tags:
+- Violin
 - Reckoning
-- Cello
 - 'Rainbow Falls, NY'
 Color: '#dd5544'
 Groups:
@@ -24,6 +24,8 @@ Banner Artists:
 - Niklink (edits for wiki)
 Banner Dimensions: 1100x200
 Banner File Extension: png
+Banner Style: |-
+    --short-banner-alignment: 49%;
 Wallpaper Artists:
 - Homestuck
 - Quasar Nebula (edits for wiki)
@@ -49,13 +51,13 @@ Additional Files:
   - symphonyimpossibletoplaywallpaper1680x1050.jpg
   - symphonyimpossibletoplaywallpaper1920x1080.jpg
 Commentary: |-
-    <i>Andrew Hussie:</i> ([MSPA news post](https://web.archive.org/web/20120818182915/http://www.mspaintadventures.com:80/), excerpt)
+    <i>Andrew Hussie:</i> ([MSPA news post](https://web.archive.org/web/20120818182915/http://www.mspaintadventures.com:80/))
 
     <b>Solo Month + Problem Sleuth Volume 4</b>
 
-    First album of the month: Symphony Impossible to Play by [[artist:clark-powell|Clark Powell]], who was also responsible for the album [[album:medium|"Medium"]], [[track:homestuck-anthem|"Homestuck Anthem"]] and quite a few other HS tracks. [[album:one-year-older|Next solo album coming in a couple weeks.]]
+    First album of the month: Symphony Impossible to Play by [[artist:clark-powell|Clark Powell]], who was also responsible for the album [[album:medium|"Medium"]], [["Homestuck Anthem"]] and quite a few other HS tracks. [[album:one-year-older|Next solo album coming in a couple weeks.]]
 
-    <i>Homestuck:</i> ([Bandcamp credits blurb](https://web.archive.org/web/20120802173203/https://homestuck.bandcamp.com/album/symphony-impossible-to-play))
+    @@ [Bandcamp credits blurb](https://homestuck.bandcamp.com/album/symphony-impossible-to-play)
 
     Cover art by [[artist:tavia-morra]]
 
@@ -66,10 +68,11 @@ Commentary: |-
 ---
 Track: I - Overture
 Directory: overture
+Bandcamp Track ID: 570732280
 Duration: 7:00
 URLs:
-- https://homestuck.bandcamp.com/track/i-overture-2
-- https://youtu.be/Fi311fNF09w
+- https://homestuck.bandcamp.com/track/i-overture
+- https://www.youtube.com/watch?v=Fi311fNF09w
 Referenced Tracks:
 - Endless Climb
 - Crystalanthemums
@@ -85,35 +88,38 @@ Referenced Tracks:
 Track: II - Sarabande
 Directory: sarabande
 Suffix Directory: true
+Bandcamp Track ID: 2342265878
 Contributors:
 - Erik Scheele (piano)
 Duration: 2:36
 URLs:
-- https://homestuck.bandcamp.com/track/ii-sarabande-2
-- https://youtu.be/iADicSzT0VE
+- https://homestuck.bandcamp.com/track/ii-sarabande
+- https://www.youtube.com/watch?v=iADicSzT0VE
 Referenced Tracks:
 - track:sarabande-vol5
 ---
 Track: III - Serenade
 Directory: serenade
 Suffix Directory: true
+Bandcamp Track ID: 1941907445
 Duration: 5:44
 URLs:
-- https://homestuck.bandcamp.com/track/iii-serenade-2
-- https://youtu.be/wjvxf4QiHfU
+- https://homestuck.bandcamp.com/track/iii-serenade
+- https://www.youtube.com/watch?v=wjvxf4QiHfU
 Referenced Tracks:
 - Serenade
 - track:ruins
 ---
 Track: IV - Anthem
 Directory: anthem
+Bandcamp Track ID: 303457628
 Duration: 3:48
 URLs:
-- https://homestuck.bandcamp.com/track/iv-anthem-2
-- https://youtu.be/FaT8T3030mA
+- https://homestuck.bandcamp.com/track/iv-anthem
+- https://www.youtube.com/watch?v=FaT8T3030mA
 Referenced Tracks:
 - Homestuck Anthem
 MIDI Project Files:
-- Title: MIDI by IronInvoker47 (piano)
-  Files:
-  - 'Anthem - IronInvoker47 (piano).mid'
+- Title: MIDI (piano)
+  Artists: [IronInvoker47]
+  Files: [Anthem - IronInvoker47 (piano).mid]

@@ -2,7 +2,7 @@ Album: In Isolation
 Artists:
 - David Ellis
 Date: October 30, 2013
-Date Added: January 29, 2025
+Date Added: January 30, 2025
 URLs:
 - https://alunaticsdaydream.bandcamp.com/album/in-isolation
 Cover Artists:
@@ -24,14 +24,6 @@ Commentary: |-
     Recorded in February 2011<br>
     Additional overdubs and mixing done in 2012/2013.
 
-    <i>David Ellis:</i> ([Bandcamp credits blurb](https://alunaticsdaydream.bandcamp.com/album/in-isolation))
-
-    Words and Music by [[artist:david-ellis]]
-
-    [[artist:malik-refaat]]: Saxophones on [[track:our-choice|'Our Choice']] and [[track:last-message|'Last Message']]
-
-    Artwork by [[artist:tom-yorath]]
-
     <i>David Ellis:</i> ([Tumblr](https://alunaticsdaydream.tumblr.com/post/65531001748/in-isolation-by-a-lunatics-daydream-i-now-have), 10/30/2013)
 
     <b>[In Isolation by A Lunatic's Daydream](https://alunaticsdaydream.bandcamp.com/album/in-isolation)</b>
@@ -45,12 +37,19 @@ Commentary: |-
     Also [[artist:malik-refaat]] makes an appearance playing saxophone on [[Our Choice|'Our Choice']] and [[Last Message|'Last Message']].
 
     Artwork by [[artist:tom-yorath]].
----
-Section: Main album
+Crediting Sources: |-
+    @@ [Bandcamp credits blurb](https://alunaticsdaydream.bandcamp.com/album/in-isolation)
+
+    Words and Music by [[artist:david-ellis]]
+
+    [[artist:malik-refaat]]: Saxophones on [['Our Choice']] and [['Last Message']]
+
+    Artwork by [[artist:tom-yorath]]
 ---
 Track: Launch
 Directory: launch-in-isolation
 Always Reference By Directory: true
+Bandcamp Track ID: 977339965
 Duration: 5:09
 URLs:
 - https://alunaticsdaydream.bandcamp.com/track/launch
@@ -58,6 +57,7 @@ URLs:
 Track: Eclipsed
 Directory: eclipsed-in-isolation
 Always Reference By Directory: true
+Bandcamp Track ID: 1559532080
 Duration: 2:26
 URLs:
 - https://alunaticsdaydream.bandcamp.com/track/eclipsed
@@ -81,6 +81,7 @@ Lyrics: |-
 Track: Explorers
 Directory: explorers-in-isolation
 Always Reference By Directory: true
+Bandcamp Track ID: 3641039362
 Duration: 4:57
 URLs:
 - https://alunaticsdaydream.bandcamp.com/track/explorers
@@ -119,6 +120,7 @@ Lyrics: |-
 Track: Homesick
 Directory: homesick-in-isolation
 Always Reference By Directory: true
+Bandcamp Track ID: 3481962093
 Duration: 2:25
 URLs:
 - https://alunaticsdaydream.bandcamp.com/track/homesick
@@ -134,11 +136,13 @@ Lyrics: |-
 Track: Generations
 Directory: generations-in-isolation
 Always Reference By Directory: true
+Bandcamp Track ID: 162976203
 Duration: 4:23
 URLs:
 - https://alunaticsdaydream.bandcamp.com/track/generations
 ---
 Track: We Turned Around
+Bandcamp Track ID: 1538652919
 Duration: 2:13
 URLs:
 - https://alunaticsdaydream.bandcamp.com/track/we-turned-around
@@ -168,6 +172,7 @@ Lyrics: |-
 Track: Outside
 Directory: outside-in-isolation
 Always Reference By Directory: true
+Bandcamp Track ID: 583309250
 Duration: 6:54
 URLs:
 - https://alunaticsdaydream.bandcamp.com/track/outside
@@ -208,6 +213,7 @@ Lyrics: |-
     with daydreams to touch the stars.
 ---
 Track: Our History
+Bandcamp Track ID: 31630519
 Duration: 3:14
 URLs:
 - https://alunaticsdaydream.bandcamp.com/track/our-history
@@ -233,6 +239,7 @@ Lyrics: |-
     No longer tethered to our history
 ---
 Track: Our Choice
+Bandcamp Track ID: 2264115344
 Duration: 3:24
 Contributors:
 - Malik Refaat (tenor saxophone)
@@ -240,6 +247,7 @@ URLs:
 - https://alunaticsdaydream.bandcamp.com/track/our-choice
 ---
 Track: Last Message
+Bandcamp Track ID: 1048634198
 Duration: 5:53
 Contributors:
 - Malik Refaat (alto saxophone)
@@ -278,6 +286,7 @@ Lyrics: |-
     'till we die.
 ---
 Track: Another World
+Bandcamp Track ID: 3838180729
 Duration: 4:17
 URLs:
 - https://alunaticsdaydream.bandcamp.com/track/another-world
@@ -322,7 +331,7 @@ Lyrics: |-
     No longer holding on in quiet desperation
     'cause we just watch the stars go by.
 ---
-Section: Bonus track
+Aside Section: Bonus track
 ---
 Track: Your Orbit
 Additional Names:
@@ -334,6 +343,7 @@ Additional Names:
     Escape Velocity (Bonus)
   Annotation: >-
     [SoundCloud](https://soundcloud.com/a-lunatics-daydream/escape-velocity-bonus)
+Bandcamp Track ID: 2834690111
 Sampled Tracks:
 - track:tunnel-ambience-timbre
 Duration: 2:44
@@ -347,8 +357,8 @@ Lyrics: |-
     Or will the sun pull me back 'round so I can make another pass
 
     And I'd give all I knew for one more night with you.
-Credit Sources: |-
-    <i>David Ellis:</i> ([SoundCloud description](https://soundcloud.com/a-lunatics-daydream/escape-velocity-bonus), excerpt, 3/7/2011)
+Referencing Sources: |-
+    @@ [SoundCloud description](https://soundcloud.com/a-lunatics-daydream/escape-velocity-bonus), 3/7/2011
 
     Creative Commons samples:<br>
     [[track:tunnel-ambience-timbre|"Tunnel Ambience"]] by [[artist:timbre]]

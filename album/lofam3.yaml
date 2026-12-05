@@ -80,6 +80,8 @@ Commentary: |-
 Banner Artists:
 - Lunise
 Banner Dimensions: 1100x203
+Banner Style: |-
+    --short-banner-alignment: 65%;
 Banner File Extension: png
 Cover Art File Extension: png
 Track Art File Extension: png
@@ -107,46 +109,50 @@ Section: Disk 1
 Track: ˚ Disk 1 ˚
 Directory: disk1
 Suffix Directory: true
+Bandcamp Track ID: 3817480383
 Artists:
 - Veritas Unae
 Duration: 0:24
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/disk-1-2
-- https://youtu.be/o3cpnDkAhFY
+- https://www.youtube.com/watch?v=o3cpnDkAhFY
 Referenced Tracks:
 - Violet and Gold
 ---
 Track: The Delicate Art of Temporal Manipulation
+Bandcamp Track ID: 863206493
 Artists:
 - Eston Schweickart
 Duration: 4:18
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/the-delicate-art-of-temporal-manipulation
-- https://youtu.be/52uozC1h_YU
+- https://www.youtube.com/watch?v=52uozC1h_YU
 Cover Artists:
 - dodostad
 Cover Art File Extension: jpg
 Art Tags:
-- Calliope
+- Calliope (ghost)
+- Callie Ohpeee
 - Lord English
 Commentary: |-
-    <i>dodostad:</i> (track artist, booklet commentary)
+    <i>dodostad:</i> (booklet commentary)
 
     I want so very badly to draw cherubs, Lord English chasing down poor Calliope.
 
-    <i>Brad Griffin:</i> (booklet editor)
+    <i>[[artist:brad-griffin]], booklet editor:</i> (booklet commentary)
 
     Hi there. I am the guy doing the commentary booklet again. This is one of the few tracks where either the musician or artist didn't leave commentary. Though there aren't enough free pages for an epic tale [[track:cuddlefish|like last time]], I figure I can find something to put to fill in the blanks.
 
     Some cool time-reversal effects in this track. Very reminiscent of the [[album:the-felt|Felt album]]. Cool art, too. Always like Ella's stuff.
 ---
 Track: Bite the Apple
+Bandcamp Track ID: 764786411
 Artists:
 - Nice Wizard
 Duration: 4:21
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/bite-the-apple
-- https://youtu.be/ifulxtLc1_o
+- https://www.youtube.com/watch?v=ifulxtLc1_o
 - https://soundcloud.com/nicewizard/bite-the-apple
 Cover Artists:
 - inimitable-nectar
@@ -158,7 +164,7 @@ Commentary: |-
 
     Hey there! Bite the Apple is a song about John going from being a goofy kid playing the piano to a goofy kid being launched into SBURB! For me, this was an incredibly refreshing song to write, and I still find it refreshing to listen to! You might even call it... A Breath of fresh Heir. I'm so sorry, I'll never make puns again. Thanks for listening!
 
-    <i>Brad Griffin:</i> (booklet editor)
+    <i>[[artist:brad-griffin]], booklet editor:</i> (booklet commentary)
 
     In this piece, John is biting the apple. Clever!
 
@@ -171,12 +177,13 @@ Commentary: |-
     <img src="media/misc/bite-the-apple-alt.jpg" width="300">
 ---
 Track: Planet Cracker
+Bandcamp Track ID: 726009054
 Artists:
 - Colin Stanfill
 Duration: 1:40
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/planet-cracker
-- https://youtu.be/2RXMevfxCPg
+- https://www.youtube.com/watch?v=2RXMevfxCPg
 Cover Artists:
 - awakesleeping
 Cover Art File Extension: jpg
@@ -190,30 +197,30 @@ Art Tags:
 Referenced Tracks:
 - Sunsetter
 Commentary: |-
-    <i>Colin Stanfill:</i> (composer, booklet commentary)
+    <i>Colin Stanfill:</i> (booklet commentary)
 
     I wrote this song as an art exchange for redux on the forums who wanted more [[Sunsetter|sunsetter]] remixes.
 
-    <i>awakesleeping:</i> (track artist)
+    <i>awakesleeping:</i> (booklet commentary)
 
     When I first saw the track's name on it's own I thought of Caliborn's planet quest, but I thought this song was too upbeat for that, so I went with a Derse and Prospit's moons exploding and the Alphas reaching godtier. I really enjoyed drawing Jake and Jane's face. Drawing Derse and Prospit was quite the challenge but I hope I managed something recognizable! I tried to include some pixely elements and most of the godtier update (unfortunately I couldn't find a place for Jake's crotch but hey we all know why he's so shocked).
 ---
 Track: I'm Not a Hero
+Bandcamp Track ID: 1426390971
 Artists:
 - Robyo
 Duration: 5:32
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/im-not-a-hero
-- https://youtu.be/2PBxH568OIE
+- https://www.youtube.com/watch?v=2PBxH568OIE
 Cover Artists:
-- infinitymechanism
-Cover Art Dimensions: 785x893
+- infinityMechanism
 Art Tags:
 - Dave
 Referenced Tracks:
 - Upward Movement (Dave Owns)
 Commentary: |-
-    <i>Brad Griffin:</i> (booklet editor)
+    <i>[[artist:brad-griffin]], booklet editor:</i> (booklet commentary)
 
     Ok so no art OR musician commentary for this page.
 
@@ -225,14 +232,17 @@ Commentary: |-
 ---
 Track: confinis
 Suffix Directory: true
-Main Release: track:confinis
+Main Release: same name single
+Bandcamp Track ID: 858679515
+Artists:
+- horizon
 Additional Names:
 - '"beside", or "adjacent to" (English)'
 - '"semisextile" (in astrology)'
 Duration: 3:19
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/confinis
-- https://youtu.be/-3k6uySX2X4
+- https://www.youtube.com/watch?v=-3k6uySX2X4
 Cover Artists:
 - ambearero
 Art Tags:
@@ -241,24 +251,25 @@ Art Tags:
 - Heart
 - Blood
 Commentary: |-
-    <i>horizon:</i> (composer, booklet commentary)
+    <i>horizon:</i> (booklet commentary)
 
     As a theme for the Disciple/Signless(Sufferer) pairing, I wanted the song to be haunting, cold, and foreboding, but still beautiful and rich.
 
     The word *confinis* is latin for "beside" or "adjacent to" -- in astrology, it is another word for semisextile, which is an aspect of 30°. Such angles only occur when two planets are in two signs next to each other; in this case I'm referring to Cancer and Leo. The song (and image, for that matter) both follow this concept of 'togetherness', no matter what may face them -- and you'll see that The Disciple keeps her promise, as she is found in our night sky beside the prophet Cancerian.
 
-    <i>Brad Griffin:</i> (booklet editor)
+    <i>[[artist:brad-griffin]], booklet editor:</i> (booklet commentary)
 
     Don't see much art or songs for the Ancestors.<br>
     Both are pretty.
 ---
 Track: Emissary of Dance
+Bandcamp Track ID: 3858470447
 Artists:
 - Catboss
 Duration: 9:12
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/emissary-of-dance
-- https://youtu.be/G4qa1mTNYrc
+- https://www.youtube.com/watch?v=G4qa1mTNYrc
 Cover Artists:
 - Phil Gibson
 Cover Art File Extension: jpg
@@ -305,7 +316,7 @@ Referenced Tracks:
 - White King
 - Trickster Mode (Engage)
 Commentary: |-
-    <i>Catboss:</i> (composer, booklet commentary)
+    <i>Catboss:</i> (booklet commentary)
 
     This is more of a [[track:megadancevania|MGDVN]] 2.5 than a 3, really. After [[track:dance-stab-dance|DSD]] I was all, okay I'm tapped out of official Homestuck songs, what now?
 
@@ -318,17 +329,18 @@ Commentary: |-
     Quotes songs by... \*deep breath\*
 
     [[artist:eston-schweickart|eston"silence"schweickart]][[artist:brad-griffin|bradgriffin(avinoch)]][[artist:malcolm-brown|malcolmbrown]][[artist:paul-tuttle-starr|paultuttlestarr]][[artist:clark-powell|clarkpowell]][[artist:charles-neudorf|charles<span class="nowrap">"crazy-8"</span>neudorf]][[artist:willow-ascenzo|willowascenzo]][[artist:first-turn-fold|firstturnfold]][[artist:kera-l-jones|keral.jones]][[artist:erik-scheele|erik"jit"scheele]][[artist:kdmanderson|kristian"dacen"anderson]][[artist:nick-smalley|nicksmalley]][[artist:michael-guy-bowman|michaelguybowman]]... \*puff\* \*wheeze\*<br>
-    <small>...[[artist:brenna-curran|brenna"randomencounter"curra]][[artist:yan-rodriguez|nyan"nucleose"rodriguez]][[artist:marcy-nabors|marcynabors(shadolith)]][[artist:samm-neiland|sammneiland]][[artist:max-wright|max"imbrog"wright]][[artist:eligecos|gec]][[artist:david-ko|davidko]][[artist:kalibration|robert"kali"blaker]][[artist:jamie-paige|jamie"hrmnzr"paige]]<small>[[artist:kezinox|sinisterpsyche]][[artist:ian-white|ian"myusernamesmud"white]][[artist:toby-fox|toby"radiatio<small>n"fox</small>]]<small>[[artist:veritas-unae|veritasunae]][[artist:david-dycus|da<small>vid"dirtiest"dycus</small>]]<small>[[artist:team-dogfight|teamdogfight]][[artist:david-ellis|davidellis(alunatic'sda<big>ydream)</big>]]</small>[[artist:demographerist|demographerist]]</small></small></small>
+    <small>...[[artist:brenna-curran|brenna"randomencounter"curran]][[artist:yan-rodriguez|yan"nucleose"rodriguez]][[artist:marcy-nabors|marcynabors(shadolith)]][[artist:samm-neiland|sammneiland]][[artist:max-wright|max"imbrog"wright]][[artist:eligecos|gec]][[artist:david-ko|davidko]][[artist:kalibration|robert"kali"blaker]][[artist:jamie-paige|jamie"hrmnzr"paige]]<small>[[artist:kezinox|sinisterpsyche]][[artist:ian-white|ian"myusernamesmud"white]][[artist:toby-fox|toby"radiatio<small>n"fox</small>]]<small>[[artist:veritas-unae|veritasunae]][[artist:david-dycus|da<small>vid"dirtiest"dycus</small>]]<small>[[artist:team-dogfight|teamdogfight]][[artist:david-ellis|davidellis(alunatic'sda<big>ydream)</big>]]</small>[[artist:demographerist|demographerist]]</small></small></small>
 ---
 Track: Dance of Viridian and Violet
 Additional Names:
 - Dance of Veridian and Violet (name in booklet)
+Bandcamp Track ID: 3447333452
 Artists:
 - Willow Ascenzo
 Duration: 3:13
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/dance-of-viridian-and-violet
-- https://youtu.be/eHLP_behr8M
+- https://www.youtube.com/watch?v=eHLP_behr8M
 Cover Artists:
 - rosesarecrimson
 Cover Art File Extension: jpg
@@ -339,23 +351,24 @@ Referenced Tracks:
 - Dance of Thorns
 - Endless Climb
 Commentary: |-
-    <i>Willow Ascenzo:</i> (composer, booklet commentary)
+    <i>Willow Ascenzo:</i> (booklet commentary)
 
     Dance of Viridian and Violet is an old track of mine--about two years old! I was surprised anyone remembered it enough to nominate it for Land of Fans and Music 3, but I suppose I should never underestimate people's willingness to dig years back through a fanartist's works. Anyway, like I said, it is very old and absolutely no mastering was used on it whatsoever (I'm scared to actually look at its waveform) since back then I didn't know what mastering was. The song ended up sounding quite beautiful, and I sitll think so today, despite my relative lack of skill.
 
     Of course, this track being so old, I'd long since deleted the original FL Studio project file during spring cleaning, so I didn't have access to any of the MIDI data (the same thing happened with [[Sign of the Scorpion]]). I couldn't even properly remaster the song since I no longer had a lossless source. That's why I made a brand-new arrangement of the piece for LOFAM 3 that captures the piece's ouriginal beauty and romantic feel while only adding to its richness and elegance. Both [[Dance of Thorns]] and [[Endless Climb]] are hinted at in the composition, and while there aren't any quotes from [[album:alterniabound|Alternia/Bound]], the stately elegance of the piece is meant to recall Kanaya.
 
-    <i>rosesarecrimson:</i> (track artist)
+    <i>rosesarecrimson:</i> (booklet commentary)
 
     This was a piece where I had the concept from day one. I knew that the piece ought to be ballet-inspired, given the prompt. Grimdark Rose and Kanpire were aesthetic choices - I wanted their duet to be balanced, with neither one taking the background role, and the duality suited the theme nicely.
 ---
 Track: Warweary Villein
+Bandcamp Track ID: 2736185329
 Artists:
 - Dakota Medina
 Duration: 1:09
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/warweary-villein
-- https://youtu.be/gt6NZuHiomw
+- https://www.youtube.com/watch?v=gt6NZuHiomw
 Cover Artists:
 - piskomil
 Art Tags:
@@ -383,11 +396,11 @@ Lyrics: |-
 
     *repeat "Mayor"*
 Commentary: |-
-    <i>Dakota Medina:</i> (composer, booklet commentary)
+    <i>Dakota Medina:</i> (booklet commentary)
 
-    Warweary Villein is a song about my personal favorite character. Inspired by Toby Fox's [[track:mayor-maynot|'Mayor Maynot']] it is about how such a little dude can be such an inspiration for a massive call to arms. My favorite part about the piece is the harmonies. The song was also revamped for the LoFaM3 album and completely remade from the ground up. Hope you enjoy!
+    Warweary Villein is a song about my personal favorite character. Inspired by Toby Fox's [['Mayor Maynot']] it is about how such a little dude can be such an inspiration for a massive call to arms. My favorite part about the piece is the harmonies. The song was also revamped for the LoFaM3 album and completely remade from the ground up. Hope you enjoy!
 
-    <i>piskomil:</i> (track artist)
+    <i>piskomil:</i> (booklet commentary)
 
     He's on a walk with his citizen-cans. They're having a lot of fun if you couldn't tell.
 
@@ -410,12 +423,13 @@ Commentary: |-
     <img src="media/misc/warweary-villein-bonus2.png" width="300">
 ---
 Track: Thermporia
+Bandcamp Track ID: 1387343156
 Artists:
 - Yan Rodriguez
 Duration: 2:50
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/thermporia
-- https://youtu.be/fw6QZk-KT3c
+- https://www.youtube.com/watch?v=fw6QZk-KT3c
 Cover Artists:
 - insecureIllustrator
 Cover Art File Extension: jpg
@@ -427,27 +441,30 @@ Art Tags:
 Referenced Tracks:
 - Atomyk Ebonpyre
 Commentary: |-
-    <i>Yan Rodriguez:</i> (composer, booklet commentary)
+    <i>Yan Rodriguez:</i> (booklet commentary)
 
     This song came out of strange feelings.
 
     I thought that a lot of remixes of [[track:atomyk-ebonpyre|this song]] were treading the same ground, and while they were cool I liked this song enough to try my own shot at it using what seems to be becoming my signature style. Well people enjoyed it, but I still think it could have had more... pizazz.
 
-    <i>Brad Griffin:</i> (booklet editor)
+    <i>[[artist:brad-griffin]], booklet editor:</i> (booklet commentary)
 
     sooooooo goooooood
 
-    <i>Veritas Unae:</i> (musician wrangler)
+    <i>[[artist:veritas-unae]], musician wrangler:</i> (booklet commentary)
 
     no, but really, SOO GOOOOD
 ---
 Track: '720413'
 Suffix Directory: true
-Main Release: track:720413
+Main Release: album:play-the-rain
+Bandcamp Track ID: 857987725
+Artists:
+- Lark Mordancy
 Duration: 3:18
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/720413
-- https://youtu.be/DhVjLTpVKe8
+- https://www.youtube.com/watch?v=DhVjLTpVKe8
 Cover Artists:
 - sayachan-art
 Art Tags:
@@ -470,15 +487,16 @@ Art Tags:
 - Life
 - Sburb
 Commentary: |-
-    <i>Lark Mordancy:</i> (composer, booklet commentary)
+    <i>Lark Mordancy:</i> (booklet commentary)
 
     [[Sburban Jungle]] has been stuck in my head since the moment I first heard it in Homestuck, and the rest of [[artist:michael-guy-bowman|Michael Guy Bowman's]] work is equally memorable. For this piece, I chose to mix Sburban Jungle with [[69423]] from his album [[album:comfortable-bugs]]. As for the title, well, I'm thinking of a number [[track:bowmans-credit-score|between 450 and 850]]...
 
-    <i>sayachan-art:</i> (track artist)
+    <i>sayachan-art:</i> (booklet commentary)
 
     This music gave me a ton of inspiration for the track art but I ahd to draw a lot of different things and concepts before I actually came down to what I really wanted. For starters, [[Sburban Jungle]] has always been the music that kick started the game for the kids. For a beautiful track like this I felt the need to be a bit more abstract, so as the kids rise up, they bleed this colourful and glitchy glitter and the image itself follows the sequence of the Zodiac Signs (Trolls amde the kids), Green Spirograph (Beta Kids session) and the game reset which amde the Sburb logo red (Alpha kids session).
 ---
 Track: March of the Aluminum Soldiers
+Bandcamp Track ID: 3526258301
 Artists:
 - Ian White
 Contributors:
@@ -486,37 +504,38 @@ Contributors:
 Duration: 3:52
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/march-of-the-aluminum-soldiers
-- https://youtu.be/Ss3LYhN-SjI
+- https://www.youtube.com/watch?v=Ss3LYhN-SjI
 Cover Artists:
 - rosesarecrimson
 Art Tags:
 - AR
 - Ruined Earth
 Commentary: |-
-    <i>Ian White:</i> (composer, booklet commentary)
+    <i>Ian White:</i> (booklet commentary)
 
     it is a march<br>
     inspired by kirby games<br>
     and I guess Sousa<br>
     that guy is like the king of marches
 
-    <i>Veritas Unae:</i> (percussion)
+    <i>[[artist:veritas-unae]]:</i> (booklet commentary)
 
     i didn't even do anything except duplicate a snare sound that's it
 
     also sousa is the best
 
-    <i>rosesarecrimson:</i> (track artist)
+    <i>rosesarecrimson:</i> (booklet commentary)
 
     I knew from the minute I read it that I wanted it to look something like a Russian propaganda poster. The toughest thing about this was the over composition. Turns out it's reallllllly hard to get a rectangular composition to translate to a square.
 ---
 Track: An Uncertain Venture
+Bandcamp Track ID: 3143322314
 Artists:
 - David Ellis
 Duration: 3:00
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/an-uncertain-venture
-- https://youtu.be/oWyVIEsRvas
+- https://www.youtube.com/watch?v=oWyVIEsRvas
 Cover Artists:
 - awakesleeping
 Cover Art File Extension: jpg
@@ -527,22 +546,23 @@ Art Tags:
 - Squarewave
 - LoMaX
 Commentary: |-
-    <i>David Ellis:</i> (composer, booklet commentary)
+    <i>David Ellis:</i> (booklet commentary)
 
     This is intended as a walkabout track.<br>
     No guitars this time.
 
-    <i>awakesleeping:</i> (track artist)
+    <i>awakesleeping:</i> (booklet commentary)
 
     This piece has a bit of back story that I made up and I suppose I might've been more than a little self-indulgent here with my otp, but it's what the song made me think of. So the idea is that Dirk and Jake are adventuring together on lomax with Sawtooth and Squarewave (who are providing the hip hop backdrop). I imagine Dirk would be very controlling during tomb raids and such, taking the leader role, or at least being manipulative in some way. I think this would really make Jake feel uncomfortable and.... (wait for it) uncertain about his feelings towards Dirk. I think the songs vibe really matches this as well with the cool electronic instrumentation (Dirk) and the walk around looping anxiousness of it (Jack and his adventuring).
 ---
 Track: Hymn of the Horrorterrors
+Bandcamp Track ID: 3270235565
 Artists:
 - Tamara Fritz
 Duration: 1:58
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/hymn-of-the-horrorterrors
-- https://youtu.be/KUd1l0NnSrU
+- https://www.youtube.com/watch?v=KUd1l0NnSrU
 Cover Artists:
 - ladylovelycocks
 Art Tags:
@@ -587,22 +607,23 @@ Lyrics: |-
     And soon may I be
     May I be set free soon</i>)
 Commentary: |-
-    <i>Tamara Fritz:</i> (composer, booklet commentary)
+    <i>Tamara Fritz:</i> (booklet commentary)
 
     This is a piece entirely done in a constructed language entirely created by me. Deatils can be found on [the original post](https://melodystuckrosearchive.tumblr.com/post/40875330244/hymn-of-the-horrorterrors-futma-kul-shemtor-be) on tumblr found on the 'melodystuckrose' blog.
 
-    <i>Brad Griffin:</i> (booklet editor)
+    <i>[[artist:brad-griffin]], booklet editor:</i> (booklet commentary)
 
     Pretty would be an understatement.<br>
     I partiuclarly like the lacy border.
 ---
 Track: Sgrubian Wilderness
+Bandcamp Track ID: 1462986537
 Artists:
 - Veritas Unae
 Duration: 2:31
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/sgrubian-wilderness
-- https://youtu.be/hVVbfM8aSgU
+- https://www.youtube.com/watch?v=hVVbfM8aSgU
 Cover Artists:
 - Brad Griffin
 Art Tags:
@@ -612,23 +633,24 @@ Art Tags:
 Referenced Tracks:
 - Sburban Jungle
 Commentary: |-
-    <i>Veritas Unae:</i> (composer, booklet commentary)
+    <i>Veritas Unae:</i> (booklet commentary)
 
     I did this piece a while back, quite some time ago now. It was a hypothetical theme for Sgrub in the same vein as [[Sburban Jungle]] was. I considered reworking the piece, but everywhere I turned the piece wasn't really getting better, so here it is in all its original Sibelius 6 glory! Imagine this playing as all of the trolls enter the medium for the very first time. Go imagination, go!
 
-    <i>Brad Griffin:</i> (booklet editor)
+    <i>[[artist:brad-griffin]], booklet editor:</i> (booklet commentary)
 
     Karkat furiously playing the marimba ostinato.
 ---
 Track: Medium
 Suffix Directory: true
 Always Reference By Directory: true
+Bandcamp Track ID: 2661563455
 Artists:
 - Arzenic
 Duration: 3:07
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/medium
-- https://youtu.be/ZSnq_Tfalsc
+- https://www.youtube.com/watch?v=ZSnq_Tfalsc
 Cover Artists:
 - Scarodactyl
 Art Tags:
@@ -650,6 +672,9 @@ Art Tags:
 - Derse
 - Horrorterrors
 - Light
+- Space
+- Time
+- Breath
 Lyrics: |-
     Alternating.
     Oscillating.
@@ -666,23 +691,24 @@ Lyrics: |-
     Medium
     Medium
 Commentary: |-
-    <i>Arzenic:</i> (composer, booklet commentary)
+    <i>Arzenic:</i> (booklet commentary)
 
     This song was my first serious attempt at incorporating vocals into music. At the time this song was created, I had no recording equipment other than a mic on my webcam (and I actually used that same thing to re-record the vocals). Since the audio quality was incomprehensibly bad, I ended up messing around with equalization and limiting a lot, and because of that, I had to change the song to compensate. It went from a more acoustic song, to a song that used a lot of percussion, to even chiptune at one point. It finally settled on this pad-synth kinda' style, and I'd say I'm pretty pleased with that.
 
     Excluding the actual production, the subject and title of the song, "Medium", really stood out to me while I was making it. The Medium holds all of the planets, all of the life, and all of the excitment of S___b. Actually, it holds everything that there is about the game. So, I wanted to make the song sound vast, but I also wanted it to be a bit more personal. Maybe "vastness of the mind" could be a good description. All in all, I'm satisfied with the song, and I hope whoever hears it will be as well.
 
-    <i>Scarodactyl:</i> (track artist)
+    <i>Scarodactyl:</i> (booklet commentary)
 
     I really enjoyed working on this one. Trying to get the entirety of The Medium into the canvas in a coherent way was an interesting challenge.
 ---
 Track: Fracta Sub Luna
+Bandcamp Track ID: 2804573782
 Artists:
 - Thomas Ferkol
 Duration: 3:15
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/fracta-sub-luna
-- https://youtu.be/hkLz5tuPvJk
+- https://www.youtube.com/watch?v=hkLz5tuPvJk
 Cover Artists:
 - dodostad
 Cover Art File Extension: jpg
@@ -690,23 +716,24 @@ Art Tags:
 - Snowman
 - Alternia
 Commentary: |-
-    <i>dodostad:</i> (track artist, booklet commentary)
+    <i>dodostad:</i> (booklet commentary)
 
     I imagined this song would fit Snowman perfectly, so I tried to squish dramatic moonlight and her into the same square and this is the end result.
 
-    <i>Brad Griffin:</i> (booklet editor)
+    <i>[[artist:brad-griffin]], booklet editor:</i> (booklet commentary)
 
     MANDELBROT "EAT FRESH" MOON
 ---
 Track: Fool
 Additional Names:
 - Fool [Explicit] ([Bandcamp](https://unofficialmspafans.bandcamp.com/track/fool-explicit))
+Bandcamp Track ID: 2634668819
 Artists:
 - PhemieC
 Duration: 5:19
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/fool-explicit
-- https://youtu.be/23Ekyew6ljc
+- https://www.youtube.com/watch?v=23Ekyew6ljc
 Cover Artists:
 - PhemieC
 Cover Art File Extension: jpg
@@ -749,17 +776,18 @@ Lyrics: |-
     Now witness, here, a fool without a calling! I'm a heartsick fool
     Still the fool without a calling, still a fucking fool
 Commentary: |-
-    <i>PhemieC:</i> (composer, booklet commentary)
+    <i>PhemieC:</i> (booklet commentary)
 
     A sad, one-sided GamTav song from Gamzee's POV.
 ---
 Track: You're the Hero (It's You)
+Bandcamp Track ID: 929953013
 Artists:
 - David Dycus
 Duration: 2:48
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/youre-the-hero-its-you
-- https://youtu.be/4joVcHKDX3w
+- https://www.youtube.com/watch?v=4joVcHKDX3w
 Cover Artists:
 - ladylovelycocks
 Art Tags:
@@ -767,23 +795,24 @@ Art Tags:
 - Breath
 - Warhammer of Zillyhoo
 Commentary: |-
-    <i>David Dycus:</i> (composer, booklet commentary)
+    <i>David Dycus:</i> (booklet commentary)
 
     Written for, but not entered in, [[album:coloUrs-and-mayhem-universe-a|the Homestuck music contest]]. It would have been submitted for John. It was loosely intended to be a major-key counterpart to my song [[Checkmate]] from [[album:coloUrs-and-mayhem-universe-b|Colours & Mayhem: Universe B]].
 
-    <i>Brad Griffin:</i> (booklet editor)
+    <i>[[artist:brad-griffin]], booklet editor:</i> (booklet commentary)
 
     This art is about John because it was established earlier that Dave is not a hero (see [[track:im-not-a-hero|track 5]]).
 ---
 Track: Oh Hi There, Lil Cal
 Additional Names:
 - Oh Hi There Lil Cal (name in booklet)
+Bandcamp Track ID: 3216984545
 Artists:
 - Catboss
 Duration: 3:08
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/oh-hi-there-lil-cal
-- https://youtu.be/BidbwQ8gRQk
+- https://www.youtube.com/watch?v=BidbwQ8gRQk
 Cover Artists:
 - dodostad
 Cover Art File Extension: jpg
@@ -791,23 +820,24 @@ Art Tags:
 - Lil Cal
 - 'cw: blood'
 Commentary: |-
-    <i>Catboss:</i> (composer, booklet commentary)
+    <i>Catboss:</i> (booklet commentary)
 
     This is a remake of an old track I made back when lil' cal was still a creepy little puppet, which actually, is all the time.
 
     HAA HAA HEE HEE HOO HOO HAA HAA HEE HEE HOO HOO HAA HAA HEE HEE HOO HOO HAA HAA HEE HEE HOO HOO HAA HAA HEE HEE HOO HOO HAA HAA HEE HEE HOO HOO
 
-    <i>dodostad:</i> (track artist)
+    <i>dodostad:</i> (booklet commentary)
 
     I originally drew this on a post it note, and it kept reappearing in weird places and scaring me. It was a sign I had to paint this, I think.
 ---
 Track: Courtroom Shuffle
+Bandcamp Track ID: 3559207146
 Artists:
 - Nitrosparxx
 Duration: 3:00
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/courtroom-shuffle
-- https://youtu.be/Ue2n6q90Yko
+- https://www.youtube.com/watch?v=Ue2n6q90Yko
 Cover Artists:
 - Elanor Pam
 Cover Art File Extension: jpg
@@ -824,51 +854,49 @@ Art Tags:
 Referenced Tracks:
 - Terezi's Theme
 Commentary: |-
-    <i>Nitrosparxx:</i> (composer, booklet commentary)
+    <i>Nitrosparxx:</i> (booklet commentary)
 
     Well, I certainly didn't expect this song to take off like it did! What was originally just another remix suddenly became one of my most well known and recognized songs! It all started when I saw an interesting post speculating what instruments the trolls might've played. There was harp for Aradia, there was guitar for Tavros, and for Terezi it had clarinet. As soon as I saw that, I knew I had to do a jazzed up remix of her theme. So for about two days, I transcribed the melody, worked out some chords, and did up a bassline and drumbeat. It was kind of weird working on this song, since I was using the unconventional 8/4 time rather than 4/4 time. The reason for this was to make the eight-note swing sound like sixteenth-note swing. Although I'm not as much into Homestuck any more and I feel as though I've written better songs since then, I am still pleased that a lot of people liked this song!
 
-    <i>Brad Griffin:</i> (booklet editor)
+    <i>[[artist:brad-griffin]], booklet editor:</i> (booklet commentary)
 
     This track was actually slated to be on [[album:lofam2|LOFAM 2]] originally, but got pushed back for some reason or other. This art's been around since then. Very dramatic.
 ---
 Track: Waveform
 Suffix Directory: true
 Always Reference By Directory: true
+Main Release: album:tributary
+Bandcamp Track ID: 3353321876
 Artists:
 - keyboard cait
 Duration: 3:07
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/waveform
-- https://youtu.be/ygw3O4dmRYI
+- https://www.youtube.com/watch?v=ygw3O4dmRYI
 Cover Artists:
 - Yorick Cobb
 Art Tags:
 - Squarewave
 - Sawtooth
-Referenced Tracks:
-- Trepidation
-- Upward Movement (Dave Owns)
-- Negative Aperture
-- Miasmajesty
 Commentary: |-
-    <i>keyboard cait:</i> (composer, booklet commentary)
+    <i>keyboard cait:</i> (booklet commentary)
 
     In June 2012, [[album:homestuck-vol-9|Homestuck Volume 9]] was released, and I was real excited. Given that it had been months since the whole team had made a new collaborative effort, I took no time in replaying the album several times a day for weeks after its release. As you might expect, this kinda gets into your subconscious. And one night, I had a dream. I was in my room, listening to [[Trepidation]]. Then... actually, I'm pretty sure that was the whole dream. When I woke up, I begain thinking about what the dream could have meant. My conclusion was that I should probably listen to Trepidation some more. And I did. And it ended up becoming my favorite Homestuck song.
 
     About seven months later, I reminded myself about the fact that the LOFAM 3 project was probably about to start soon. Resolving to make a quality song before the selection process began, I decided to make a Trepidation rearrange, given that I practically knew all its notes by heart by then. So I opened up FL studio, and began working nonstop for the next day and a half to finish it. It ended up quoting not only Trepidation, but also [[Negative Aperture]], [[Miasmajesty]] and [[track:upward-movement-dave-owns|Upwards Movement]], and I'm pretty proud of the end results!
 
-    <i>Yorick Cobb:</i> (composer, booklet commentary)
+    <i>Yorick Cobb:</i> (booklet commentary)
 
     This picture started out digitally as an attempt to imitate [[artist:keyboard-cait|N's]] original placeholder, but I had to restart it when the pen on my tablet wore down. Because I am more comfortable with physical media, the piece was free to go in more interesting directions. I feel digital art is better suited to applications like music art, so I added distinctly digital colors.
 ---
 Track: Maidswap
+Bandcamp Track ID: 341513022
 Artists:
 - Ashley Jones
 Duration: 5:06
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/maidswap
-- https://youtu.be/DzUKjwDTtrs
+- https://www.youtube.com/watch?v=DzUKjwDTtrs
 Cover Artists:
 - Scarodactyl
 Art Tags:
@@ -886,32 +914,33 @@ Referenced Tracks:
 - The Lost Child
 - English
 Commentary: |-
-    <i>Ashley Jones:</i> (composer, booklet commentary)
+    <i>Ashley Jones:</i> (booklet commentary)
 
     I find that a lot of my Homestuck tracks tend to be medleys: One of my first ideas for a track was the Gamzee vs. Dave rap battle with all their motifs as a backdrop (that never really picked off because UGH, LACK OF VOCAL TALENT ON MY PART). This one follows a similar vein; Her Imperious Condescension vs. Lord English's Handmaid. I wanted the track to show how tired of life the Handmaid had become, so a lot of her motifs get cut short quite abrasively by HIC's "attacks", as it were. She puts up a little bit of a struggle sometimes, but eventually she just accepts her fate and lets herself be replaced. So ends the tragic life of the Alternian Ancestors.
 
-    <i>Brad Griffin:</i> (booklet editor)
+    <i>[[artist:brad-griffin]], booklet editor:</i> (booklet commentary)
 
     All of scarodactyl's art was actually slightly smaller than the resolution I used for this booklet. Hopefully upscaling it didn't ruin the pixels too much.
 ---
 Track: Sleepy Eyes of Derse
+Bandcamp Track ID: 3229626305
 Artists:
 - Colin Stanfill
 Duration: 2:27
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/sleepy-eyes-of-derse
-- https://youtu.be/JQ9uU7w6gxA
+- https://www.youtube.com/watch?v=JQ9uU7w6gxA
 Cover Artists:
 - multiversalInk
 Art Tags:
 - Roxy
 - Derse
 Commentary: |-
-    <i>Colin Stanfill:</i> (composer, booklet commentary)
+    <i>Colin Stanfill:</i> (booklet commentary)
 
     This song was written for [[album:coloUrs-and-mayhem-universe-a|the colours & mayhem contest]], but was never entered.
 
-    <i>Brad Griffin:</i> (booklet editor)
+    <i>[[artist:brad-griffin]], booklet editor:</i> (booklet commentary)
 
     There's no sleepy eyes,<br>
     Just a snoozing Roxy butt.<br>
@@ -920,12 +949,13 @@ Commentary: |-
 Track: Sign of the Scorpion
 Additional Names:
 - Sign of The Scorpion (name in booklet)
+Bandcamp Track ID: 4063086451
 Artists:
 - Willow Ascenzo
 Duration: 3:05
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/sign-of-the-scorpion
-- https://youtu.be/8dT6s4MJf9Y
+- https://www.youtube.com/watch?v=8dT6s4MJf9Y
 Cover Artists:
 - Ducky Senpai
 Cover Art File Extension: jpg
@@ -935,11 +965,11 @@ Art Tags:
 Referenced Tracks:
 - Spider's Claw
 Commentary: |-
-    <i>Willow Ascenzo:</i> (composer, booklet commentary)
+    <i>Willow Ascenzo:</i> (booklet commentary)
 
     Sign of the Scorpion is an old track of mine, about maybe 14 or 15 months old, and while I'm legitimately proud of a lot of compositional elements, the mastering and production horrified me looking back on it. Like [[Dance of Viridian and Violet]], I'd long since deleted the project file, since it was just a one-off Homestuck song that I figured I was unlikely to ever need again, so I made a new arrangement of the piece from scratch, taking elements I liked from the original and putting them in a new context. It doesn't quote any Homestuck themes (I don't believe the original did at all), except for a brief mention of [[Spider's Claw]] right at the end. The new arrangement has a bit more of a hard-rock feel and toned-down orchestral elements, making it a bit more reflective of Vriska as a character.
 
-    <i>Ducky Senpai:</i> (track artist)
+    <i>Ducky Senpai:</i> (booklet commentary)
 
     I did a track art for [[track:finale-strife|one of Ascenzo's songs]] back in [[album:lofam2|LOFAM2]] as well and also the art for [[Rust Apocalypse]]. So, when I saw two songs by them on the available songs for track art, I couldn't really help myself. Their songs are great. I know you like it, I can tell. Hope the track art seems suitable, and that you'll enjoy that as well. I have nothing else to say on the matter. That's it.
 ---
@@ -947,6 +977,7 @@ Track: Aqueous Armagourddon
 Additional Names:
 - Name: 'Aqueous Arma<span style="color: #f2a400">gourd</span>den'
   Annotation: name in booklet
+Bandcamp Track ID: 3904146428
 Artists:
 - Brad Griffin
 Contributors:
@@ -954,7 +985,7 @@ Contributors:
 Duration: 2:00
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/aqueous-armagourddon
-- https://youtu.be/Zx4tuVvWJ64
+- https://www.youtube.com/watch?v=Zx4tuVvWJ64
 Cover Artists:
 - dodostad
 Cover Art File Extension: jpg
@@ -964,83 +995,95 @@ Art Tags:
 Referenced Tracks:
 - Pumpkin Party in Sea Hitler's Water Apocalypse
 Commentary: |-
-    <i>Brad Griffin:</i> (composer, booklet commentary)
+    <i>Brad Griffin:</i> (booklet commentary)
 
     Like everybody else, I was astounded by [[artist:malcolm-brown|Malcolm Brown's]] [[Pumpkin Party in Sea Hitler's Water Apocalypse]] from [[album:homestuck-vol-9|Volume 9]]. For this song, I wanted to do a different take on it. Apocalypses aren't all fun and games, after all. Major props to Ella for the wonderful track art.
 
     <small>a pumpkin is a type of gourd that is the pun</small>
 
-    <i>dodostad:</i> (track artist)
+    <i>dodostad:</i> (booklet commentary)
 
     I loved the sound of this song but had a hard time figuring out what to draw for it, but whenever in doubt draw a sad Roxy inside a pumpkin.
 ---
 Track: Fortune Healer
+Bandcamp Track ID: 1881258875
 Artists:
 - Joe Ouellet
 Duration: 3:05
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/fortune-healer
-- https://youtu.be/xN72OzBjXK4
+- https://www.youtube.com/watch?v=xN72OzBjXK4
 Cover Artists:
 - Elanor Pam
 Cover Art File Extension: jpg
 Art Tags:
 - Aranea
 Commentary: |-
-    <i>Joe Ouellet:</i> (composer, booklet commentary)
+    <i>Joe Ouellet:</i> (booklet commentary)
 
     This is a song for Aranea Serket. I originally set out to make this piece for a Hero of Light, mainly for Rose at the conception of the piece, but as I got further into making it, it became clear it was not a "Rose" song. Although I think this song goes off on too many tangents (not sticking to a particular melody or motif throughout the song) I find it suiting for Aranea due to her tendency to jabber away at any chance she gets, often changing the subject multiple times. Or maybe I just made that up now to make it seem like I did it on purpose...The world may never know. I have also been thinking about making a sort of "sequel" set of songs to this one for Vriska and Rose. They would be called "Fortune Stealer" and "Fortune Teller" respectively.
 
-    <i>Elanor Pam:</i> (track artist)
+    <i>Elanor Pam:</i> (booklet commentary)
 
     Aranea.
 ---
 Track: Bathearst's Theme
+Bandcamp Track ID: 508013644
 Artists:
 - Eston Schweickart
 Duration: 1:24
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/bathearsts-theme
-- https://youtu.be/1Mrj-Ga6-3E
+- https://www.youtube.com/watch?v=1Mrj-Ga6-3E
 Cover Artists:
 - Scarodactyl
 Commentary: |-
-    <i>Brad Griffin:</i> (booklet editor)
+    <i>[[artist:brad-griffin]], booklet editor:</i> (booklet commentary)
 
     [[track:katamari-on-the-rocks|NANANANANANANANANANNANANNANANANA<br>BATAMARI DAMACY]]
 
     The first and only Problem Sleuth song on a LoFaM album to date. Hopefully not the last!
 ---
 Track: The Metamorphosis of Rose Lalonde
+Bandcamp Track ID: 3279176684
 Artists:
 - Thomas Ferkol
 Duration: 9:56
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/the-metamorphosis-of-rose-lalonde
-- https://youtu.be/KG_2qYN5woQ
+- https://www.youtube.com/watch?v=KG_2qYN5woQ
 Cover Artists:
 - Racheme
 Cover Art File Extension: jpg
 Art Tags:
 - Rose
+Referenced Tracks:
+- track:the-metamorphosis-treading-the-line
+- track:the-metamorphosis-harbinger-of-the-outer-gods
+- track:the-metamorphosis-the-solar-ascendancy
 Commentary: |-
-    <i>Thomas Ferkol:</i> (composer, booklet commentary)
+    <i>Thomas Ferkol:</i> (booklet commentary / [Tumblr](https://eidolonorpheus.tumblr.com/post/25746258448/a-three-movement-piece-based-on-rose-lalondes), 6/23/2012)
 
     A three movement piece based on Rose Lalonde's character developments from normal to grimdark to god tier. It's about 10 minutes all together. Also, the last of the Seer pieces. The first two movements were from early 2011, but the last movement was added after [[flash:4109|Cascade]].
 
-    <i>Racheme:</i> (track artist)
+    <i>Thomas Ferkol:</i> ([Tumblr](https://eidolonorpheus.tumblr.com/post/15367278066/early-last-year-i-had-developed-a-rose-album), 1/5/2012)
+
+    Early last year, I had developed a Rose album.  Now, it's kind of split into two things: an independent concept album that'll be released sometime early this year and this.  Stitching two tracks from the ex-Rose album together + one track I finished yesterday (and streamed at one point), I created The Metamorphosis, divided into three parts: Treading the Line, Harbinger of the Outer Gods, and The Solar Ascendancy.  Together it lasts about 10 minutes, but this post will just be a preview since there is a chance this might find a place with a future album.
+
+    <i>Racheme:</i> (booklet commentary)
 
     This beautiful track and it's title is very direct that this is about Rose and how far she has come since Act 1 so I just drew what it told me, I hope it is okay ;;
 ---
 Track: Theme of the Slam Jam
 Additional Names:
 - Theme of Slam Jam (name in booklet)
+Bandcamp Track ID: 2008337138
 Artists:
 - Catboss
 Duration: 3:34
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/theme-of-the-slam-jam
-- https://youtu.be/ESHQd9oIr3Q
+- https://www.youtube.com/watch?v=ESHQd9oIr3Q
 Cover Artists:
 - plaidcushion
 Art Tags:
@@ -1052,7 +1095,7 @@ Referenced Tracks:
 - GameBro (Original 1990 Mix)
 - GameGrl (Original 1993 Mix)
 Commentary: |-
-    <i>Catboss:</i> (composer, booklet commentary)
+    <i>Catboss:</i> (booklet commentary)
 
     WORK THAT BODY WORK THAT BODY MAKE SURE YOU DON'T HURT NOBODY<br>
     GET WILD AND LOSE YOUR MIND<br>
@@ -1062,23 +1105,24 @@ Commentary: |-
 
     (...c'mon and slam and welcome to the jam)
 
-    <i>Catboss:</i> (composer, [Tumblr](https://konec0.tumblr.com/post/31973919310/gamebro-and-gamegrl-work-the-crowd-at-the-slam), excerpt)
+    <i>Catboss:</i> ([Tumblr](https://konec0.tumblr.com/post/31973919310/gamebro-and-gamegrl-work-the-crowd-at-the-slam))
 
     <i>GameBro and GameGrl work the crowd at the Slam Jam, with a little help from QCD.</i>
 
-    <i>plaidcushion:</i> (track artist)
+    <i>plaidcushion:</i> (booklet commentary)
 
     This is simultaneously the best and stupidest thing I have ever created. Thank goodness for the 90's.
 ---
 Track: JOHN DO THE WINDY THING
 Additional Names:
 - john do the windy thing ([Tumblr](https://www.tumblr.com/spellmynamewithabang/12602933392/cintiqs-broken-no-new-gifs-for-a-while-i-guess))
+Bandcamp Track ID: 442563154
 Artists:
-- Robert J! Lake
+- rj lake
 Duration: 4:04
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/john-do-the-windy-thing
-- https://youtu.be/BkS6EQjFJJM
+- https://www.youtube.com/watch?v=BkS6EQjFJJM
 Cover Artists:
 - Daysi
 Art Tags:
@@ -1090,11 +1134,11 @@ Lyrics: |-
     John, do the windy thing,
     Do the windy thing...
 Commentary: |-
-    <i>Robert J! Lake:</i> (composer, booklet commentary)
+    <i>rj lake:</i> (booklet commentary)
 
     i was drunk
 
-    <i>Brad Griffin:</i> (booklet editor)
+    <i>[[artist:brad-griffin]], booklet editor:</i> (booklet commentary)
 
     <span style="font-size: 2em; font-family: cursive">John, do the windy thing,<br>
     John, do the windy thing,<br>
@@ -1103,7 +1147,7 @@ Commentary: |-
 
     <div style="text-align: right"><i><small>end of disk 1</small></i></div>
 
-    <i>Robert J! Lake:</i> ([Tumblr](https://www.tumblr.com/spellmynamewithabang/12602933392/cintiqs-broken-no-new-gifs-for-a-while-i-guess?source=share))
+    <i>rj lake:</i> ([Tumblr](https://www.tumblr.com/spellmynamewithabang/12602933392/cintiqs-broken-no-new-gifs-for-a-while-i-guess?source=share))
 
     cintiq's broken, no new gifs for a while i guess
 
@@ -1146,12 +1190,13 @@ Section: Disk 2
 Track: ˚ Disk 2 ˚
 Directory: disk2
 Suffix Directory: true
+Bandcamp Track ID: 2357757050
 Artists:
 - Veritas Unae
 Duration: 0:11
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/disk-2-2
-- https://youtu.be/_sfcbpk3S9I
+- https://www.youtube.com/watch?v=_sfcbpk3S9I
 Cover Artists:
 - Elanor Pam
 Art Tags:
@@ -1167,7 +1212,7 @@ Art Tags:
 Referenced Tracks:
 - Eden
 Commentary: |-
-    <i>Brad Griffin:</i> (booklet editor)
+    <i>[[artist:brad-griffin]], booklet editor:</i> (booklet commentary)
 
     *Halfway there!*
 
@@ -1184,17 +1229,17 @@ Commentary: |-
     Track art originally created for [[Together (At Last)]] (check out its commentary).
 ---
 Track: Garden of Eden (Part 1)
+Bandcamp Track ID: 1603499491
 Artists:
 - Veritas Unae
 - David Ellis
 Duration: 8:15
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/garden-of-eden-part-1
-- https://youtu.be/om3RdlsEvJ4
+- https://www.youtube.com/watch?v=om3RdlsEvJ4
 Cover Artists:
 - azuzatori
 Cover Art File Extension: jpg
-Cover Art Dimensions: 960x799
 Art Tags:
 - John
 - Jane
@@ -1216,13 +1261,13 @@ Referenced Tracks:
 - track:ruins
 - Black Rose / Green Sun
 Commentary: |-
-    <i>Veritas Unae:</i> (composer, booklet commentary)
+    <i>Veritas Unae:</i> (booklet commentary)
 
     Wow. This piece was a huge undertaking that started back when I first played [[Eden]] sometime... last year I think? I really connected with [[artist:james-dever|James's]] piece, so much so that I made sure to let him know (and continue to let him know) how easy and intuitive it felt to play. I experimented with it, transitioning into [[psych0ruins]], and then into [[Doctor]]. Being heavily inspired by [[artist:catboss|Konec0's]] [[track:megadancevania|dance]] [[track:dance-stab-dance|medleys]], I thought to extend the piece, and extended it I did. Up until the [[track:walk-stab-walk-r-and-e|Walk Stab Walk]] / [[Earthsea Borealis]] section was all ad lib'd on my piano, as I picked pieces I thought I could move between, and beyond there I wrote original scores straight into Sibelius which I could barely dream of playing. This piece developed into what you hear today, including the seret ending! I hope it moves you, as all of Homestuck's music has moved me. Enjoy listening to this 31 song medley! Some day I'll learn to play it.
 
     A 'quick' fact, I had planned to continue the [[track:killed-by-br8k-spider|Killed By 8r8k Spider]] section through over the top of the [[Unite Synchronization]] ostinato, but when I played back the section after the high G, stacatto F into the ostinato, I felt a powerful urge to just get straight back into the final version of Eden, which was written on whim straight into that 4/4 pattern and more fluidly in B minor. It feels like a new life has been breathed into Eden because of it, and I'm so happy to be the man to have done it!
 
-    <i>azuzatori:</i> (track artist)
+    <i>azuzatori:</i> (booklet commentary)
 
     scoot did piano<br>
     i drew piano
@@ -1232,7 +1277,7 @@ Commentary: |-
     *Full Song Credits*
 
     [[Eden]] - [[artist:james-dever]]<br>
-    [[track:psych0ruins|Psych0ruins]] - [[artist:toby-fox|Toby "Radiation" Fox]]<br>
+    [[Psych0ruins]] - [[artist:toby-fox|Toby "Radiation" Fox]]<br>
     [[Doctor]] - [[artist:buzinkai]]<br>
     [[Savior of the Dreaming Dead]] - [[artist:malcolm-brown]]<br>
     [[Sburban Jungle]] - [[artist:michael-guy-bowman]]<br>
@@ -1250,17 +1295,17 @@ Commentary: |-
     *(Continued in [[track:garden-of-eden-part-2|Part 2]])*
 ---
 Track: Garden of Eden (Part 2)
+Bandcamp Track ID: 689389440
 Artists:
 - Veritas Unae
 - David Ellis
 Duration: 10:39
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/garden-of-eden-part-2
-- https://youtu.be/S9qynPjh44o
+- https://www.youtube.com/watch?v=S9qynPjh44o
 Cover Artists:
 - azuzatori
 Cover Art File Extension: jpg
-Cover Art Dimensions: 960x799
 Referenced Tracks:
 - Garden of Eden (Part 1)
 - Crystalanthemums
@@ -1281,7 +1326,7 @@ Referenced Tracks:
 - Theme
 - Mother (Piano)
 Commentary: |-
-    <i>Veritas Unae:</i> (composer, booklet commentary)
+    <i>Veritas Unae:</i> (booklet commentary)
 
     *Full Song Credits*
 
@@ -1291,7 +1336,7 @@ Commentary: |-
     [[October]] - [[artist:erik-scheele|Erik "Jit" Scheele]]<br>
     [[track:walk-stab-walk-r-and-e|Walk-Stab-Walk]] - [[artist:erik-scheele|Erik "Jit" Scheele]]<br>
     [[Earthsea Borealis]] - [[artist:toby-fox|Toby "Radiation" Fox]]<br>
-    [[track:carbon-nadsat-cuestick-genius|Carbon Nadsat / Cuestick Genius]] - [[artist:robert-j-lake|Robert "J" Lake]]<br>
+    [[Carbon Nadsat / Cuestick Genius]] - [[artist:rj-lake|Robert "J" Lake]]<br>
     [[Hate You]] - [[artist:toby-fox|Toby "Radiation" Fox]]<br>
     [[Three in the Morning]] - [[artist:clark-powell|Clark "Plazmataz" Powell]]<br>
     [[Rex Duodecim Angelus]] - [[artist:malcolm-brown]]<br>
@@ -1299,7 +1344,7 @@ Commentary: |-
     [[English]] - [[artist:toby-fox|Toby "Radiation" Fox]]<br>
     [[Gold Pilot]] - [[artist:first-turn-fold]]<br>
     [[Nightmare]] - [[artist:malcolm-brown]]<br>
-    [[track:killed-by-br8k-spider|Killed By BR8K Spider!!!!!!!!]] - [[artist:toby-fox|Toby "Radiation" Fox]]<br>
+    [[Killed By BR8K Spider!!!!!!!!]] - [[artist:toby-fox|Toby "Radiation" Fox]]<br>
     [[Unite Synchronization]] - [[artist:malcolm-brown]] (+ [[Eden]], revised)
 
     --- SECRET ENDING ---
@@ -1309,17 +1354,20 @@ Commentary: |-
     [[Mother]] - [[artist:erik-scheele|Erik "Jit" Scheele]]
 ---
 Track: Electric Fireflies
+Suffix Directory: true
+Main Release: 'Shenanigans: MSPA'
+Bandcamp Track ID: 3941955174
 Artists:
 - Thomas Ibarra
 Duration: 3:39
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/electric-fireflies
-- https://youtu.be/pR_doGsiHL0
+- https://www.youtube.com/watch?v=pR_doGsiHL0
 Cover Artists:
 - Elanor Pam
 Cover Art File Extension: jpg
 Art Tags:
-- Calliope
+- Callie Ohpeee
 - John
 - Rose
 - Dave
@@ -1329,28 +1377,25 @@ Art Tags:
 - Dirk
 - Jake
 - Serenity
-Referenced Tracks:
-- Firefly Cloud
-- Doctor
-- Showtime (Original Mix)
 Commentary: |-
-    <i>Thomas Ibarra:</i> (composer, booklet commentary)
+    <i>Thomas Ibarra:</i> (booklet commentary)
 
     Many of my recompositions tend to be experiments with lemotiffs, and Electric Fireflies is no exception. While largely focused around the light flicks of piano melody within [[Firefly Cloud]] and the song itself by [[artist:erik-scheele|Erik "Jit" Scheele]], I found my experiment to take a course of it's own. I tried to follow Jit's carefully integrated elements of [[Doctor]] to discover that his method employed a much more flowing and intertwined realization of instrumental melody; this was something I felt that I did not achieve. I felt refreshing to observe what can only be described as mastery of melody, theme and atmosphere. It was a pleasure to make this piece.
 
-    <i>Elanor Pam:</i> (track artist)
+    <i>Elanor Pam:</i> (booklet commentary)
 
     Sketched and colored in Paint Tool Sai and color adjusted in Photoshop.
 
     MY WORKSPACE TABLET IS INCREDIBLY SHITTY I AM SO SORRY CALLIE DESERVED BETTER THAN THIS also I actually forgot about Dirk's sword and only noticed it when I was about to post haha whoops
 ---
 Track: The Blast
+Bandcamp Track ID: 1301473470
 Artists:
 - Dakota Medina
 Duration: 1:34
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/the-blast
-- https://youtu.be/lF-FrdtRYl4
+- https://www.youtube.com/watch?v=lF-FrdtRYl4
 Cover Artists:
 - RaChoTamer
 Art Tags:
@@ -1373,11 +1418,11 @@ Lyrics: |-
     I'm blasting away
     But I am still right here
 Commentary: |-
-    <i>Dakota Medina:</i> (composer, booklet commentary)
+    <i>Dakota Medina:</i> (booklet commentary)
 
     The Blast is a song written from Aradia's perspective regarding the 'sollux killing her hyped up on Mind Honey' incident. It is about her about to blow up about telling everyone that it is 0kay. The song was written mostly as a 'Can I write a simple and effective only 4 chords song' and I think it was successful. The song was revamped for the LoFaM3 album and completely remade from the ground up. Hope you enjoy!
 
-    <i>RaChoTamer:</i> (track artist)
+    <i>RaChoTamer:</i> (booklet commentary)
 
     Oh man. "The Blast". I really love this song. Seriously, Snortrax is a very lovely musician. Go listen to his other stuff after you listen to this album!
 
@@ -1390,12 +1435,13 @@ Commentary: |-
 Track: Dominion
 Suffix Directory: true
 Always Reference By Directory: true
+Bandcamp Track ID: 1953667477
 Artists:
 - Thomas Ferkol
 Duration: 2:32
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/dominion
-- https://youtu.be/TKHT08gIilQ
+- https://www.youtube.com/watch?v=TKHT08gIilQ
 Cover Artists:
 - inimitable-nectar
 Art Tags:
@@ -1404,47 +1450,49 @@ Art Tags:
 - LoTaK
 - Unbreakable Katana
 Commentary: |-
-    <i>Thomas Ferkol:</i> (composer, booklet commentary)
+    <i>Thomas Ferkol:</i> (booklet commentary)
 
     Me jumping the gun on making a land theme for Dirk. Had put it forward for [[album:homestuck-vol-9|Vol. 9]] as just a track about him but didn't make the cut. Held onto it for a while hoping I could find some way to make it better, but it's aging on me.
 
-    <i>inimitable-nectar:</i> (track artist)
+    <i>inimitable-nectar:</i> (booklet commentary)
 
     I listened to the song on loop while I was drawing. I think it ended up being about 36 plays long.
 ---
 Track: Run-Stab-Run
+Bandcamp Track ID: 3373594097
 Artists:
 - Yan Rodriguez
 Duration: 2:11
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/run-stab-run
-- https://youtu.be/hGWajP5G6yU
+- https://www.youtube.com/watch?v=hGWajP5G6yU
 Cover Artists:
 - Amethyst Barron
 Cover Art File Extension: jpg
 Art Tags:
-- Jack Noir
+- Spades Slick
 - Underlings
 - LoPaH
 - 'cw: blood'
 Referenced Tracks:
 - Walk-Stab-Walk (R&E)
 Commentary: |-
-    <i>Yan Rodriguez:</i> (composer, booklet commentary)
+    <i>Yan Rodriguez:</i> (booklet commentary)
 
     This was back when I cared about getting the first remix of at least one recently released song out for Homestuck. The result is this! I tried elaborating a bit on the material [[artist:erik-scheele|Jit]] gave so far, since at the time there wasn't much to go off of, and I think it fares relatively well. It's hard to feel good about old music sometimes though.
 
-    <i>Brad Griffin:</i> (booklet editor)
+    <i>[[artist:brad-griffin]], booklet editor:</i> (booklet commentary)
 
     Slick strut!
 ---
 Track: Tombs & Krypton
+Bandcamp Track ID: 2617923448
 Artists:
 - Rob Little
 Duration: 2:46
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/tombs-krypton
-- https://youtu.be/ZtRIbRMe5Jc
+- https://www.youtube.com/watch?v=ZtRIbRMe5Jc
 Cover Artists:
 - fueledbyanimation
 Art Tags:
@@ -1455,71 +1503,74 @@ Art Tags:
 Referenced Tracks:
 - track:ruins
 Commentary: |-
-    <i>Rob Little:</i> (composer, booklet commentary)
+    <i>Rob Little:</i> (booklet commentary)
 
     I made this shortly after LOTAK was first revealed, and I wanted to capture the pressure and paradoxical claustrophobia of that huge space blanketed by a heavy, inert atmosphere. I started with the drums, which were just an attempt to create a kit from scratch that I didn't entirely hate, plus a ton of reverb. Next came the atmospheric elements - the distorted tremolo synth, the piano, the echoing synth bleeps which to me are a signal intended to guide the player, decayed over the aeons the planet has waited for Dirk's arrival, and the nearly-metronomic hat-click to reinforce the sense that, now that he's here, his limited time is rapidly ticking away. Finally I tried a few string melodies for the middle section, but simply nothing says 'towering ancient remains of a lost civilization' as effectively as [[artist:erik-scheele|Erik Scheele's]] [[track:ruins|Ruins]], so I stole it and added a sort of contrapuntal harmony underneath. And now I give it to you.
 
-    <i>fueledbyanimation:</i> (track artist)
+    <i>fueledbyanimation:</i> (booklet commentary)
 
     I was beyond excited to get to be part of another fan album, especially to be drawing for a song connected to Dirk's planet, since he's one of my absolute favorite characters. Every kid/troll's planet reflects them and also challenges them at the same time. LOTAK is one of the more dangerous planets, with its constant raging lightning storms and the most powerful denizen at it's center, fitting for Dirk who is a determined, skilled fighter. The planet is also a contrast, a planet full of tall buildings for someone who grew up in an ocean surrounded by nothing. I really wanted to show LOTAK as an extension, or part of, Dirk himself. The song itself gives a sense of floating, or as the music artist said themselves, a very spacey feeling, so I tried to capture this as well, with the overview shot of the planet that Dirk appears to be floating over. I hope that others who look at my piece will feel I managed to picture the song well in my drawing for it.
 ---
 Track: Contention
 Suffix Directory: true
 Always Reference By Directory: true
+Bandcamp Track ID: 3182460024
 Artists:
 - Marcy Nabors
 Duration: 5:52
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/contention
-- https://youtu.be/M9EAfYlHxzA
+- https://www.youtube.com/watch?v=M9EAfYlHxzA
 Cover Artists:
-- melodiousDiscord
+- Cadalyst
 Art Tags:
 - Dirk
 - Sawtooth
 - Imperial Drones
 - Earth
 Commentary: |-
-    <i>Marcy Nabors:</i> (composer, booklet commentary)
+    <i>Marcy Nabors:</i> (booklet commentary)
 
     I wrote Contention as a strife theme for Dirk Strider. It's synthesized entirely with FM patches ripped from a ROM of Sonic The Hedgehog 2 and converted to FM8 format, in keeping with the Sega Genesis inspired style of Dirk-related songs like [[track:anbroids-v2|Anbroids]]. The rhythms in this song were largely inspired by the drums in the song ["Tung, The Icelandic Lesbian"](https://lapfox.bandcamp.com/track/tung-the-icelandic-lesbian) by Kitsune^2. I've always been a big fan of heavy 6/8 two-against-three rhythms played with Sonic-style drums, so the choice of time signature for this track was a no-brainer.
 
-    <i>melodiousDiscord:</i> (track artist)
+    <i>Cadalyst:</i> (booklet commentary)
 
     Here we see Dirk, the Prince of Heart, preparing to clash with the Imperial Drones sent by HIC to dispose of him. His loyal and steadfast retainer, Sawtooth, seeks to thin the enemy ranks while Dirk meets the opposing force head on. A fierce and devastating battle ensues, yet the Prince prevails. For now...
 ---
 Track: Slick Snow
+Bandcamp Track ID: 453805576
 Artists:
 - Eston Schweickart
 Duration: 1:16
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/slick-snow
-- https://youtu.be/lChTGSEh4Iw
+- https://www.youtube.com/watch?v=lChTGSEh4Iw
 Cover Artists:
 - Elanor Pam
 Cover Art File Extension: jpg
 Art Tags:
 - Snowman
-- Jack Noir
+- Spades Slick
 - White Magnum
 Referenced Tracks:
 - Three in the Morning
 Commentary: |-
-    <i>Elanor Pam:</i> (track artist, booklet commentary)
+    <i>Elanor Pam:</i> (booklet commentary)
 
     Snowman and Spades Slick.
 
-    <i>Brad Griffin:</i> (booklet editor)
+    <i>[[artist:brad-griffin]], booklet editor:</i> (booklet commentary)
 
     Ooh, complex rhythm. Jazzy.
 ---
 Track: Sord.....
+Bandcamp Track ID: 1389778484
 Artists:
 - Team Dogfight
 Duration: 1:25
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/sord
-- https://youtu.be/gZuY-y9LF6A
+- https://www.youtube.com/watch?v=gZuY-y9LF6A
 Cover Artists:
 - Veritas Unae
 Cover Art File Extension: jpg
@@ -1536,20 +1587,21 @@ Commentary: |-
 
     <big><p style="font-family:'Comic Sans', 'Comic Sans MS', cursive">BWEEEEEEEEEEEEEEEEEEEEEe eeeeeeeeeeeeeeeeeEEEEEEEEE EEEEEEEEEEEEEeeeeeeeeeeeee eeeeeeeeeeEEEEEEEEEEEEEEE EEEEEeeeeeeeeeflareee<b>eeeee eeeeeEEEEEEEEEEEEEEe eeeeeeeeeeeeeeeeeeeeEE EEeEEEEEeeeeEEEEEeee</b></p></big>
 
-    <i>Veritas Unae:</i> (track artist)
+    <i>Veritas Unae:</i> (booklet commentary)
 
     <p style="font-family:'Comic Sans', 'Comic Sans MS', cursive">"i don't usually make art<br>
 
     ........................but when i do, it's for a sbahj track."
 ---
 Track: The Demon and the Alien
+Bandcamp Track ID: 3841330874
 Artists:
 - Veritas Unae
 - David Ellis (instrumentation, polishing assistance)
 Duration: 3:49
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/the-demon-and-the-alien
-- https://youtu.be/S2-FuyiekQQ
+- https://www.youtube.com/watch?v=S2-FuyiekQQ
 Cover Artists:
 - laroone
 Art Tags:
@@ -1565,7 +1617,7 @@ Referenced Tracks:
 - Penumbra Phantasm
 - track:final-stand
 Commentary: |-
-    <i>Veritas Unae:</i> (composer, booklet commentary)
+    <i>Veritas Unae:</i> (booklet commentary)
 
     <code style="color: #eb0000">CAA: f0r a demon wh0 is indestructible<br>
     CAA: 0mnip0tent<br>
@@ -1573,18 +1625,19 @@ Commentary: |-
 
     Although [[track:MeGaLoVania|MeGaLoVania]] is an awesome track for [[flash:3297|[S] Wake]], I felt that it didn't really tell the story of how Aradia arose, and eventually faced Jack and vanished through his frame into the realm of the Green Sun. And with my love of [[psych0ruins]] and [[Liquid Negrocity]] / [[Black]] leading me to sessions on the piano playing around with the song, a steady chain of events started forming as I played around with the medley. Imagine the events of Aradia's half of [S] Wake playing, plus those pages that come a little while after where Aradia stops Jack in time (note the 'ticking' of the high notes late in the piece!) Of course, I had to pay homage to the original track used for the flash. What you hear is played live, too! (albeit through a MIDI keyboard) Many thanks to [[artist:david-ellis|Lunatic]] again for providing assistance - it's insane the air this guy's got.
 
-    <i>laroone:</i> (track artist)
+    <i>laroone:</i> (booklet commentary)
 
     Since Aradia came back to life she's been entertaining nuts, and I had this image of her sitting with a calm smile on her face while Jack is trapped and PISSED. I thought it would be fun since Aradia takes everything so in stride, and when she first becomes God Tier she freezes Jack mere seconds before he kills her, with a big smile on her face and no worries. I wanted to go with something like this, Jack being trapped in 'time' and Aradia sitting by sweetly.
 ---
 Track: Party of Three
+Bandcamp Track ID: 858277208
 Artists:
 - Cullen Lawson
 - Joe Ouellet
 Duration: 3:22
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/party-of-three
-- https://youtu.be/FuR-7wg4l-s
+- https://www.youtube.com/watch?v=FuR-7wg4l-s
 Cover Artists:
 - plaidcushion
 Cover Art File Extension: jpg
@@ -1596,27 +1649,28 @@ Referenced Tracks:
 - Carbon Nadsat/Cuestick Genius
 - Liquid Negrocity
 Commentary: |-
-    <i>Cullen Lawson:</i> (co-composer, booklet commentary)
+    <i>Cullen Lawson:</i> (booklet commentary)
 
     Hello there! I'm very excited to be a part of LOFAM 3! This is the first time I've been a part of a LOFAM album, and this tune is the first one I've ever done as a collaborative project with someone. I had a blast working with Joe. He's been a very supportive friend and music-making mentor and I couldn't imagine working with a better collab partner. I was tossing the idea around for a while to do something for the Draconian Dignitary/Diamonds Droog, so I was very happy when Joe went along with the idea. It turned out a lot different than I expected, but in a very good way! I'm pleased as punch to have been a part of it.
 
-    <i>Joe Ouellet:</i> (co-composer)
+    <i>Joe Ouellet:</i> (booklet commentary)
 
     This was a collab between me and Cullen! I had a ton of fun working on this with him. It was his idea initially to mash up a few songs featuring DD. I didn't really expect it to turn into a dubstep piece as I had no experience making the genre at all!
 
-    <i>plaidcushion:</i> (track artist)
+    <i>plaidcushion:</i> (booklet commentary)
 
     I wanted to go with a simple but striking design that worked on two levels: the large diamond with the grey layers, which looks good as a thumbnail on a small ipod screen or similar, and the silhouetted shadowy type DDs that are more apparent when you view the art at full size. I'm really happy with how well it worked out!
 ---
 Track: Invertebrate
 Suffix Directory: true
 Always Reference By Directory: true
+Bandcamp Track ID: 3614560435
 Artists:
-- Riki Tsuji
+- Riki Tsuji (as Astro Kid)
 Duration: 3:15
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/invertebrate
-- https://youtu.be/7v-ELzTgSHo
+- https://www.youtube.com/watch?v=7v-ELzTgSHo
 Cover Artists:
 - dodostad
 Cover Art File Extension: jpg
@@ -1625,41 +1679,42 @@ Art Tags:
 Referenced Tracks:
 - Tentacles
 Commentary: |-
-    <i>dodostad:</i> (track artist, booklet commentary)
-
-    A friend of mine made a plush squiddle so I decided to let it have a moment to shine! Also this song is the cutest thing what the heckie.
-
-    <i>Brad Griffin:</i> (booklet editor)
+    <i>[[artist:brad-griffin]], booklet editor:</i> (booklet commentary)
 
     SQUIDDLES
+
+    <i>dodostad:</i> (booklet commentary)
+
+    A friend of mine made a plush squiddle so I decided to let it have a moment to shine! Also this song is the cutest thing what the heckie.
 ---
 Track: timaeusAmplified
+Bandcamp Track ID: 2177242509
 Artists:
 - Shandy
 Duration: 3:16
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/timaeusamplified
-- https://youtu.be/nIPk7669z88
+- https://www.youtube.com/watch?v=nIPk7669z88
 Cover Art File Extension: jpg
-Cover Art Dimensions: 900x855
 Cover Artists:
 - Shandy
 Art Tags:
 - Dirk
 Commentary: |-
-    <i>Shandy:</i> (composer & track artist, booklet commentary)
+    <i>Shandy:</i> (booklet commentary)
 
     Originally this track was intended for Parcel Mistress, but after learning more about Dirk's character I thought it fit him better. Thank you to LOFAM and all the talented musicians and artists who made this album possible!
 ---
 Track: Scabbard
 Suffix Directory: true
 Always Reference By Directory: true
+Bandcamp Track ID: 3585565505
 Artists:
 - Yan Rodriguez
 Duration: 2:06
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/scabbard
-- https://youtu.be/tvpvjxoJr-Y
+- https://www.youtube.com/watch?v=tvpvjxoJr-Y
 Cover Artists:
 - batteravesucriere
 Art Tags:
@@ -1667,21 +1722,22 @@ Art Tags:
 Referenced Tracks:
 - Unsheath'd
 Commentary: |-
-    <i>Yan Rodriguez:</i> (composer, booklet commentary)
+    <i>Yan Rodriguez:</i> (booklet commentary)
 
     I used to do a series of songs/arrangements lining up with stories. I didn't ever really line this one up with anything, but the basic idea was "[[track:unsheathd|Unsheathed]] in a haunted house." I played a lot of Luigi's Mansion for this one.
 
-    <i>Brad Griffin:</i> (booklet editor)
+    <i>[[artist:brad-griffin]], booklet editor:</i> (booklet commentary)
 
     Pretty sure this is one of them Pisces trolls. Not sure why it is called Scabbard.
 ---
 Track: Sketches in Black
+Bandcamp Track ID: 1239194333
 Artists:
 - Kevin Grant
 Duration: 2:13
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/sketches-in-black
-- https://youtu.be/V83XZ-cyxuM
+- https://www.youtube.com/watch?v=V83XZ-cyxuM
 Cover Artists:
 - queenoftheantz
 Cover Art File Extension: jpg
@@ -1722,29 +1778,30 @@ Lyrics: |-
     If- It don't mean a thing
     If- It
 Commentary: |-
-    <i>Kevin Grant:</i> (composer, booklet commentary)
+    <i>Kevin Grant:</i> (booklet commentary)
 
-    Originally supposed to be a practice project so I could learn how to sample, I added in a few piano riffs from [[Black]] and it took on a life of its own. The most obvious sample is from [[track:it-dont-mean-a-thing-if-it-aint-got-that-swing|"It don't mean a thing if it ain't got that swing"]], but other samples in there inclue the trumpet from an old 1940s big band song, and the drums from [[track:paint-it-black|"Paint It Black"]] by the Rolling Stones. For a song that wasn't even originally a song, I think it came out pretty well. Enjoy!
+    Originally supposed to be a practice project so I could learn how to sample, I added in a few piano riffs from [[Black]] and it took on a life of its own. The most obvious sample is from [["It don't mean a thing if it ain't got that swing"]], but other samples in there inclue the trumpet from an old 1940s big band song, and the drums from [["Paint It Black"]] by the Rolling Stones. For a song that wasn't even originally a song, I think it came out pretty well. Enjoy!
 
-    <i>Brad Griffin:</i> (booklet editor)
+    <i>[[artist:brad-griffin]], booklet editor:</i> (booklet commentary)
 
     <small><small>If another one of these commentaries ends with "Enjoy" I am going to punch everyone.</small></small>
 
     Great perspective work on the art.
 
-    <i>queenoftheantz:</i> (track artist, [Tumblr](https://queenoftheantz.tumblr.com/post/48054358055/my-track-art-contribution-for-lofam3-for-a-song))
+    <i>queenoftheantz:</i> ([Tumblr](https://queenoftheantz.tumblr.com/post/48054358055/my-track-art-contribution-for-lofam3-for-a-song))
 
     My track art contribution for LOFAM3, for a song called Sketches in black. I hope they will like it! c:
 
     <small>#I'm super nervous #what if they don't like it???? #Oh god #But at least I'm very proud of it as a picture #So I really really hope they will like it! #I find it's very interesting that in every universe no matter if it's troll human or cherub  #Jack and The black Queen's story seems to start around a desk administration work and #hateful black sketches</small>
 ---
 Track: Together (At Last)
+Bandcamp Track ID: 4208174734
 Artists:
 - Joe Ouellet
 Duration: 3:14
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/together-at-last
-- https://youtu.be/jOa8YAWe-bY
+- https://www.youtube.com/watch?v=jOa8YAWe-bY
 Cover Artists:
 - Vaydra
 Art Tags:
@@ -1757,21 +1814,22 @@ Art Tags:
 - Space
 - Light
 Commentary: |-
-    <i>Joe Ouellet:</i> (composer, booklet commentary)
+    <i>Joe Ouellet:</i> (booklet commentary)
 
     Together (At Last) is a theme for the Beta kids' reunion, obviously made before they reunited in canon. The beginning is supposed to be happy; the beta kids finally unite for the first time after a session gone awry and a 3 year journey through the dark abyss and a mysterious alternate dimension. They hug, cry, fist bump, push each other down a set of friendship stairs, etc. Then Rose drops a bombshell: an unbeatable demon is going around destroying dream bubbles, and in the process, the universe. Things look grave, and Jade and John are startled. But they decide to press on and not give up. Together, with the remaining trolls and the alpha kids, they can defeat, or escape, Lord English once and for all.
 
-    <i>Brad Griffin:</i> (booklet editor)
+    <i>[[artist:brad-griffin]], booklet editor:</i> (booklet commentary)
 
     Due to miscommunication, we actually ended up with a couple pieces for this track. Both were pretty rad, so we didn't want either to go to waste. The other ended up being the [[track:disk2-lofam3|"Disk 2"]] track art.
 ---
 Track: INFIDELS!
+Bandcamp Track ID: 1418022412
 Artists:
 - David Ellis
 Duration: 4:14
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/infidels
-- https://youtu.be/VWPc1T6BZIA
+- https://www.youtube.com/watch?v=VWPc1T6BZIA
 Cover Artists:
 - Kate Holden
 Art Tags:
@@ -1809,14 +1867,14 @@ Lyrics: |-
 
     <i>Our kin are separated by colour of blood.</i>
     <i>We are without without love or virture.</i>
-    <i>However, we are forgiven.</i>)
+    <i>However, we are forgiven.</i>
     <i>However, we are forgiven.</i>)
 Commentary: |-
-    <i>David Ellis:</i> (composer, booklet commentary)
+    <i>David Ellis:</i> (booklet commentary)
 
     I wanted to ruin [[track:iron-infidel|Samm's song]]. Mission accomplished.
 
-    <i>Kate Holden:</i> (track artist)
+    <i>Kate Holden:</i> (booklet commentary)
 
     Let's be 100% clear here, I freaking love prog rock, so I was pretty pumped listening to this tune over and over while drawing this one. Every piece of track art I've done for this album has been a little different. This one was the easiest to do and only took an hour because this kind of inked comic book art is my bread and butter. I felt that something bold and comic bookish would fit well since it has that epic kind of scope prog rock gets across. Remember how in the eighties the X-men seemed to spend most of their time in space participating in big Space Opera stuff? I wanted to do something like that.
 
@@ -1833,6 +1891,7 @@ Commentary: |-
     Also quotes [[Spider's Claw|a theme]] by [[artist:toby-fox|Toby 'Radiation' Fox]]. Probably not the one you're thinking of and probably not when you're expecting it.
 ---
 Track: Forest Fire
+Bandcamp Track ID: 2358040819
 Artists:
 - Brad Griffin
 Contributors:
@@ -1841,7 +1900,7 @@ Contributors:
 Duration: 2:42
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/forest-fire
-- https://youtu.be/yTDaozw_9Vo
+- https://www.youtube.com/watch?v=yTDaozw_9Vo
 Cover Artists:
 - sayachan-art
 Art Tags:
@@ -1852,25 +1911,26 @@ Referenced Tracks:
 - Heart of the Forest
 - Flare
 Commentary: |-
-    <i>Brad Griffin:</i> (composer, booklet commentary)
+    <i>Brad Griffin:</i> (booklet commentary)
 
     This track was initially just an arrangement of [[Heart of the Forest]] by [[artist:solatrus]], from the Spiritwake soundtrack. Then I was all "hey I bet [[Flare]] would sound pretty good with this" so I added it in and it didn't sound terrible. A fadeout is a totally lazy way to end a song. Apologies to Jeremy Iamurri and [[artist:clark-powell]].
 
     Thanks also to sayachan for the exceptional track art.
 
-    <i>sayachan-art:</i> (track artist)
+    <i>sayachan-art:</i> (booklet commentary)
 
     This song takes me back to when Rose was trying to escape her impending doom and get into the game and then when hearing [[Flare]] I find myself thinking about the tumor, it's countdown, her death and ascension and it makes me realize how much she has grown. So, what I tried to imply with this cover is how that fire she was trying to evade eventually became the flames of the green sun where she accepted her fate and arose anew.
 ---
 Track: RetroBution (ohgodwhy Remix)
 Additional Names:
 - RetroBution (name in booklet)
+Bandcamp Track ID: 2343771531
 Artists:
-- Riki Tsuji
+- Riki Tsuji (as Astro Kid)
 Duration: 4:02
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/retrobution-ohgodwhy-remix
-- https://youtu.be/gVTIRFO-4n0
+- https://www.youtube.com/watch?v=gVTIRFO-4n0
 Cover Artists:
 - Kate Holden
 Art Tags:
@@ -1882,39 +1942,40 @@ Art Tags:
 Referenced Tracks:
 - Retrobution
 Commentary: |-
-    <i>Riki Tsuji:</i> (composer, booklet commentary)
+    <i>Riki Tsuji:</i> (booklet commentary)
 
     *900pm<br>
     butts per minute*
 
-    <i>Kate Holden:</i> (track artist)
+    <i>Kate Holden:</i> (booklet commentary)
 
     I had been wanting to make a full set of functional, repearing titles anyway for use in maybe making a simple platformer, so I decided to make use of them and create a sort of "If mspa was a game in the 16 bit era" thing. The spirtes were also an excellent opportunity to test out the sprite base I've been working on making from scratch.
 ---
 Track: Insomniac
 Suffix Directory: true
 Always Reference By Directory: true
+Bandcamp Track ID: 1445777634
 Artists:
 - Princey The Kid
 Duration: 4:25
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/insomniac
-- https://youtu.be/CfgQ7QS1JHA
+- https://www.youtube.com/watch?v=CfgQ7QS1JHA
 Cover Artists:
 - Caliboner
 Art Tags:
 - Caliborn
 - Calliope
-- Black Sceptor
+- Black Scepter
 - White Wand
 - 'cw: blood'
 - 'cw: eye horror'
 Commentary: |-
-    <i>Princey The Kid:</i> (composer, booklet commentary)
+    <i>Princey The Kid:</i> (booklet commentary)
 
     It's a battle for dominance between Caliborn and Calliope.
 
-    <i>Caliboner:</i> (track artist)
+    <i>Caliboner:</i> (booklet commentary)
 
     All I really have to say is that I have never worked as diligently on any art piece, as I have on this. I spent, what, two months psychoanalyzing a painting of a skull, covered in blood. I had several friends critique it through the process, and eventually ended up with this.
 
@@ -1923,12 +1984,13 @@ Commentary: |-
     As for the actual song, after listening to it 164 times on my counter, I have realized that I still love the song as much as I did the first time I listened to it.
 ---
 Track: Hope Remains
+Bandcamp Track ID: 2325833498
 Artists:
 - Fuzz
 Duration: 4:13
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/hope-remains
-- https://youtu.be/fJUZqA5_jYw
+- https://www.youtube.com/watch?v=fJUZqA5_jYw
 Cover Artists:
 - Elanor Pam
 Art Tags:
@@ -1936,31 +1998,31 @@ Art Tags:
 - Twin M9 Berettas
 - Hope
 Commentary: |-
-    <i>Elanor Pam:</i> (track artist, booklet commentary)
+    <i>Elanor Pam:</i> (booklet commentary)
 
     [[artist:veritas-unae|Veritas]] wanted to use [[track:disk2-lofam3|my Together at Last pic]] for this track (since [[track:together-at-last|that one]] already has track art) but I thought it was too contemplative for this song. Hope Remains has something of an "ongoing chase scene" feel for me. So I offered to come up with something more active. Then my comp's power source went and burned... good thing I have a tablet at work! And that work on this day was slow to a ridiculous degree. I had but few interruptions while drawing this one. Whew, crisis averted!
 
-    <i>Brad Griffin:</i> (booklet editor)
+    <i>[[artist:brad-griffin]], booklet editor:</i> (booklet commentary)
 
     Andre does good musics. This is no exception.
 ---
 Track: Maid in Spades
+Bandcamp Track ID: 3313374783
 Artists:
 - Max Wright
 Duration: 2:01
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/maid-in-spades
-- https://youtu.be/AxhjCMJTGl8
+- https://www.youtube.com/watch?v=AxhjCMJTGl8
 Cover Artists:
 - dodostad
 Cover Art File Extension: jpg
-Cover Art Dimensions: 500x554
 Art Tags:
 - The Handmaid
 Referenced Tracks:
 - Rust Servant
 Commentary: |-
-    <i>Max Wright:</i> (composer, booklet commentary)
+    <i>Max Wright:</i> (booklet commentary)
 
     Taking the motif from [[artist:willow-ascenzo|Willow Ascenzo's]] [[Rust Servant]] and completely changing the genre was one of the more fun piece ideas I've had.
 
@@ -1968,21 +2030,22 @@ Commentary: |-
 
     But really, it was never meant to.
 
-    <i>dodostad:</i> (track artist)
+    <i>dodostad:</i> (booklet commentary)
 
     The song is very uplifting, but you can't really draw Handmaid without making her glare really hard, can you?
 
-    <i>Max Wright:</i> ([Tumblr](https://imbrog.tumblr.com/post/29921577143/maid-in-spades-this-is-a-piece-i-did-in-reply-to), excerpt, 8/21/2012)
+    <i>Max Wright:</i> ([Tumblr](https://imbrog.tumblr.com/post/29921577143/maid-in-spades-this-is-a-piece-i-did-in-reply-to), 8/21/2012)
 
     This is a piece I did in reply to [[track:pirates-of-alternia-dead-trolls-chest|THIS]] remix, by [[artist:willow-ascenzo|wellmanicuredmusic]], of [[Cobalt Corsair]]. So this is a remix of [[Rust Servant]], a swingin' romp that uses the same thematic material in a jazzier way. Does it fit the character of the handmaid? Nope, but it was never meant to.
 ---
 Track: Gears and Chandeliers
+Bandcamp Track ID: 2771220821
 Artists:
 - Joe Ouellet
 Duration: 3:42
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/gears-and-chandeliers
-- https://youtu.be/JIJIE-wQOq0
+- https://www.youtube.com/watch?v=JIJIE-wQOq0
 Cover Artists:
 - ceruleantrafficlights
 Art Tags:
@@ -1990,15 +2053,16 @@ Art Tags:
 Referenced Tracks:
 - Candles and Clockwork
 Commentary: |-
-    <i>Joe Ouellet:</i> (composer, booklet commentary)
+    <i>Joe Ouellet:</i> (booklet commentary)
 
     A remix of one of my favorite Homestuck songs, [[Candles and Clockwork]]. It's more of a reimagining of the piece really. There isn't much to say about it in particular other than it was my best mastering work at the time of its completion, I think. It may have also been the first time I stayed away from using endless breakbeat loops in a Homestuck remix.
 
-    <i>Brad Griffin:</i> (booklet editor)
+    <i>[[artist:brad-griffin]], booklet editor:</i> (booklet commentary)
 
     Ooh, crystalline. Very shiny!
 ---
 Track: Cold Steel
+Bandcamp Track ID: 4239180727
 Artists:
 - Block Monster
 - Nick Smalley
@@ -2006,7 +2070,7 @@ Artists:
 Duration: 4:25
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/cold-steel
-- https://youtu.be/ySBgn7fy-VU
+- https://www.youtube.com/watch?v=ySBgn7fy-VU
 Cover Artists:
 - devonianecho
 Cover Art File Extension: jpg
@@ -2017,21 +2081,22 @@ Art Tags:
 Referenced Tracks:
 - track:frost-vol6
 Commentary: |-
-    <i>Nick Smalley, Solatrus:</i> (co-composers, booklet commentary)
+    <i>Nick Smalley, Solatrus:</i> (booklet commentary)
 
     We started this song back in January 2012, during one of our regular hanging-out-<i>probably</i>-drinking collaborative sessions. We got talking about the fact that [[track:frost-vol6|Frost]] had been remixed a couple times (once by us, and [[track:meltwater-lofam|the other]] by [[artist:elaine-wang|orngje223]]). One of us (probably Nick) wondered what Frost would sound like as a really cliched remix, to which Jeremy sarcastically pointed out that the only people who ever remix Frost is himself and his friends. This idea was, obviously, a total joke; nevertheless, we kept at it. The song ended up getting to a point where we realized the joke had been lost, and something awesome took its place. To put it simply, what started out as us dicking around ended up becoming one of the coolest songs we've done together.
 
-    <i>devonianecho:</i> (track artist)
+    <i>devonianecho:</i> (booklet commentary)
 
     Doing art for a dance remix of [[track:frost-vol6|Frost]] wouldn't have proved tricky if not for a perplexing (but very cool) track title. And so, here we have Jade and some frogs integrated as part of a... metaphoric-circuitboard-type-thing by Echidna. I think if you imagine the song set to a trippy frog-gathering montage on LOFAF with this imagery, you'll get a better idea of what I was aiming for. At any rate, I'm really happy with how it turned out, and I hope I've done the track the justice it absolutely deserves.
 ---
 Track: "Pirates of Alternia: Dead Troll's Chest"
+Bandcamp Track ID: 1612194745
 Artists:
 - Willow Ascenzo
 Duration: 4:13
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/pirates-of-alternia-dead-trolls-chest
-- https://youtu.be/z2TOLOWdlGU
+- https://www.youtube.com/watch?v=z2TOLOWdlGU
 Cover Artists:
 - Ducky Senpai
 Cover Art File Extension: jpg
@@ -2041,7 +2106,7 @@ Referenced Tracks:
 - Cobalt Corsair
 - Violet Mariner
 Commentary: |-
-    <i>Willow Ascenzo:</i> (composer, booklet commentary)
+    <i>Willow Ascenzo:</i> (booklet commentary)
 
     0:00-0:14: An unassuming troll merchant ship sails the ocean, its precious cargo of shitty romantic comedy movies tucked safely within its lower decks, unaware of the danger that approaches.
 
@@ -2061,41 +2126,46 @@ Commentary: |-
 
     4:00-4:13: One jump cut later, Dualscar is left adrift in a lifeboat as Mindfang's ship, a little worse for the wear, vanishes into the fog.
 
-    <i>Ducky Senpai:</i> (track artist)
+    <i>Ducky Senpai:</i> (booklet commentary)
 
     Oh look, it appears I've done yet another track art for Ascenzo. I'm kind of like Willow's artist stalker.
 ---
 Track: Sunsoaked Heavenscape
+Bandcamp Track ID: 3792849748
 Artists:
 - Ashley Jones
 Duration: 4:08
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/sunsoaked-heavenscape
-- https://youtu.be/jQHjxDkfjKg
+- https://www.youtube.com/watch?v=jQHjxDkfjKg
 Cover Artists:
 - multiversalInk
 Art Tags:
 - PM
 - Ruined Earth
 Commentary: |-
-    <i>Ashley Jones:</i> (composer, booklet commentary)
+    <i>Ashley Jones:</i> (booklet commentary)
 
     When [[album:coloUrs-and-mayhem-universe-a|the Homestuck Music Contest]] first opened well over a year ago, I'd really only just started exploring my love of creating music. This track (which is based around the Exiles years in the future) and one other are actually only the third and fourth tracks I ever composed! I've improved a lot since then but I always had a little bit of love for this one. When LOFAM3 was announced I made a snap decision to spruce up my little deser themed tune and bring tumblr's attention back to it. I'm honoured that such an old track of mine is still considered worthy of LOFAM, to be honest!
 
-    <i>Brad Griffin:</i> (booklet editor)
+    <i>[[artist:brad-griffin]], booklet editor:</i> (booklet commentary)
 
     That heavenscape is certainly sunsoaked. Neat!
 ---
 Track: Explore [Keygen Mix]
+Suffix Directory: true
+Always Reference By Directory: true
+Main Release: album:tributary
 Additional Names:
 - Name: Explore (Keygen Mix)
   Annotation: name in booklet
+Bandcamp Track ID: 2117373494
 Artists:
 - keyboard cait
 Duration: 2:37
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/explore-keygen-mix
-- https://youtu.be/LIbHdn-j898
+- https://www.youtube.com/watch?v=LIbHdn-j898
 Cover Artists:
 - Lunise
 Art Tags:
@@ -2104,10 +2174,8 @@ Art Tags:
 - AR
 - Serenity
 - Ruined Earth
-Referenced Tracks:
-- Explore
 Commentary: |-
-    <i>keyboard cait:</i> (composer, booklet commentary)
+    <i>keyboard cait:</i> (booklet commentary)
 
     What even is keygen music? I have no idea, but if it exists, I hope this sounds like it.
 
@@ -2115,7 +2183,7 @@ Commentary: |-
 
     In fact, people liked it enough that it was nominated for LOFAM 3, no more than a year later. Having improved a lot by that time, I decided to touch it up a little, and this version is the result. I didn't really change all that much, besides adding and tweaking a few instruments, but I hope it sounds better nonetheless!
 
-    <i>Lunise:</i> (track artist)
+    <i>Lunise:</i> (booklet commentary)
 
     My interest in doing Homestuck fanart has waned over the past few months, but I will always have a soft spot for the exiles no matter what. So it is only natural that I do goofy exile art for an [[Explore]] arrangement! Even though I was seriously burned out on art in general when I did this, I think it turned out okay. Goofy, happy exiles always turn out okay!
 ---
@@ -2123,12 +2191,13 @@ Track: OhGodBoss
 Additional Names:
 - Ohgodboss (booklet name)
 - OhGodWhat Boss Battle Remix (working name)
+Bandcamp Track ID: 3211717323
 Artists:
 - Kevin Grant
 Duration: 3:20
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/ohgodboss
-- https://youtu.be/3YW7xoPYruo
+- https://www.youtube.com/watch?v=3YW7xoPYruo
 Cover Artists:
 - Kate Holden
 Cover Art File Extension: jpg
@@ -2142,15 +2211,15 @@ Art Tags:
 Referenced Tracks:
 - Ohgodwhat
 Commentary: |-
-    <i>Kevin Grant:</i> (composer, booklet commentary)
+    <i>Kevin Grant:</i> (booklet commentary)
 
     So, this was one of my first chiptunes. People seem to like it. However, when I listen to it now, two years later, I realize how little I knew about Famitracker, and music composition in genearl. I like to think I've learned a great deal since Ohgodboss. Still, I guess it's catchy enough as it is. Enjoy!
 
-    <i>Brad Griffin:</i> (booklet editor)
+    <i>[[artist:brad-griffin]], booklet editor:</i> (booklet commentary)
 
     <small><small>oh for the love of god!</small></small>
 
-    <i>Kate Holden:</i> (track artist, booklet commentary)
+    <i>Kate Holden:</i> (booklet commentary)
 
     I actually did two pieces of potential art for this, both featuring Dave and Jade fighting Bec Noir, since it seemed appropriate for an intense boss tune featuring a theme associated with Jade. There was a duller version of this as well as a more comic bookish one. A panel of friends agreed that this one read better, but it was a little flat, so I started brightening it and tweaking it, but still wanted to convey '8-bit', so I started playing around with a square brush throwing in this Darwina-esque square noise, which I thought looked pretty cool. It has been remarked that Jade firing an assault rifle in the air in front of a volcano is metal as shit. That's probably my favourite commentary on the image.)
 
@@ -2171,12 +2240,13 @@ Commentary: |-
     As you can see from both, I knew I wanted to do something involving Jade and Dave on LoFaF, fighting Jack. [[Ohgodwhat|OhGodWhat]] being, of course, [[flash:830|a track that Jade made for Dave originally]], and this being a boss battle remix.
 ---
 Track: Dogfight (Dirtiest's Dubstep Remix)
+Bandcamp Track ID: 372397722
 Artists:
 - David Dycus
 Duration: 3:59
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/dogfight-dirtiests-dubstep-remix
-- https://youtu.be/4umrMK8f89M
+- https://www.youtube.com/watch?v=4umrMK8f89M
 Cover Artists:
 - Lunise
 Art Tags:
@@ -2190,15 +2260,15 @@ Referenced Tracks:
 - track:im-a-member-of-the-midnight-crew
 - track:carefree-action
 Commentary: |-
-    <i>David Dycus:</i> (composer, booklet commentary)
+    <i>David Dycus:</i> (booklet commentary)
 
     My first attempt at a dubstep song, from my ill-conceived dubstep phase. It took a ton of time, an entire new drum pack, and ultimately, a new laptop to finish. It's not my favorite song I've ever made--it doesn't sound like a real dubstep song, in my opinion--but I learned a lot in the process of making it.
 
-    <i>Lunise:</i> (track artist, booklet commentary)
+    <i>Lunise:</i> (booklet commentary)
 
     I HOPE YOU LIKE GAMEGRL
-    
-    <i>Lunise:</i> ([Tumblr](https://www.tumblr.com/lunedraws-archive/46861279192/does-this-look-familiar-it-should-because-this-is), excerpt, 04/01/2013)
+
+    <i>Lunise:</i> ([Tumblr](https://www.tumblr.com/lunedraws-archive/46861279192/does-this-look-familiar-it-should-because-this-is), 04/01/2013)
 
     Does this look familiar? It should because this is the new and improved, revamped version of some art for a track that didn't quite make it onto [[album:lofam2|LOFAM2]]! What was once the art for [[track:stalemate-play-the-rain]] is now the art for Dogfight (Dirtiest's Dubstep Remix), which will soon be on LOFAM3, and I'm glad to announce that it didn't cause me <i>nearly</i> as much pain and suffering as it originally did. Upscaling to 300dpi was a bit of an issue but in the grand scheme of things this version was a lot less painful to do than its low-res counterpart.
 
@@ -2215,12 +2285,13 @@ Commentary: |-
     Lunise's artwork (sans GameGrl collage) was originally illustrated for [[track:stalemate-play-the-rain]], which had been slated for [[album:lofam2]] at the time. ([[track:sburban-genesis-lofam2]], also composed by [[artist:lark-mordancy]], ended up on the album instead.)
 ---
 Track: Starblaze
+Bandcamp Track ID: 1344840692
 Artists:
-- Riki Tsuji
+- Riki Tsuji (as Astro Kid)
 Duration: 5:38
 URLs:
 - https://unofficialmspafans.bandcamp.com/track/starblaze
-- https://youtu.be/xOSapZrPB6Q
+- https://www.youtube.com/watch?v=xOSapZrPB6Q
 Cover Artists:
 - plaidcushion
 Art Tags:
@@ -2232,11 +2303,11 @@ Art Tags:
 Referenced Tracks:
 - Stargaze
 Commentary: |-
-    <i>plaidcushion:</i> (track artist, booklet commentary)
+    <i>plaidcushion:</i> (booklet commentary)
 
     Starblaze is a really cool track, and I'm really pleased i got to make the art for it! I tried to stick with the same format as the art for [[track:stargaze|the song it came from]], but a bit more lively- It made me think of the Alpha kids hanging out together at night, lit only by the glow of their lanterns from the tower in LoCaH.
 
-    <i>Brad Griffin:</i> (booklet editor)
+    <i>[[artist:brad-griffin]], booklet editor:</i> (booklet commentary)
 
     Welp, so ends the third volume of Land of Fans and Music. This album would not be possible without your suggestions and constant support.
 

@@ -15,7 +15,6 @@ Cover Artists:
 - GaMZ
 Cover Art File Extension: png
 Track Art File Extension: png
-Cover Art Dimensions: 742x744
 Color: '#ff2433'
 Groups:
 - Homestuck Gaiden
@@ -28,10 +27,13 @@ Banner Artists:
 - GaMZ
 Banner Dimensions: 1100x203
 Banner File Extension: png
+Banner Style: |-
+    --short-banner-alignment: 96%;
 Wallpaper File Extension: png
 Wallpaper Artists:
 - GaMZ
 - Niklink (edits for wiki)
+Wallpaper Brightness: 0.88
 Wallpaper Style: |-
     background-repeat: repeat;
     background-size: auto 100%;
@@ -45,20 +47,19 @@ Additional Files:
   - banner.jpg
   - bg.png
 Commentary: |-
-    <i>Unknown Artist|[[artist:unknown-artist|Unknown]], but maybe [[artist:robert-j-lake]]:</i> ([Bandcamp download blurb](https://web.archive.org/web/20111120070521/http://homestuckgaiden.bandcamp.com/album/tomb-of-the-ancestors-unofficial-album))
+    @@ [Bandcamp download blurb](https://web.archive.org/web/20111120070521/http://homestuckgaiden.bandcamp.com/album/tomb-of-the-ancestors-unofficial-album)
 
     years in the past<br>
     but not many<br>
     go listen up at other music by kalibration at [screamcatcher.net](https://screamcatcher.bandcamp.com/) (it's groovy, and you can totally juke to it)<br>
     donate money to <karotcm@gmail.com> via paypal if you like it, y'all
 ---
-Section: Main album
----
 Track: ETERNAL SUFFERING
+Bandcamp Track ID: 1326890203
 Duration: 2:51
 URLs:
 - https://homestuckgaiden.bandcamp.com/track/eternal-suffering
-- https://youtu.be/et-ljHKub-w
+- https://www.youtube.com/watch?v=et-ljHKub-w
 Cover Artists:
 - Brianne
 Art Tags:
@@ -68,64 +69,66 @@ Art Tags:
 Sampled Tracks:
 - Through fire, justice is served!
 MIDI Project Files:
-- Title: MIDI by Kalibration (original composer)
-  Files:
-  - 'ETERNAL SUFFERING.mid'
+- Title: MIDI
+  Artists: [Kalibration]
+  Files: [ETERNAL SUFFERING.mid]
 Lyrics: |-
     (THROUGH FIRE, JUSTICE IS SERVED!)
 ---
 Track: twoward2 the heaven2
 Additional Names:
 - Towards the Heavens (quirk-free)
+Bandcamp Track ID: 2619698756
 Duration: 2:22
 URLs:
 - https://homestuckgaiden.bandcamp.com/track/twoward2-the-heaven2
-- https://youtu.be/tar3HCaKjME
+- https://www.youtube.com/watch?v=tar3HCaKjME
 Cover Artists:
 - Pride
 Art Tags:
 - The Psiioniic
 - "cw: eye horror"
 MIDI Project Files:
-- Title: MIDI by Kalibration (original composer)
-  Files:
-  - 'twoward2 the heaven2.mid'
+- Title: MIDI
+  Artists: [Kalibration]
+  Files: [twoward2 the heaven2.mid]
 ---
 Track: wwretched wwaltz
 Additional Names:
 - Wretched Waltz (quirk-free)
+Bandcamp Track ID: 3729968738
 Duration: 3:47
 URLs:
 - https://homestuckgaiden.bandcamp.com/track/wwretched-wwaltz
-- https://youtu.be/5xzeCPsJfnI
+- https://www.youtube.com/watch?v=5xzeCPsJfnI
 Cover Artists:
 - Amanda Bautista
-Cover Art Dimensions: 1344x1338
 Art Tags:
 - Dualscar
 - "cw: blood"
 - Ahab's Crosshairs
 MIDI Project Files:
-- Title: MIDI by Kalibration (original composer)
-  Files:
-  - 'wwretched wwaltz.mid'
+- Title: MIDI
+  Artists: [Kalibration]
+  Files: [wwretched wwaltz.mid]
 ---
 Track: --Empirical
 Additional Names:
 - Empirical (quirk-free)
+Bandcamp Track ID: 479674165
 Duration: 2:04
 URLs:
 - https://homestuckgaiden.bandcamp.com/track/empirical
-- https://youtu.be/GGUUHNslK1g
+- https://www.youtube.com/watch?v=GGUUHNslK1g
 Cover Artists:
 - runesby
 Cover Art File Extension: jpg
 Art Tags:
 - The Condesce
 MIDI Project Files:
-- Title: MIDI by Kalibration (original composer)
-  Files:
-  - '--Empirical.mid'
+- Title: MIDI
+  Artists: [Kalibration]
+  Files: [--Empirical.mid]
 Commentary: |-
     <i>runesby:</i>
     ([Tumblr](https://runesby.tumblr.com/post/12954661468))
@@ -138,10 +141,11 @@ Commentary: |-
 Track: Dishonorable Highb100d
 Additional Names:
 - Dishonorable Highblood (quirk-free)
+Bandcamp Track ID: 3592592247
 Duration: 3:00
 URLs:
 - https://homestuckgaiden.bandcamp.com/track/dishonorable-highb100d
-- https://youtu.be/bd8wZxw8DDI
+- https://www.youtube.com/watch?v=bd8wZxw8DDI
 Cover Artists:
 - Allie Carrino
 Cover Art File Extension: jpg
@@ -149,17 +153,18 @@ Art Tags:
 - The Expatriate
 - Horses
 MIDI Project Files:
-- Title: MIDI by Kalibration (original composer)
-  Files:
-  - 'Dishonorable Highb100d.mid'
+- Title: MIDI
+  Artists: [Kalibration]
+  Files: [Dishonorable Highb100d.mid]
 ---
 Track: aN UNHOLY RITUAL,
 Additional Names:
 - An Unholy Ritual (quirk-free)
+Bandcamp Track ID: 174180165
 Duration: 2:45
 URLs:
 - https://homestuckgaiden.bandcamp.com/track/an-unholy-ritual
-- https://youtu.be/BPflUVnQfs0
+- https://www.youtube.com/watch?v=BPflUVnQfs0
 Cover Artists:
 - Sylladexter
 Art Tags:
@@ -168,15 +173,16 @@ Art Tags:
 Referenced Tracks:
 - Spider8ite!!!!!!!!
 MIDI Project Files:
-- Title: MIDI by Kalibration (original composer)
-  Files:
-  - 'aN UNHOLY RITUAL,.mid'
+- Title: MIDI
+  Artists: [Kalibration]
+  Files: [aN UNHOLY RITUAL,.mid]
 ---
 Track: Immaculate Peacekeeper
+Bandcamp Track ID: 2470513908
 Duration: 3:03
 URLs:
 - https://homestuckgaiden.bandcamp.com/track/immaculate-peacekeeper
-- https://youtu.be/xYrs4oVTZmo
+- https://www.youtube.com/watch?v=xYrs4oVTZmo
 Cover Artists:
 - Elly Beck
 Cover Art File Extension: jpg
@@ -206,10 +212,11 @@ Commentary: |-
 ---
 Track: '0_0'
 Directory: '0_0'
+Bandcamp Track ID: 3671699194
 Duration: 3:00
 URLs:
 - https://homestuckgaiden.bandcamp.com/track/0-0
-- https://youtu.be/uQH6icFzl8I
+- https://www.youtube.com/watch?v=uQH6icFzl8I
 Cover Artists:
 - graveweaver
 Art Tags:
@@ -221,10 +228,11 @@ MIDI Project Files:
   - '0_0.mid'
 ---
 Track: SUBJUGGLATION
+Bandcamp Track ID: 3903504194
 Duration: 2:48
 URLs:
 - https://homestuckgaiden.bandcamp.com/track/subjugglation
-- https://youtu.be/07B6QQR8QYU
+- https://www.youtube.com/watch?v=07B6QQR8QYU
 Cover Artists:
 - GaMZ
 Art Tags:
@@ -236,12 +244,13 @@ MIDI Project Files:
   - 'SUBJUGGLATION.mid'
 ---
 Track: pawnce!
+Bandcamp Track ID: 463089285
 Duration: 1:58
 URLs:
 - https://homestuckgaiden.bandcamp.com/track/pawnce
-- https://youtu.be/nqktX5KMmYE
+- https://www.youtube.com/watch?v=nqktX5KMmYE
 Cover Artists:
-- Yapoos
+- yapoos
 Art Tags:
 - The Disciple
 - 'cw: blood'
@@ -249,13 +258,13 @@ Art Tags:
 Track: R3DGL4R3
 Additional Names:
 - Redglare (quirk-free)
+Bandcamp Track ID: 478479789
 Duration: 3:02
 URLs:
 - https://homestuckgaiden.bandcamp.com/track/r3dgl4r3
-- https://youtu.be/R6yYhnBLA0E
+- https://www.youtube.com/watch?v=R6yYhnBLA0E
 Cover Artists:
 - Cycloptic
-Cover Art Dimensions: 1000x1093
 Art Tags:
 - Redglare
 - Pyralspite
@@ -268,10 +277,11 @@ MIDI Project Files:
 Track: Spider8ite!!!!!!!!
 Additional Names:
 - Spiderbite!!!!!!!! (quirk-free)
+Bandcamp Track ID: 2043960163
 Contributors:
 - Kalibration (composition, choir)
 - Natalie Thomas (choir)
-- Robert J! Lake (choir)
+- rj lake (choir)
 - Michael Guy Bowman (choir)
 - Sam Roi (choir)
 - Cherie E.H. (choir)
@@ -283,7 +293,7 @@ Contributors:
 Duration: 4:13
 URLs:
 - https://homestuckgaiden.bandcamp.com/track/spider8ite
-- https://youtu.be/k91QIJ7uvm0
+- https://www.youtube.com/watch?v=k91QIJ7uvm0
 Cover Artists:
 - Grue
 Art Tags:
@@ -340,23 +350,29 @@ Lyrics: |-
     (I'll exterminate you)
     (With my spider bite)
     (In my world there...)
+Commentary: |-
+    <i>Grue:</i> ([Tumblr](https://cactuar.tumblr.com/post/12958935389/tomb-of-the-ancestors-is-out-and-i-did-the), 11/17/2011)
+
+    tomb of the ancestors is OUT!!!!!!!! and i did the art for mindfang ::::)
+
+    i tried to make the hair look like arachnid legs sort of
 ---
-Section: Bonus tracks
+Aside Section: Bonus tracks
 ---
 Track: Green Sun
 Duration: 2:24
 URLs:
-- https://youtu.be/Z7DU-nmrNdU
+- https://www.youtube.com/watch?v=Z7DU-nmrNdU
 ---
 Track: June, Or July
 Duration: 2:06
 URLs:
-- https://youtu.be/ZmNJo3v5Agg
+- https://www.youtube.com/watch?v=ZmNJo3v5Agg
 ---
 Track: Valhalla (Scratched Disc Edit)
 Duration: 3:31
 URLs:
-- https://youtu.be/9XzsA3Tkock
+- https://www.youtube.com/watch?v=9XzsA3Tkock
 Referenced Tracks:
 - Valhalla
 ---
@@ -366,7 +382,7 @@ Additional Names:
   Annotation: quirk-free
 Duration: 3:31
 URLs:
-- https://youtu.be/K7GUBOtJmwo
+- https://www.youtube.com/watch?v=K7GUBOtJmwo
 Referenced Tracks:
 - Spider8ite!!!!!!!!
 MIDI Project Files:

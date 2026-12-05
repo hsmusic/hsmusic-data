@@ -11,7 +11,6 @@ Cover Artists:
 - ggdg
 Cover Art File Extension: png
 Wallpaper File Extension: png
-Cover Art Dimensions: 2800x2802
 Wallpaper Style: 'opacity: 0.65;'
 Wallpaper Artists:
 - ggdg
@@ -20,11 +19,11 @@ Groups:
 - Toby Fox
 - Beyond
 Commentary: |-
-    <i>ggdg:</i> ([Bandcamp](https://gigidigi.bandcamp.com/album/soul-of-sovereignty-prelude-ost))
+    @@ [Bandcamp](https://gigidigi.bandcamp.com/album/soul-of-sovereignty-prelude-ost)
 
     Music from the visual novel. [gigidigi.itch.io/soulsov](https://gigidigi.itch.io/soulsov)
 
-    <i>Toby Fox:</i> (UNDERTALE / DELTARUNE NEWSLETTER Winter 2024: LOVE, excerpt)
+    <i>Toby Fox:</i> (UNDERTALE / DELTARUNE NEWSLETTER Winter 2024: LOVE)
 
     <b>GAME MUSIC</b>
 
@@ -46,7 +45,7 @@ Commentary: |-
 
     As I implied, the soundtrack to this was a collaboration! While the two of us both made our own independent tracks here and there, most of the tracks were created by the two of us passing project files back and forth. It honestly felt like a true 50-50 effort, or maybe even more 60-40 on the side of Gigi. Gigi did mention that they wanted the soundtrack to sound like a PlayStation game, so I... Well, I just sent them all of the sounds I usually use and we just went wild. Anyway, I don't think I've ever collaborated so back-and-forth like this, so it was really fun!!! (Plus, it's Gigi's debut as a composer and I'm really proud.)
 
-    <i>ggdg:</i> ([Tumblr](https://pallisia.tumblr.com/post/736998461897064448/the-climax-is-so-so-so-so-good-i-replayed-the), excerpt)
+    <i>ggdg:</i> ([Tumblr](https://pallisia.tumblr.com/post/736998461897064448/the-climax-is-so-so-so-so-good-i-replayed-the))
 
     > the climax is so so so so good i replayed the whole game 4 times already just to see it (and i'll do it again. i can't be stopped) also the music slaps so hard i can't wait for an official release. i'm curious which tracks were yours and what kind of directions you gave for the ones toby did.
     >
@@ -56,21 +55,21 @@ Commentary: |-
 
     - title - [[track:prelude-soul-of-sovereignty|“Prelude”]] (GGDG)
     - whisper - [[track:whisper-soul-of-sovereignty|“Whisper”]] (GGDG)
-    - loic - [[track:words-in-lavender|“Words in Lavender”]] (Toby Fox, GGDG)
-    - sadgirl - [[track:small-theme-for-a-sad-girl|“Small Theme for a Sad Girl”]] (GGDG, Toby Fox)
+    - loic - [[“Words in Lavender”]] (Toby Fox, GGDG)
+    - sadgirl - [[“Small Theme for a Sad Girl”]] (GGDG, Toby Fox)
     - snowfall - [[track:snowfall-soul-of-sovereignty|“Snowfall”]] (GGDG, Toby Fox)
-    - loic_magic - [[track:fayims-gift|“Fayim’s Gift”]] (Toby Fox)
-    - hollow - [[track:hollow-temple|“Hollow Temple”]] (Toby Fox)
-    - ysme_slow - [[track:master-of-illusion|“Master of Illusion”]] (Toby Fox)
+    - loic_magic - [[“Fayim’s Gift”]] (Toby Fox)
+    - hollow - [[“Hollow Temple”]] (Toby Fox)
+    - ysme_slow - [[“Master of Illusion”]] (Toby Fox)
     - creepy - [[track:unease-soul-of-sovereignty|“Unease”]] (Toby Fox)
-    - sage_tension, sage_tension2 - [[track:frenzied-rite|“Frenzied Rite”]] (Toby Fox)
+    - sage_tension, sage_tension2 - [[“Frenzied Rite”]] (Toby Fox)
     - loiclia - [[track:sunflowers-soul-of-sovereignty|“Sunflowers”]] (Toby Fox)
-    - ysme_normal - [[track:normal-theme-for-a-normal-woman|“Normal Theme for a Normal Woman”]] (Toby Fox)
-    - lamp_7 - [[track:lamplight|“Lamplight”]] (GGDG)
-    - sage_2, sage_pre - [[track:sage-invocation|“Sage Invocation”]] (GGDG, Toby Fox)
-    - ysme_god - [[track:light-and-hunger|“Light and Hunger”]] (Toby Fox)
-    - end_2 - [[track:soul-tether|“Soul Tether”]] (GGDG, Toby Fox)
-    - whis2 - [[track:prayer-to-the-builder|“Prayer to the Builder”]] (GGDG)
+    - ysme_normal - [[“Normal Theme for a Normal Woman”]] (Toby Fox)
+    - lamp_7 - [[“Lamplight”]] (GGDG)
+    - sage_2, sage_pre - [[“Sage Invocation”]] (GGDG, Toby Fox)
+    - ysme_god - [[“Light and Hunger”]] (Toby Fox)
+    - end_2 - [[“Soul Tether”]] (GGDG, Toby Fox)
+    - whis2 - [[“Prayer to the Builder”]] (GGDG)
 
     if my name is listed first, that means i composed an early version, then toby took it from there.
 
@@ -83,6 +82,7 @@ Commentary: |-
 Track: Prelude
 Suffix Directory: true
 Always Reference By Directory: true
+Bandcamp Track ID: 2230153834
 Duration: 00:56
 Artists:
 - ggdg
@@ -92,6 +92,7 @@ URLs:
 Track: Whisper
 Suffix Directory: true
 Always Reference By Directory: true
+Bandcamp Track ID: 3219670228
 Duration: 01:38
 Artists:
 - ggdg
@@ -99,17 +100,19 @@ URLs:
 - https://gigidigi.bandcamp.com/track/whisper
 ---
 Track: Words in Lavender
+Bandcamp Track ID: 3662729051
 Duration: 01:48
 Referenced Tracks:
 - track:sunflowers-soul-of-sovereignty
 URLs:
 - https://gigidigi.bandcamp.com/track/words-in-lavender
 Commentary: |-
-    <i>ggdg:</i> ([Tumblr](https://pallisia.tumblr.com/post/736998461897064448/the-climax-is-so-so-so-so-good-i-replayed-the), excerpt)
+    <i>ggdg:</i> ([Tumblr](https://pallisia.tumblr.com/post/736998461897064448/the-climax-is-so-so-so-so-good-i-replayed-the))
 
     for loic’s theme, toby originally made [[track:sunflowers-soul-of-sovereignty|“sunflowers”]] (the version that plays in the flashback) but i thought it sounded too warm and positive for general use, so i composed the minor-key version that you hear at the start.
 ---
 Track: Small Theme for a Sad Girl
+Bandcamp Track ID: 1727159150
 Duration: 01:40
 URLs:
 - https://gigidigi.bandcamp.com/track/small-theme-for-a-sad-girl
@@ -117,17 +120,19 @@ URLs:
 Track: Snowfall
 Suffix Directory: true
 Always Reference By Directory: true
+Bandcamp Track ID: 3558090951
 Duration: 02:52
 URLs:
 - https://gigidigi.bandcamp.com/track/snowfall
 Commentary: |-
-    <i>ggdg:</i> ([Tumblr](https://pallisia.tumblr.com/post/736998461897064448/the-climax-is-so-so-so-so-good-i-replayed-the), excerpt)
+    <i>ggdg:</i> ([Tumblr](https://pallisia.tumblr.com/post/736998461897064448/the-climax-is-so-so-so-so-good-i-replayed-the))
 
     the general direction we went in with [for the album] was “ps1 rpg,” but i ended up taking a lot of influence from ffxi in my own compositions (“snowfall” in particular.)
 ---
 Track: Unease
 Suffix Directory: true
 Always Reference By Directory: true
+Bandcamp Track ID: 1542639483
 Duration: 00:19
 Artists:
 - Toby Fox
@@ -135,6 +140,7 @@ URLs:
 - https://gigidigi.bandcamp.com/track/unease
 ---
 Track: Frenzied Rite
+Bandcamp Track ID: 368644590
 Duration: 00:28
 Artists:
 - Toby Fox
@@ -142,6 +148,7 @@ URLs:
 - https://gigidigi.bandcamp.com/track/frenzied-rite
 ---
 Track: Fayim's Gift
+Bandcamp Track ID: 3456629782
 Duration: 01:57
 Artists:
 - Toby Fox
@@ -151,6 +158,7 @@ URLs:
 - https://gigidigi.bandcamp.com/track/fayims-gift
 ---
 Track: Hollow Temple
+Bandcamp Track ID: 2538417228
 Duration: 01:14
 Artists:
 - Toby Fox
@@ -158,6 +166,7 @@ URLs:
 - https://gigidigi.bandcamp.com/track/hollow-temple
 ---
 Track: Master of Illusion
+Bandcamp Track ID: 3303330786
 Duration: 02:40
 Artists:
 - Toby Fox
@@ -165,6 +174,7 @@ URLs:
 - https://gigidigi.bandcamp.com/track/master-of-illusion
 ---
 Track: Frenzied Rite Pt. 2
+Bandcamp Track ID: 3890528484
 Duration: 00:23
 Artists:
 - Toby Fox
@@ -176,17 +186,19 @@ URLs:
 Track: Sunflowers
 Suffix Directory: true
 Always Reference By Directory: true
+Bandcamp Track ID: 70435932
 Duration: 01:15
 Artists:
 - Toby Fox
 URLs:
 - https://gigidigi.bandcamp.com/track/sunflowers
 Commentary: |-
-    <i>ggdg:</i> ([Tumblr](https://pallisia.tumblr.com/post/736998461897064448/the-climax-is-so-so-so-so-good-i-replayed-the), excerpt)
+    <i>ggdg:</i> ([Tumblr](https://pallisia.tumblr.com/post/736998461897064448/the-climax-is-so-so-so-so-good-i-replayed-the))
 
     for loic’s theme, toby originally made “sunflowers” (the version that plays in the flashback) but i thought it sounded too warm and positive for general use, so i composed [[track:words-in-lavender|the minor-key version]] that you hear at the start.
 ---
 Track: Normal Theme for a Normal Woman
+Bandcamp Track ID: 2046220100
 Duration: 01:42
 Artists:
 - Toby Fox
@@ -196,6 +208,7 @@ URLs:
 - https://gigidigi.bandcamp.com/track/normal-theme-for-a-normal-woman
 ---
 Track: Lamplight
+Bandcamp Track ID: 1345271012
 Duration: 01:13
 Artists:
 - ggdg
@@ -203,17 +216,19 @@ URLs:
 - https://gigidigi.bandcamp.com/track/lamplight
 ---
 Track: Sage Invocation
+Bandcamp Track ID: 2021016380
 Referenced Tracks:
 - track:whisper-soul-of-sovereignty
 Duration: 02:59
 URLs:
 - https://gigidigi.bandcamp.com/track/sage-invocation
 Commentary: |-
-    <i>GGDG:</i> ([Tumblr](https://pallisia.tumblr.com/post/736998461897064448/the-climax-is-so-so-so-so-good-i-replayed-the), excerpt)
+    <i>ggdg:</i> ([Tumblr](https://pallisia.tumblr.com/post/736998461897064448/the-climax-is-so-so-so-so-good-i-replayed-the))
 
     “sage invocation” is my favorite of the tracks i composed. there was a weak, filler-y piano part in my original version, but toby replaced it with something much nicer.
 ---
 Track: Light and Hunger
+Bandcamp Track ID: 4288104084
 Duration: 03:09
 Artists:
 - Toby Fox
@@ -222,11 +237,12 @@ Referenced Tracks:
 URLs:
 - https://gigidigi.bandcamp.com/track/light-and-hunger
 Commentary: |-
-    <i>GGDG:</i> ([Tumblr](https://pallisia.tumblr.com/post/736998461897064448/the-climax-is-so-so-so-so-good-i-replayed-the), excerpt)
+    <i>ggdg:</i> ([Tumblr](https://pallisia.tumblr.com/post/736998461897064448/the-climax-is-so-so-so-so-good-i-replayed-the))
 
     “light and hunger” was the main track i wanted toby to take the reins on from start to finish. basically the only direction i gave was “kefka + sleazy casino music” and he knocked it out of the park.
 ---
 Track: Soul Tether
+Bandcamp Track ID: 4234105143
 Duration: 02:06
 Referenced Tracks:
 - Words in Lavender
@@ -234,6 +250,7 @@ URLs:
 - https://gigidigi.bandcamp.com/track/soul-tether
 ---
 Track: Prayer to the Builder
+Bandcamp Track ID: 2965159809
 Duration: 00:55
 Artists:
 - ggdg

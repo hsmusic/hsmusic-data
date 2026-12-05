@@ -2,6 +2,7 @@ Album: Squiddles!
 Date: August 26, 2010
 Date Added: November 15, 2019
 URLs:
+- https://homestuck.bandcamp.com/album/squiddles
 - https://www.youtube.com/playlist?list=PLy5UGIMKOXpONMExgI7lVYFwQa54QFp_H
 Cover Artists:
 - Cindy Dominguez
@@ -14,10 +15,14 @@ Banner Artists:
 - Cindy Dominguez
 Banner Dimensions: 1100x205
 Banner File Extension: png
+Banner Style: |-
+    --short-banner-alignment: 85%;
 Wallpaper Artists:
 - Cindy Dominguez
-Wallpaper Style: 'opacity: 0.85;'
+Wallpaper Brightness: 0.75
 Wallpaper File Extension: png
+Wallpaper Style: |-
+    opacity: 0.85;
 Additional Files:
 - Title: Album booklet
   Description: >-
@@ -35,7 +40,7 @@ Additional Files:
   Files:
   - squiddles_banner.jpg
 Commentary: |-
-    <i>Andrew Hussie:</i> ([MSPA news post](https://web.archive.org/web/20100908063929/http://www.mspaintadventures.com/), excerpt)
+    <i>Andrew Hussie:</i> ([MSPA news post](https://web.archive.org/web/20100908063929/http://www.mspaintadventures.com/))
 
     <b>THIS IS INCREDIBLY SILLY</b>
 
@@ -65,11 +70,11 @@ Commentary: |-
 
     There were so many people involved in this that I went ahead and made [a separate credits page just for this album](https://web.archive.org/web/20100830161858/http://www.whatpumpkin.com/squiddles.html). Take a look and tell all these people what a great job they did by buying this ridicudorable album.
 
-    <i>Homestuck:</i> ([whatpumpkin.com side blurb](https://web.archive.org/web/20110208011641/http://whatpumpkin.com/))
+    @@ [whatpumpkin.com side blurb](https://web.archive.org/web/20110208011641/http://whatpumpkin.com/)
 
     The soundtrack for a cartoon show about tiny adorable fictional cephalopods. You've been waiting your entire life for this and it's *finally here.*
 
-    <i>Homestuck:</i> ([whatpumpkin.com "about the albums" blurb](https://web.archive.org/web/20110718035128/http://www.whatpumpkin.com/albums.html))
+    @@ [whatpumpkin.com "about the albums" blurb](https://web.archive.org/web/20110718035128/http://www.whatpumpkin.com/albums.html)
 
     Fake band? No, more like a real soundtrack to a fake children's cartoon show about tiny squid-like sea creatures. Fake *show,* that is, not fake children. Actually the children are fake too. It's a fake show for fake kids, but the music is real and very *good.* Get it? Then get it! The album, I mean. Get the album.
 
@@ -81,11 +86,11 @@ Commentary: |-
 
     Lost to the sands of time! The Squiddles album. I'm not familiar with the entire history of how the art team's work went, but I do know a bit about the Squiddles album, and their association with it - which was that they made the Squiddles! cartoon intro, and wanted to do this whole, like, oh, we're going to figure out a way to make a Squiddles spinoff pilot. I wish that it'd really gone somewhere. I think we did a good job establishing the kind of, like, on the surface, you know, show for babies thing - um, that was actually secretly some... satanic eldritch horror thing. But I played it completely straight on all of my pieces for it.
 
-    <i>Homestuck:</i> ([Bandcamp download blurb](https://web.archive.org/web/20100828115437/https://homestuck.bandcamp.com/album/squiddles))
+    @@ [Bandcamp download blurb](https://homestuck.bandcamp.com/album/squiddles)
 
     COOL BONUSES INCLUDED: Squiddles animation (in .swf format) and PDF booklet with lyrics and credits!
 
-    <i>Homestuck:</i> ([Bandcamp credits blurb](https://web.archive.org/web/20100828115437/https://homestuck.bandcamp.com/album/squiddles))
+    @@ [Bandcamp credits blurb](https://homestuck.bandcamp.com/album/squiddles)
 
     Album by these fine musicians:<br>
     [[artist:alex-rosetti|Alexander Rosetti]]<br>
@@ -96,7 +101,7 @@ Commentary: |-
     [[artist:michael-guy-bowman]]<br>
     [[artist:seth-peelle|Seth "Beatfox" Peelle]]<br>
     [[artist:steve-everson]]<br>
-    [[artist:robert-j-lake]]<br>
+    [[artist:rj-lake|Robert J! Lake]]<br>
     [[artist:nick-smalley]]<br>
     [[artist:solatrus|Jeremy "Solatrus" Iamurri]]<br>
     [[artist:malcolm-brown]]<br>
@@ -116,14 +121,14 @@ Commentary: |-
     [[artist:killian-ng|Vivus]]<br>
     [[artist:eyes5]]
 ---
-Section: Main album
----
 Track: Squiddles!
+Bandcamp Track ID: 2422881664
 Artists:
 - Alex Rosetti
 Duration: 2:54
 URLs:
-- https://youtu.be/fXo6q-jENfE
+- https://homestuck.bandcamp.com/track/squiddles
+- https://www.youtube.com/watch?v=fXo6q-jENfE
 Lyrics: |-
     Squeedle dee dee
     Squeedle dee dum
@@ -199,41 +204,60 @@ Lyrics: |-
     Sing the song of
     The happy sea!
 Sheet Music Files:
-- Title: Vocal line by Miff
-  Files:
-  - 'Squiddles - Miff (vocals).png'
+- Title: Vocal line
+  Artists: [Miff]
+  Files: [Squiddles - Miff (vocals).png]
 ---
 Track: Rainbow Valley
+Bandcamp Track ID: 1963790683
 Artists:
 - David Ko
 Contributors:
 - Alex Rosetti (remix)
 Duration: 1:10
 URLs:
-- https://youtu.be/MrOqTjNrB2Q
+- https://homestuck.bandcamp.com/track/rainbow-valley
+- https://www.youtube.com/watch?v=MrOqTjNrB2Q
 ---
 Track: Squiddle Parade
+Bandcamp Track ID: 2450407719
 Artists:
 - artist:ian-taylor
 Duration: 0:50
 URLs:
-- https://youtu.be/gqd8XTRwzoI
+- https://homestuck.bandcamp.com/track/squiddle-parade
+- https://www.youtube.com/watch?v=gqd8XTRwzoI
 Referenced Tracks:
 - Homestuck Anthem
 ---
 Track: Squiddle March
+Additional Names:
+- Name: >-
+    Squidmarch
+  Annotation: >-
+    [SoundCloud](https://soundcloud.com/erikscheele/squidmarch),
+    probably original name
+Bandcamp Track ID: 1305479929
 Artists:
 - Erik Scheele
 Duration: 1:09
 URLs:
-- https://youtu.be/6l7shCvDXUU
+- https://homestuck.bandcamp.com/track/squiddle-march
+- https://www.youtube.com/watch?v=6l7shCvDXUU
+- https://soundcloud.com/erikscheele/squidmarch
+Commentary: |-
+    <i>Erik Scheele:</i> ([SoundCloud description](https://soundcloud.com/erikscheele/squidmarch), 9/6/2010)
+
+    Although on the album, it's called Squiddle March, it's always been Squidmarch to me.
 ---
 Track: Tangled Waltz
+Bandcamp Track ID: 715712775
 Artists:
 - Michael Guy Bowman
 Duration: 4:15
 URLs:
-- https://youtu.be/3KdAsyPq4UM
+- https://homestuck.bandcamp.com/track/tangled-waltz
+- https://www.youtube.com/watch?v=3KdAsyPq4UM
 Commentary: |-
     <i>Michael Guy Bowman:</i> ([Music and Stuff](https://web.archive.org/web/20110326020456/http://www.iambowman.com/music.html))
 
@@ -244,58 +268,68 @@ Commentary: |-
     Tangled Waltz, I think it owes itself a little to Yann Tiersen and the Amélie soundtrack, which I was listening to a lot at the time.
 ---
 Track: Sun-Speckled Squiddly Afternoon
+Bandcamp Track ID: 3968597670
 Artists:
 - Alex Rosetti
 Duration: 1:41
 URLs:
-- https://youtu.be/faRVzG1TZus
+- https://homestuck.bandcamp.com/track/sun-speckled-squiddly-afternoon
+- https://www.youtube.com/watch?v=faRVzG1TZus
 Referenced Tracks:
 - Squiddles!
 ---
 Track: Squiddles Campfire
+Bandcamp Track ID: 1503664528
 Artists:
 - Erik Scheele
 Duration: 5:16
 URLs:
-- https://youtu.be/sBi2kKCDDCk
+- https://homestuck.bandcamp.com/track/squiddles-campfire
+- https://www.youtube.com/watch?v=sBi2kKCDDCk
 Sheet Music Files:
-- Title: Sheet music by Goatmon
-  Files:
-  - 'Squiddles Campfire - Goatmon.pdf'
+- Title: Sheet music
+  Artists: [Goatmon]
+  Files: [Squiddles Campfire - Goatmon.pdf]
 ---
 Track: Friendship is Paramount
+Bandcamp Track ID: 2207378280
 Artists:
 - Seth Peelle
 Duration: 3:43
 URLs:
-- https://youtu.be/X0DmGl7AJIU
+- https://homestuck.bandcamp.com/track/friendship-is-paramount
+- https://www.youtube.com/watch?v=X0DmGl7AJIU
 Referenced Tracks:
 - Squiddles!
 Sheet Music Files:
-- Title: Piano score by BRPXQZME
-  Files:
-  - 'Friendship is Paramount - BRPXQZME (piano score).pdf'
+- Title: Piano score
+  Artists: [BRPXQZME]
+  Files: [Friendship is Paramount - BRPXQZME (piano score).pdf]
 MIDI Project Files:
-- Title: MIDI by Seth Peelle (original composer)
-  Files:
-  - 'Friendship is Paramount - Seth Peelle.mid'
-- Title: MIDI by Twix Stix (from Sburbmon)
-  Files:
-  - 'Friendship is Paramount - Twix Stix.mid'
+- Title: MIDI
+  Artists: [Seth Peelle]
+  Files: [Friendship is Paramount - Seth Peelle.mid]
+- Title: MIDI (from Sburbmon)
+  Artists: [Twix Stix]
+  Files: [Friendship is Paramount - Twix Stix.mid]
 ---
 Track: Lazybones
+Bandcamp Track ID: 3095944827
 Artists:
 - Steve Everson
 Duration: 1:15
 URLs:
-- https://youtu.be/15iiMuYvA_Q
+- https://homestuck.bandcamp.com/track/lazybones
+- https://www.youtube.com/watch?v=15iiMuYvA_Q
 ---
 Track: Tentacles
+Bandcamp Track ID: 3228423398
 Artists:
-- Robert J! Lake
+- rj lake
 Duration: 1:57
 URLs:
-- https://youtu.be/LMfO0Z_E878
+- https://homestuck.bandcamp.com/track/tentacles
+- https://www.youtube.com/watch?v=LMfO0Z_E878
 Lyrics: |-
     (Hey, Squiddle G.)
     (I said HEY, Squiddle G!)
@@ -340,27 +374,35 @@ Lyrics: |-
     (Check it out!)
 ---
 Track: Squiddles Happytime Fun Go!
+Bandcamp Track ID: 105240911
 Artists:
-- Robert J! Lake
+- rj lake
 Duration: 1:43
 URLs:
-- https://youtu.be/uXBAl4pd7gA
+- https://homestuck.bandcamp.com/track/squiddles-happytime-fun-go
+- https://www.youtube.com/watch?v=uXBAl4pd7gA
 ---
 Track: The Sound of Pure Squid Giggles
+Bandcamp Track ID: 1706662557
 Artists:
 - Nick Smalley
 Contributors:
 - Alex Rosetti (remix)
 Duration: 1:22
 URLs:
-- https://youtu.be/9tOJOpn1UD0
+- https://homestuck.bandcamp.com/track/the-sound-of-pure-squid-giggles
+- https://www.youtube.com/watch?v=9tOJOpn1UD0
 ---
 Track: Squiddle Samba
+Bandcamp Track ID: 2635686401
 Artists:
 - Michael Guy Bowman
+Contributors:
+- Tavia Morra (additional vocals)
 Duration: 3:05
 URLs:
-- https://youtu.be/U1H0Q6FjGyc
+- https://homestuck.bandcamp.com/track/squiddle-samba
+- https://www.youtube.com/watch?v=U1H0Q6FjGyc
 Commentary: |-
     <i>Michael Guy Bowman:</i> ([new Homestuck album!](https://web.archive.org/web/20100618035217/http://www.iambowman.com/), 06/13/2010)
 
@@ -369,15 +411,23 @@ Commentary: |-
     <i>Michael Guy Bowman:</i> ([Michael Guy Bowman Talks About His Homestuck Music](https://youtu.be/85VXWZTg-vo?t=1267), adapted to text, 7/20/2024)
 
     I really enjoyed the Squiddle Samba, that's kind of... a pastiche of Chicharia[?] or something.
+Crediting Sources: |-
+    <i>Michael Guy Bowman:</i> ([Bandcamp about blurb](https://bowman.bandcamp.com/track/squiddle-samba) on [[track:squiddle-samba-bowmanstuck|Bowmanstuck]], 1/20/2025)
+
+    [[artist:michael-guy-bowman]]<br>
+    Additional vocals by [[artist:tavia-morra]]<br>
+    [[album:squiddles|Squiddles!]] (What Pumpkin, 2010)
 ---
 Track: Squiddles in Paradise
+Bandcamp Track ID: 2541902369
 Artists:
 - Solatrus
 Contributors:
 - Alex Rosetti (Squiddle voices)
 Duration: 4:11
 URLs:
-- https://youtu.be/2YG_6ke8X0o
+- https://homestuck.bandcamp.com/track/squiddles-in-paradise
+- https://www.youtube.com/watch?v=2YG_6ke8X0o
 Referenced Tracks:
 - Squiddles!
 Sampled Tracks:
@@ -464,20 +514,24 @@ Commentary: |-
     I actually have to agree with Bowman after looking back at it almost two years later. Despite how little effort I feel that I put into this song, it was a really fun and silly song to write... about kid-friendly horrorterrors... in paradise.
 ---
 Track: Squiddidle!
+Bandcamp Track ID: 1253544291
 Artists:
 - Malcolm Brown
 Duration: 2:00
 URLs:
-- https://youtu.be/gyqSztKs_6o
+- https://homestuck.bandcamp.com/track/squiddidle
+- https://www.youtube.com/watch?v=gyqSztKs_6o
 ---
 Track: Catchyegrabber (Skipper Plumbthroat's Song)
+Bandcamp Track ID: 4278823669
 Artists:
 - Alex Rosetti
 Contributors:
 - Toby Fox (Skipper Plumbthroat)
 Duration: 4:33
 URLs:
-- https://youtu.be/S3bsomR8W_w
+- https://homestuck.bandcamp.com/track/catchyegrabber-skipper-plumbthroats-song
+- https://www.youtube.com/watch?v=S3bsomR8W_w
 Lyrics: |-
     They call me Skipper Plumbthroat
     'Tis a name ye'd best remember (Yar)
@@ -541,13 +595,15 @@ Lyrics: |-
     (Yar-har-har. I'll get those little Squiddles yet. If I can... if I can just get enough money, and... maybe overcome my crippling depression. But... but I have friends, I have a crew! They... they like me and, but... well... I mean...)
 ---
 Track: Plumbthroat Gives Chase
+Bandcamp Track ID: 2407545311
 Artists:
 - Alex Rosetti
 Contributors:
 - Toby Fox (Skipper Plumbthroat)
 Duration: 2:51
 URLs:
-- https://youtu.be/4PfZu1AWTWI
+- https://homestuck.bandcamp.com/track/plumbthroat-gives-chase
+- https://www.youtube.com/watch?v=4PfZu1AWTWI
 Referenced Tracks:
 - Catchyegrabber (Skipper Plumbthroat's Song)
 Lyrics: |-
@@ -571,11 +627,13 @@ Lyrics: |-
     (I wish I had a job! I wish I wasn't such a- [unintelligible] this! [unintelligible] Skipper Plumbthroat!)
 ---
 Track: Squiddles the Movie Trailer - The Day the Unicorns Couldn't Play
+Bandcamp Track ID: 3771124648
 Artists:
 - Toby Fox
 Duration: 1:51
 URLs:
-- https://youtu.be/9lWRGynBNVs
+- https://homestuck.bandcamp.com/track/squiddles-the-movie-trailer-the-day-the-unicorns-couldnt-play
+- https://www.youtube.com/watch?v=9lWRGynBNVs
 Referenced Tracks:
 - Squiddles!
 Lyrics: |-
@@ -586,24 +644,28 @@ Lyrics: |-
     (NOOOOOOOOOOOOOOOO!)
 ---
 Track: Carefree Princess Berryboo
+Bandcamp Track ID: 2560645954
 Artists:
 - Alex Rosetti
 Duration: 2:16
 URLs:
-- https://youtu.be/_Z8qT1GBhds
+- https://homestuck.bandcamp.com/track/carefree-princess-berryboo
+- https://www.youtube.com/watch?v=_Z8qT1GBhds
 Referenced Tracks:
 - track:carefree-action
 Lyrics: |-
     (Well EXCUSE me, Princess Berryboo!)
 ---
 Track: Mister Bowman Tells You About the Squiddles
+Bandcamp Track ID: 3970260066
 Artists:
 - Michael Guy Bowman
 Contributors:
 - Tavia Morra (additional vocals)
 Duration: 4:27
 URLs:
-- https://youtu.be/09eVHqwHWYM
+- https://homestuck.bandcamp.com/track/mister-bowman-tells-you-about-the-squiddles
+- https://www.youtube.com/watch?v=09eVHqwHWYM
 Lyrics: |-
     (Mister Bowman, can you tell us about the Squiddles?)
     (Well of course, child!)
@@ -643,7 +705,7 @@ Lyrics: |-
 
     They jump because they're joyful
     They giggle because they're glad
-    They Squiddle because in Squiddle Land
+    They squeal because in Squiddle Land
     No one's ever sad!
 
     (All right, now we're going to do the whole song one more time, and this time I want everybody to join in. Parents, that means you too. If you don't know the words just look them up online, I'm sure they're there somewhere. Otherwise, sit real close to your television set and follow the bouncing ball and you're sure to be a winner! Are you ready, kids? All right, here it comes again. And a-one, and a-two, and a-one two three!)
@@ -672,7 +734,7 @@ Lyrics: |-
 
     They jump because they're joyful
     They giggle because they're glad
-    They Squiddle because in Squiddle Land
+    They squeal because in Squiddle Land
     No one's ever sad!
 Commentary: |-
     <i>Michael Guy Bowman:</i> ([Music and Stuff](https://web.archive.org/web/20110326020456/http://www.iambowman.com/music.html))
@@ -684,15 +746,17 @@ Commentary: |-
     There's also Mister Bowman Tells You About the Squiddles, where I dared self-insert into the comic, as myself, doing vocals *again.* I wanted there to be, like, some creepy verses that were, um, "they laugh because they love, they swim because they're swell, they smile because they have no sense of heaven or of hell." I think that direction might have been funny, but... I was just playing it completely straight, I turned it into something I could take to conventions and like, just perform and have people actually sing along to. And you know, just, Captain Kangaroo style or whatever, everyone just becomes little kids singing along, y'know!
 ---
 Track: Ocean Stars
+Bandcamp Track ID: 2492297323
 Artists:
 - Mark J. Hadley
 Duration: 2:09
 URLs:
-- https://youtu.be/gFWWC9vmSzQ
+- https://homestuck.bandcamp.com/track/ocean-stars
+- https://www.youtube.com/watch?v=gFWWC9vmSzQ
 MIDI Project Files:
-- Title: MIDI by IronInvoker47 (piano)
-  Files:
-  - 'Ocean Stars - IronInvoker47 (piano).mid'
+- Title: MIDI (piano)
+  Artists: [IronInvoker47]
+  Files: [Ocean Stars - IronInvoker47 (piano).mid]
 Commentary: |-
     <i>Mark J. Hadley:</i> (via [[media:misc/commentary-collection.txt|early commentary collection]])
 
@@ -707,11 +771,13 @@ Commentary: |-
 Track: Let the Squiddles Sleep (End Theme)
 Additional Names:
 - Let the Squiddles Sleep (earlier MSPA credit)
+Bandcamp Track ID: 810783688
 Artists:
-- Robert J! Lake
+- rj lake
 Duration: 5:06
 URLs:
-- https://youtu.be/mpn7lahHvEc
+- https://homestuck.bandcamp.com/track/let-the-squiddles-sleep-end-theme
+- https://www.youtube.com/watch?v=mpn7lahHvEc
 Referenced Tracks:
 - Squiddles!
 Sampled Tracks:
@@ -768,19 +834,32 @@ Lyrics: |-
     Tangle Buddies
     Let's become Tangle Buddies...
 ---
-Section: Bonus track
+Aside Section: Bonus track
 ---
 Track: Friendship Aneurysm
 Additional Names:
 - 'Bonus Track: Friendship Aneurysm (album download)'
 Artists:
-- Alex Rosetti
+- rj lake
 Duration: 0:19
 URLs:
-- https://youtu.be/w6RNFIXfiyY
+- https://www.youtube.com/watch?v=w6RNFIXfiyY
 Lyrics: |-
     (I love you, Squiddle Ruby!)
     (I love you too, Squiddle Sapphire!)
     (Let's have serious friendship!)
 
     (Oh man, I just had a friendship aneurysm.)
+Commentary: |-
+    <i>rj lake:</i> ([Bluesky](https://bsky.app/profile/rj.dcellgames.com/post/3mprus7iyjk2j), 7/3/2026)
+
+    friendship aneurysm has been apparently misattributed to (the wonderful, beautiful) [[artist:alex-rosetti|@albasoup.itch.io]] for all these years. probably on the back of the fact that squiddles was an albasoup baby. i could say nothing and be happier but, unfortunately, i have to be honest and take the blame for that song
+
+    "song"<br>
+    this probably isn't surprising considering [[tentacles]] exists. anyway please forget all about it again
+
+    i think this was the first time i ever technically did voice acting ""professionally""
+Crediting Sources: |-
+    @@ album booklet
+
+    Bonus Track: Friendship Aneurysm - by [[artist:rj-lake]]

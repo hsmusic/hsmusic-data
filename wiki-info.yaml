@@ -1,19 +1,48 @@
-Name: Homestuck Music Wiki
+Name: HSMusic Wiki
 Color: '#0088ff'
-Description: >-
-    Expansive resource for anyone interested in fan-made and official Homestuck music
-    alike; an archive for all things related.
+
 Canonical Base: https://hsmusic.wiki/
-Short Name: HSMusic Wiki
+Canonical Media Base: https://media.hsmusic.wiki/
+
+Has Meta Wallpaper: true
+Meta Wallpaper File Extension: png
+Meta Wallpaper Style: |-
+    opacity: 0.3;
+
+Prefer Additional Names Box: false
+
 Enable Flashes & Games: true
 Enable Listings: true
 Enable News: true
 Enable Art Tag UI: true
 Enable Group UI: true
-Divide Track Lists By Groups:
+
+Divide Music By:
 - group:official
+- album:unreleased-tracks
+- album:more-from-the-music-team
 - group:fandom
+- album:more-homestuck-fandom
 - group:beyond
-- group:additional-tracks
+- album:references-beyond-homestuck
+- group:additional-tracks  # Relevant in contexts that don't divide by album
+- group-category:video-game-franchises
+
+Divide Flash Lists By Sides:
+- flash-side:s1 (Homestuck)
+- flash-side:fan-adventures
+- flash-side:fan-games
+- flash-side:fan-animations
+- flash-side:flashes-beyond-homestuck
+
+Description: >-
+    Expansive resource for anyone interested in fan-made and official Homestuck music alike; an archive for all things related.
+
 Footer Content: >-
     [[static:about|HSMusic Wiki is an unofficial fan project.]] Its creation and development are made possible through the [[static:discord|collaboration]] and [[static:feedback|feedback]] of our awesome and passionate community. Thank you!
+
+Contribution Presets:
+- Annotation: mastering
+  Context: [Track, Contributors]
+  Count In Duration Totals: false
+  Count In Contribution Totals: false

@@ -10,7 +10,7 @@ URLs:
 Cover Artists:
 - P-PAMda
 Default Track Cover Artists:
-- Homestuck
+- James Roach (composition)
 Cover Art File Extension: png
 Color: '#d3ff8f'
 Groups:
@@ -36,19 +36,31 @@ Art Tags:
 - Karako
 - Marvus
 Commentary: |-
-    <i>Homestuck:</i> ([Bandcamp about blurb](https://homestuck.bandcamp.com/album/hiveswap-friendsim))
+    @@ [Bandcamp about blurb](https://homestuck.bandcamp.com/album/hiveswap-friendsim)
 
     Maybe the real FRIENDSHIP was the friends we made along the way.
 
-    <i>Homestuck:</i> ([Bandcamp credits blurb](https://homestuck.bandcamp.com/album/hiveswap-friendsim))
+    @@ [Bandcamp credits blurb](https://homestuck.bandcamp.com/album/hiveswap-friendsim)
 
     Album by [[artist:james-roach]]
 
     Bonus friendship by [[artist:toby-fox]] on [[CLOWNFUCKER|"CLOWNFUCKER"]] and [[yall know i just do the music right|"yall know i just do the music right"]]
 
     Cover art by [[artist:p-pamda]]
+
+    <i>Quasar Nebula:</i> (wiki editor, 6/4/2025)
+
+    Primary artworks throughout this album are from James Roach's own SoundCloud, where he uploaded tracks as volumes of Pesterquest were released (so earlier than this album's own release). Most of them are set on the background art asset used on the main menu of Hiveswap Friendsim.
+
+    But we're not exactly sure who drew it! Current in-game credits indicate [[artist:danny-kilgore]] was the background artist for the first two volumes. However, this asset *isn't from Friendsim* - it's actually part of [[flash:hiveswap-act1]]. That game credits many artists in the role of "environment art", including [[artist:shelby-cragg]].
+
+    Danny and Shelby's crediting in Hiveswap Friendsim are nuanced. The initial release of the game (i.e. including only the first two volumes) credits Shelby as "colorist, bg painting" and Danny for "character art, illustration". Some later update revised this, crediting Shelby only under "colorists" and Danny as "character artists, background artists".
+
+    The asset also brings its own nuance, because the file from Hiveswap does *not* include the MSPA reader's crashed rocket ship! Someone must have drawn (and colored) this for Hiveswap Friendsim. Meanwhile there are also plenty of original backgrounds in the first two volumes.
+
+    We're currently leaving this background art uncredited in the relevant track artworks' origin details. A handful of the track artworks are set on backgrounds which do come from Hiveeswap Friendsim, so those take from the in-game credits, like for all character sprites.
 Wallpaper Artists:
-- Danny Cragg
+- Danny Kilgore
 Wallpaper Style: 'opacity: 0.75;'
 Wallpaper File Extension: png
 ---
@@ -58,14 +70,20 @@ Additional Names:
     ARTCHOP
   Annotation: >-
     in-game credits
+Bandcamp Track ID: 1439549200
 Duration: 1:36
-Art Tags:
-- Amisia
-- Alternia
+Track Artwork:
+- Source: >-
+    [SoundCloud](https://soundcloud.com/jamesroachmusic/i-guess-its-called-artchop-i-didnt-name-it-but-im-down)
+  Origin Details: >-
+    Uses character sprite by [[artist:danny-kilgore]]
+  Tags:
+  - Amisia
+  - Alternia
 URLs:
 - https://homestuck.bandcamp.com/track/artchop-apparently
 - https://soundcloud.com/jamesroachmusic/i-guess-its-called-artchop-i-didnt-name-it-but-im-down
-- https://youtu.be/vgR0A6ij_OI
+- https://www.youtube.com/watch?v=vgR0A6ij_OI
 Commentary: |-
     <i>James Roach:</i>
     (Amisia's theme)
@@ -74,13 +92,19 @@ Commentary: |-
 ---
 Track: Ｍ Ｏ Ｉ Ｓ Ｔ
 Directory: moist
+Bandcamp Track ID: 3560865883
 Duration: 2:29
-Art Tags:
-- Alternia
+Track Artwork:
+- Source: >-
+    [SoundCloud](https://soundcloud.com/jamesroachmusic/a-bunch-of-boxes-that-dont-translate-into-a-url)
+  Origin Details: >-
+    Uses background art by [[artist:danny-kilgore]]
+  Tags:
+  - Alternia
 URLs:
 - https://homestuck.bandcamp.com/track/-
 - https://soundcloud.com/jamesroachmusic/a-bunch-of-boxes-that-dont-translate-into-a-url
-- https://youtu.be/ZQ6TPimrKRE
+- https://www.youtube.com/watch?v=ZQ6TPimrKRE
 Referenced Tracks:
 - Get The Horns
 Commentary: |-
@@ -95,15 +119,21 @@ Additional Names:
     Call Me Gor Gor
   Annotation: >-
     in-game credits
+Bandcamp Track ID: 1400918280
 Duration: 3:05
-Art Tags:
-- Tagora
-- Trizza
-- Alternia
+Track Artwork:
+- Source: >-
+    [SoundCloud](https://soundcloud.com/jamesroachmusic/call-me-gor-gor)
+  Origin Details: >-
+    Uses character sprite by [[artist:gina-chacon]]
+  Tags:
+  - Tagora
+  - Trizza
+  - Alternia
 URLs:
 - https://homestuck.bandcamp.com/track/call-me-gor-gor
 - https://soundcloud.com/jamesroachmusic/call-me-gor-gor
-- https://youtu.be/Zw7kBGkEeHY
+- https://www.youtube.com/watch?v=Zw7kBGkEeHY
 Commentary: |-
     <i>James Roach:</i>
     (Tagora's theme)
@@ -111,29 +141,41 @@ Commentary: |-
 ---
 Track: '>tfw another james roach track'
 Directory: tfw-another-james-roach-track
+Bandcamp Track ID: 3914378844
 Duration: 2:55
-Art Tags:
-- Kuprum
-- Folykl
-- Alternia
+Track Artwork:
+- Source: >-
+    [SoundCloud](https://soundcloud.com/jamesroachmusic/tfw-another-james-roach-track)
+  Origin Details: >-
+    Uses character sprite by [[artist:danny-kilgore]]
+  Tags:
+  - Kuprum
+  - Folykl
+  - Alternia
 URLs:
 - https://homestuck.bandcamp.com/track/tfw-another-james-roach-track
 - https://soundcloud.com/jamesroachmusic/tfw-another-james-roach-track
-- https://youtu.be/E8WY4wXc4Ao
+- https://www.youtube.com/watch?v=E8WY4wXc4Ao
 Commentary: |-
     <i>James Roach:</i>
     (Kuprum and Folykl's theme)
     i suggested this name as a joke and they did it the absolute madmen
 ---
 Track: Piwates ',:^]
+Bandcamp Track ID: 89490019
 Duration: 3:46
-Art Tags:
-- Remele
-- Alternia
+Track Artwork:
+- Source: >-
+    [SoundCloud](https://soundcloud.com/jamesroachmusic/piwates)
+  Origin Details: >-
+    Uses character sprite and background art by [[artist:gina-chacon]]
+  Tags:
+  - Remele
+  - Alternia
 URLs:
 - https://homestuck.bandcamp.com/track/piwates
 - https://soundcloud.com/jamesroachmusic/piwates
-- https://youtu.be/PmUy2GPdyfY
+- https://www.youtube.com/watch?v=PmUy2GPdyfY
 Commentary: |-
     <i>James Roach:</i>
     (Remele's theme)
@@ -141,28 +183,40 @@ Commentary: |-
     anyway i wrote this song when i was in like 7th grade because we could do something 'creative' instead of a book report. the book was sylvia plaths "the bell jar"
 ---
 Track: it be like that sometimes
+Bandcamp Track ID: 305010087
 Duration: 3:08
-Art Tags:
-- Alternia
+Track Artwork:
+- Source: >-
+    [SoundCloud](https://soundcloud.com/jamesroachmusic/it-be-like-that-sometimes)
+  Origin Details: >-
+    Uses background art by [[artist:adrienne-garcia]]
+  Tags:
+  - Alternia
 URLs:
 - https://homestuck.bandcamp.com/track/it-be-like-that-sometimes
 - https://soundcloud.com/jamesroachmusic/it-be-like-that-sometimes
-- https://youtu.be/KwUg8sESgOM
+- https://www.youtube.com/watch?v=KwUg8sESgOM
 Commentary: |-
     <i>James Roach:</i>
     (Chixie's Theme)
     heres the "album version" of the loop from todays upcoming friendsim
 ---
 Track: take me to clown church
+Bandcamp Track ID: 2476804735
 Duration: 3:07
-Art Tags:
-- Chahut
-- Alternia
-- 'cw: blood'
+Track Artwork:
+- Source: >-
+    [SoundCloud](https://soundcloud.com/jamesroachmusic/take-me-to-clown-church)
+  Origin Details: >-
+    Uses character sprite by [[artist:gina-chacon]]
+  Tags:
+  - Chahut
+  - Alternia
+  - 'cw: blood'
 URLs:
 - https://homestuck.bandcamp.com/track/take-me-to-clown-church
 - https://soundcloud.com/jamesroachmusic/take-me-to-clown-church
-- https://youtu.be/8m4g_UJAbSI
+- https://www.youtube.com/watch?v=8m4g_UJAbSI
 Commentary: |-
     <i>James Roach:</i>
     (Chahut's theme)
@@ -179,18 +233,24 @@ Additional Names:
     FFM episode 413
   Annotation: >-
     [SoundCloud](https://soundcloud.com/jamesroachmusic/fortnite-funny-moments-epic-fails-episode-413)
+Bandcamp Track ID: 1581066980
 Duration: 3:36
-Art Tags:
-- Mallek
-- Trizza
-- Alternia
+Track Artwork:
+- Source: >-
+    [SoundCloud](https://soundcloud.com/jamesroachmusic/fortnite-funny-moments-epic-fails-episode-413)
+  Origin Details: >-
+    Uses character sprite by [[artist:phil-gibson]]
+  Tags:
+  - Mallek
+  - Trizza
+  - Alternia
 Referenced Tracks:
 - track:lexxer-ascend
 - track:nuclear-james-roach
 URLs:
 - https://homestuck.bandcamp.com/track/fortnite-funny-moments-epic-fails-episode-413
 - https://soundcloud.com/jamesroachmusic/fortnite-funny-moments-epic-fails-episode-413
-- https://youtu.be/pzGyVa-iV8o
+- https://www.youtube.com/watch?v=pzGyVa-iV8o
 Commentary: |-
     <i>James Roach:</i>
     (Mallek's theme)
@@ -206,25 +266,35 @@ Commentary: |-
     anyway i say it "started off" as that but i literally wrote this track on like.. monday. thats how ya boy do. I borrowed from a song i wrote for a fantroll album i did. theres a whole fantroll album that... hasn't really stood up to the passing of time so I've mostly purged it from existence. I guess some chuckleheads found it but have been kind enough not to repost it.
 ---
 Track: Old Secret
+Bandcamp Track ID: 1928173117
 Duration: 4:26
-Art Tags:
-- Joey
-- Alternia
-- Pink Moon
-- Green Moon
+Track Artwork:
+- Artists:
+  - James Roach (edits)
+  Source: >-
+    [SoundCloud](https://soundcloud.com/jamesroachmusic/old-secret)
+  Origin Details: >-
+    Edit of [[album:hiveswap-act-1-ost]] album cover
+  Referenced Artworks:
+  - album:hiveswap-act-1-ost (edit)
+  Tags:
+  - Joey
+  - Alternia
+  - Pink Moon
+  - Green Moon
 URLs:
 - https://homestuck.bandcamp.com/track/old-secret
 - https://soundcloud.com/jamesroachmusic/old-secret
-- https://youtu.be/aJBh_Cs-ZGk
+- https://www.youtube.com/watch?v=aJBh_Cs-ZGk
 Referenced Tracks:
 - Old Friends
 MIDI Project Files:
-- Title: MIDI by Unknown
-  Files:
-  - 'Old Secret - Unknown A.mid'
-- Title: MIDI by Unknown
-  Files:
-  - 'Old Secret - Unknown B.mid'
+- Title: MIDI
+  Artists: [Unknown Artist]
+  Files: [Old Secret - Unknown A.mid]
+- Title: MIDI
+  Artists: [Unknown Artist]
+  Files: [Old Secret - Unknown B.mid]
 Commentary: |-
     <i>James Roach:</i>
     (Boldir's theme)
@@ -243,15 +313,21 @@ Additional Names:
     imagine, if you will, a situation wherein i wrote the bulk of this song at 4 am and then woke up only to discover the monstrosity i had created in my fleeting hubris
   Annotation: >-
     in-game credits
+Bandcamp Track ID: 3113361711
 Duration: 1:11
-Art Tags:
-- Stelsa
-- Trizza
-- Alternia
+Track Artwork:
+- Source: >-
+    [SoundCloud](https://soundcloud.com/jamesroachmusic/iiywaswiwtbotsa4aatwuotdtmihcimfh)
+  Origin Details: >-
+    Uses character sprite by [[artist:adrienne-garcia]]
+  Tags:
+  - Stelsa
+  - Trizza
+  - Alternia
 URLs:
 - https://homestuck.bandcamp.com/track/iiywaswiwtbotsa4aatwuotdtmihcimfh
 - https://soundcloud.com/jamesroachmusic/iiywaswiwtbotsa4aatwuotdtmihcimfh
-- https://youtu.be/z4KN6T1dNEI
+- https://www.youtube.com/watch?v=z4KN6T1dNEI
 Referenced Tracks:
 - As Days Go By
 Commentary: |-
@@ -274,14 +350,20 @@ Additional Names:
     SERVICE CAR (Neutral Edition)
   Annotation: >-
     in-game credits
+Bandcamp Track ID: 498057461
 Duration: 4:13
-Art Tags:
-- Marsti
-- Alternia
+Track Artwork:
+- Source: >-
+    [SoundCloud](https://soundcloud.com/jamesroachmusic/service-car)
+  Origin Details: >-
+    Uses character sprite by [[artist:kim-quach]] and background art by [[artist:angela-sham]]
+  Tags:
+  - Marsti
+  - Alternia
 URLs:
 - https://homestuck.bandcamp.com/track/service-car
 - https://soundcloud.com/jamesroachmusic/service-car
-- https://youtu.be/SImEJzwDQV8
+- https://www.youtube.com/watch?v=SImEJzwDQV8
 Referenced Tracks:
 - track:ticket-to-ride-rusty
 Commentary: |-
@@ -300,16 +382,22 @@ Additional Names:
     <img src="media/misc/bowsette.png" width="240">
   Annotation: >-
     in-game credits, "she.png"
+Bandcamp Track ID: 3484386489
 Duration: 5:08
-Art Tags:
-- Karako
-- Alternia
+Track Artwork:
+- Source: >-
+    [SoundCloud](https://soundcloud.com/jamesroachmusic/an-ascii-image-of-bowsette)
+  Origin Details: >-
+    Uses character sprite by [[artist:kim-quach]] and background art by [[artist:angela-sham]]
+  Tags:
+  - Karako
+  - Alternia
 URLs:
 - https://homestuck.bandcamp.com/track/an-ascii-image-of-bowsette
 - https://soundcloud.com/jamesroachmusic/an-ascii-image-of-bowsette
-- https://youtu.be/pA4foB9IVfg
+- https://www.youtube.com/watch?v=pA4foB9IVfg
 Referenced Tracks:
-- track:dungeon-theme-zelda1
+- Underworld Theme
 Commentary: |-
     <i>James Roach:</i>
     (KARAKO's THEME)
@@ -319,46 +407,54 @@ Commentary: |-
     i just moved and gave my old electric bass away to a friend who was interested in learning. i recorded this before giving it away. goodbye electric bass. dozens of children will miss how i used to just go ham on the bass in a bunch of songs for no reason. oh also im beatboxing for two seconds in this one. i ran it through a filter so it sounds less like "james roach making some sounds."
     all in all, i wanted to make this one sound a little more whimsical so i borrowed the synth i made for my friends dnd character theme... where they're also a clown? its a really good synth. ok marsti is up next.
     <i>Niklink:</i> (wiki editor, 11/20/2023)
-    <p style="background: black; color: white; padding: 5px; max-width: calc(100vw - 180px); overflow-x: scroll; border: 1px dashed var(--primary-color)"><code style="font-size: 0.8em; line-height: 1; white-space: nowrap">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⢀⣀⡤⣸⡇⣤⣤⣤⣀⣀⣀⠴⣾⣿⣿⡟⣿⠏⡏⣴⣿⣿⣿⢏⣾⣿⣿⣧⢻⣿⣿⠆⣠&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⡀<br>
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⣠⣶⣿⣿⢳⣿⡇⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⢸⣶⣭⣻⢿⢯⣞⡝⣿⣿⣫⢃⣛⣵⣾⣿&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⢀⣾<br>
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⣰⣿⣿⣿⣏⣿⣿⡇⣿⣿⣿⣿⣿⣿⣿⡿⣟⣯⣷⣾⢸⣿⣿⣿⣷⣿⡏⠁⣿⣿⡀⢸⣿⣿⣿⣿&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⣼⣿<br>
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⣼⣿⣿⣿⡟⣼⣿⣿⡇⣿⣿⣿⣿⡿⣟⣽⣾⣿⣿⣿⣿⡏⣿⣿⣿⣿⣿⣷⡴⠿⢟⣛⣭⣭⣭⣭⣝⣀&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⢠⣿⣿⡀<br>
-    &nbsp;&nbsp;&nbsp;&nbsp;⣸⣿⣿⣿⣿⢱⣿⣿⣿⡇⣿⣿⡿⣫⣾⣿⣿⡿⣻⣵⣶⣿⣿⣷⣶⣶⣶⣶⣶⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣦⡀&nbsp;&nbsp;&nbsp;⢸⣿⣿⡇<br>
-    &nbsp;&nbsp;&nbsp;⢰⣿⣿⣿⣿⡟⣾⣿⣿⣿⣧⠹⣫⣾⣿⣿⣿⣫⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣆&nbsp;&nbsp;⢸⣿⣿⣿<br>
-    &nbsp;&nbsp;&nbsp;⣿⣿⣿⣿⣿⡇⣿⣿⣿⣿⣿⣎⢿⣿⣿⣿⣳⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣆&nbsp;⢸⣿⣿⣿⡇<br>
-    &nbsp;&nbsp;⢸⣿⣿⣿⣿⣿⢹⣿⣿⣿⣿⣿⣿⣦⡻⣿⢧⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⣿⣿⣿⣿⣿⣿⣿⣿⣿⢹⣿⣿⣿⣿⣿⣿⣿⣿⣇⢿⣿⣿⣿⣿<br>
-    &nbsp;&nbsp;⣾⣿⣿⣿⣿⣿⢸⣿⣿⣿⣿⣿⣿⣿⣿⡆⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠸⣿⣿⣿⣿⣿⣿⣿⠿⣿⡎⣿⣿⣿⣿⡇<br>
-    &nbsp;&nbsp;⣿⣿⣿⣿⣿⣿⡜⣿⣿⣿⣿⣿⣿⣿⡿⣹⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡏⣿⣿⣿⣿⣿⣿⣿⣿⣿⢀⢻⣿⣿⣿⡿⠛⣡⣾⣿⣿⡜⣿⣿⣿⣇<br>
-    &nbsp;⢸⣿⣿⣿⣿⣿⣿⡇⣿⣿⣿⣿⣿⣿⢟⣵⣟⣼⣿⣟⠻⣿⣿⣿⣿⣿⣿⣿⢁⢿⣿⣿⣿⣿⣿⣿⣿⡿⣼⣎⢿⠿⢋⣴⣿⣿⣿⣿⣿⣷⡹⣿⣿⣿<br>
-    &nbsp;⢸⣿⣿⣿⣿⣿⣿⣧⢻⣿⣿⣿⣟⣑⣚⢍⣾⣿⣿⣿⣷⣦⣙⠻⣿⣿⣿⢧⣿⡸⣿⣿⣿⣿⣿⣿⣿⢇⣿⠟⣀⢶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣜⠿⡟<br>
-    &nbsp;⢸⣿⣿⣿⣿⣿⣿⣿⡘⣿⣿⣿⡿⢟⣵⣿⣿⣿⣿⣿⣿⣿⣿⣷⣦⡙⠣⣿⣿⣧⢻⣿⣿⣿⣿⣿⠏⠜⡡⠞⠛⠃⠙⠿⠿⣿⣿⣿⢿⣿⣿⠿⣫⠇<br>
-    &nbsp;⠈⣿⣿⣿⣿⣿⣿⡟⣷⢜⣫⣽⢞⣿⣿⣿⣿⣿⣿⣿⣿⡿⣿⣿⠟⠵⠷⢬⡙⢿⡜⣿⢹⣿⣿⢏⣴⠊⣠⠶⠿⢷⣦⣄⠈⢙⣛⡛⣃⣐⣶⣾⠏<br>
-    &nbsp;&nbsp;⣿⣿⣿⣿⣿⣿⣧⣿⣿⣔⣼⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⠂⣠⡤⠴⠦⢤⣙⣿⣧⠛⣼⠟⣡⣾⣿⣾⣿⡗&nbsp;&nbsp;⠹⣿⣆⠈⣙⡇⣿⣿⡿⠋<br>
-    &nbsp;&nbsp;⢸⣿⣿⣿⣿⣿⣿⢉⣾⣿⣿⣿⣿⣿⣿⣿⡿⠿⠟⠃⢠⣾⣿⡷&nbsp;&nbsp;&nbsp;⠻⣿⣿⣴⣷⣿⣿⣿⣿⡇⠉&nbsp;&nbsp;&nbsp;&nbsp;⢻⣿⡆⢿⣇⠛⠉<br>
-    &nbsp;&nbsp;⠘⣿⣿⣿⣿⣿⣿⢸⣿⣿⣿⣿⣿⣶⣤⣲⣶⣾⠿⢀⣿⣿⠙⠁&nbsp;&nbsp;&nbsp;⡀⢻⣿⣿⣿⣿⣿⣿⣿⣧⠰⣄⣀⣠⡇⢸⣿⣧⢺⣿⡄<br>
-    &nbsp;&nbsp;&nbsp;⣿⣿⣿⣿⣿⣿⡏⣿⣿⣿⣿⣿⣿⣿⢻⣿⣿⡇⢸⣿⣷⠠⣄⡀⢀⣰⡇⣸⣿⣿⣿⣿⣿⣿⣿⣿⣦⡙⠿⠿⣡⣿⢿⣿⡏⣿⣷⡀<br>
-    &nbsp;&nbsp;&nbsp;⢻⣿⣿⣿⣿⣿⣿⣹⣿⣿⣿⣿⢏⣽⢸⣿⣿⣧⠘⣿⣿⣆⠙⠿⠿⢟⣵⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣶⣶⢲⢮⡿⣽⣷⣿⣿⣷<br>
-    &nbsp;&nbsp;&nbsp;⣸⣿⣿⣿⣿⣿⣿⣧⢿⣿⣿⡏⣾⣯⡍⣿⣿⣿⡼⣯⣟⣛⣻⢶⢼⣟⣿⣿⣿⣿⣿⣿⣿⠿⠿⣿⣿⣿⠿⣫⣏⣾⢳⢳⢇⣿⣿⡿⡇<br>
-    &nbsp;&nbsp;&nbsp;⣿⣟⣿⣿⣿⣿⣿⣿⣎⢿⣿⡇⣿⡿⡇⢻⣿⣿⣷⣝⠳⠷⢯⢏⣟⣾⡏⣙⣛⢛⣋⣥⣶⣶⣦⣄⡀⠐⠆⣿⣿⣿⣟⣫⢾⣿⣿⡇⠃<br>
-    &nbsp;&nbsp;⡸⠋⣼⣿⣿⣿⣿⣿⣿⣿⣯⢿⣿⡜⠋⢀⡌⣿⣿⣿⣮⡩⢾⣯⣾⣿⣿⡇⣧⣣⣾⣿⣿⣿⣿⣿⣿⣿⣦&nbsp;⣿⣿⣿⣿⢏⣿⣿⠟⠁<br>
-    &nbsp;&nbsp;&nbsp;⣸⣿⣿⣿⣿⣿⣿⣿⣿⢟⣽⣿⠃&nbsp;⣾⣿⡘⢿⣿⣿⣿⣷⡮⣹⣿⣿⡇⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⢱⣿⣿⣿⣋⠚⣩⡵⣸<br>
-    &nbsp;&nbsp;⢠⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣶⢦⣇&nbsp;⣿⣿⣿⣤⠓⠈⢽⣭⣾⣿⣿⣿⣷⡘⣿⣿⣿⣿⣿⣿⣿⣿⠟⣡⣿⣿⡿⢛⡁⠘⢛⣱⡇<br>
-    &nbsp;&nbsp;⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡱⢿⣿⣦⡘⠿⠿⢟⣱⣶⣤⣽⡻⢿⣿⣿⣿⣿⣮⣙⠻⠿⠿⠟⣋⣡⣾⠿⢛⣥⣶⣿⣧⡀&nbsp;⠛<br>
-    &nbsp;⢰⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣾⣿⣶⣻⣿⣿⡏⠛⠿⡟⣫⠁⠸⢭⣝⣛⣛⣛⠿⡟⠛⢋⣭⣥⣶⣾⡟⠛⠋⢉⣁<br>
-    &nbsp;⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⢛⣛⠓⠉⠛⠇⣀⣤⠶⢎⠠⠇&nbsp;⣀⠈⢉⡉⠉⢀⡀⠰&nbsp;⠉⠉⠉⠉<br>
-    &nbsp;⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡎⡳⠂&nbsp;⣠⡾⣫⣶⣿⣿⣷⣦⣄⣉⣀⣈⣁⣀⣠⣤⣾⣶⣦⣄⡀<br>
-    &nbsp;⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⢟⠋⡱⠁&nbsp;⡰⡟⠑⠿⠿⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡦</code></p>
+    ```
+             ⢀⣀⡤⣸⡇⣤⣤⣤⣀⣀⣀⠴⣾⣿⣿⡟⣿⠏⡏⣴⣿⣿⣿⢏⣾⣿⣿⣧⢻⣿⣿⠆⣠          ⡀
+           ⣠⣶⣿⣿⢳⣿⡇⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⢸⣶⣭⣻⢿⢯⣞⡝⣿⣿⣫⢃⣛⣵⣾⣿        ⢀⣾
+          ⣰⣿⣿⣿⣏⣿⣿⡇⣿⣿⣿⣿⣿⣿⣿⡿⣟⣯⣷⣾⢸⣿⣿⣿⣷⣿⡏⠁⣿⣿⡀⢸⣿⣿⣿⣿        ⣼⣿
+         ⣼⣿⣿⣿⡟⣼⣿⣿⡇⣿⣿⣿⣿⡿⣟⣽⣾⣿⣿⣿⣿⡏⣿⣿⣿⣿⣿⣷⡴⠿⢟⣛⣭⣭⣭⣭⣝⣀      ⢠⣿⣿⡀
+        ⣸⣿⣿⣿⣿⢱⣿⣿⣿⡇⣿⣿⡿⣫⣾⣿⣿⡿⣻⣵⣶⣿⣿⣷⣶⣶⣶⣶⣶⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣦⡀   ⢸⣿⣿⡇
+       ⢰⣿⣿⣿⣿⡟⣾⣿⣿⣿⣧⠹⣫⣾⣿⣿⣿⣫⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣆  ⢸⣿⣿⣿
+       ⣿⣿⣿⣿⣿⡇⣿⣿⣿⣿⣿⣎⢿⣿⣿⣿⣳⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣆ ⢸⣿⣿⣿⡇
+      ⢸⣿⣿⣿⣿⣿⢹⣿⣿⣿⣿⣿⣿⣦⡻⣿⢧⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⣿⣿⣿⣿⣿⣿⣿⣿⣿⢹⣿⣿⣿⣿⣿⣿⣿⣿⣇⢿⣿⣿⣿⣿
+      ⣾⣿⣿⣿⣿⣿⢸⣿⣿⣿⣿⣿⣿⣿⣿⡆⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠸⣿⣿⣿⣿⣿⣿⣿⠿⣿⡎⣿⣿⣿⣿⡇
+      ⣿⣿⣿⣿⣿⣿⡜⣿⣿⣿⣿⣿⣿⣿⡿⣹⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡏⣿⣿⣿⣿⣿⣿⣿⣿⣿⢀⢻⣿⣿⣿⡿⠛⣡⣾⣿⣿⡜⣿⣿⣿⣇
+     ⢸⣿⣿⣿⣿⣿⣿⡇⣿⣿⣿⣿⣿⣿⢟⣵⣟⣼⣿⣟⠻⣿⣿⣿⣿⣿⣿⣿⢁⢿⣿⣿⣿⣿⣿⣿⣿⡿⣼⣎⢿⠿⢋⣴⣿⣿⣿⣿⣿⣷⡹⣿⣿⣿
+     ⢸⣿⣿⣿⣿⣿⣿⣧⢻⣿⣿⣿⣟⣑⣚⢍⣾⣿⣿⣿⣷⣦⣙⠻⣿⣿⣿⢧⣿⡸⣿⣿⣿⣿⣿⣿⣿⢇⣿⠟⣀⢶⣿⣿⣿⣿⣿⣿⣿⣿⣿⣜⠿⡟
+     ⢸⣿⣿⣿⣿⣿⣿⣿⡘⣿⣿⣿⡿⢟⣵⣿⣿⣿⣿⣿⣿⣿⣿⣷⣦⡙⠣⣿⣿⣧⢻⣿⣿⣿⣿⣿⠏⠜⡡⠞⠛⠃⠙⠿⠿⣿⣿⣿⢿⣿⣿⠿⣫⠇
+     ⠈⣿⣿⣿⣿⣿⣿⡟⣷⢜⣫⣽⢞⣿⣿⣿⣿⣿⣿⣿⣿⡿⣿⣿⠟⠵⠷⢬⡙⢿⡜⣿⢹⣿⣿⢏⣴⠊⣠⠶⠿⢷⣦⣄⠈⢙⣛⡛⣃⣐⣶⣾⠏
+      ⣿⣿⣿⣿⣿⣿⣧⣿⣿⣔⣼⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⠂⣠⡤⠴⠦⢤⣙⣿⣧⠛⣼⠟⣡⣾⣿⣾⣿⡗  ⠹⣿⣆⠈⣙⡇⣿⣿⡿⠋
+      ⢸⣿⣿⣿⣿⣿⣿⢉⣾⣿⣿⣿⣿⣿⣿⣿⡿⠿⠟⠃⢠⣾⣿⡷   ⠻⣿⣿⣴⣷⣿⣿⣿⣿⡇⠉    ⢻⣿⡆⢿⣇⠛⠉
+      ⠘⣿⣿⣿⣿⣿⣿⢸⣿⣿⣿⣿⣿⣶⣤⣲⣶⣾⠿⢀⣿⣿⠙⠁   ⡀⢻⣿⣿⣿⣿⣿⣿⣿⣧⠰⣄⣀⣠⡇⢸⣿⣧⢺⣿⡄
+       ⣿⣿⣿⣿⣿⣿⡏⣿⣿⣿⣿⣿⣿⣿⢻⣿⣿⡇⢸⣿⣷⠠⣄⡀⢀⣰⡇⣸⣿⣿⣿⣿⣿⣿⣿⣿⣦⡙⠿⠿⣡⣿⢿⣿⡏⣿⣷⡀
+       ⢻⣿⣿⣿⣿⣿⣿⣹⣿⣿⣿⣿⢏⣽⢸⣿⣿⣧⠘⣿⣿⣆⠙⠿⠿⢟⣵⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣶⣶⢲⢮⡿⣽⣷⣿⣿⣷
+       ⣸⣿⣿⣿⣿⣿⣿⣧⢿⣿⣿⡏⣾⣯⡍⣿⣿⣿⡼⣯⣟⣛⣻⢶⢼⣟⣿⣿⣿⣿⣿⣿⣿⠿⠿⣿⣿⣿⠿⣫⣏⣾⢳⢳⢇⣿⣿⡿⡇
+       ⣿⣟⣿⣿⣿⣿⣿⣿⣎⢿⣿⡇⣿⡿⡇⢻⣿⣿⣷⣝⠳⠷⢯⢏⣟⣾⡏⣙⣛⢛⣋⣥⣶⣶⣦⣄⡀⠐⠆⣿⣿⣿⣟⣫⢾⣿⣿⡇⠃
+      ⡸⠋⣼⣿⣿⣿⣿⣿⣿⣿⣯⢿⣿⡜⠋⢀⡌⣿⣿⣿⣮⡩⢾⣯⣾⣿⣿⡇⣧⣣⣾⣿⣿⣿⣿⣿⣿⣿⣦ ⣿⣿⣿⣿⢏⣿⣿⠟⠁
+       ⣸⣿⣿⣿⣿⣿⣿⣿⣿⢟⣽⣿⠃ ⣾⣿⡘⢿⣿⣿⣿⣷⡮⣹⣿⣿⡇⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⢱⣿⣿⣿⣋⠚⣩⡵⣸
+      ⢠⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣶⢦⣇ ⣿⣿⣿⣤⠓⠈⢽⣭⣾⣿⣿⣿⣷⡘⣿⣿⣿⣿⣿⣿⣿⣿⠟⣡⣿⣿⡿⢛⡁⠘⢛⣱⡇
+      ⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡱⢿⣿⣦⡘⠿⠿⢟⣱⣶⣤⣽⡻⢿⣿⣿⣿⣿⣮⣙⠻⠿⠿⠟⣋⣡⣾⠿⢛⣥⣶⣿⣧⡀ ⠛
+     ⢰⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣾⣿⣶⣻⣿⣿⡏⠛⠿⡟⣫⠁⠸⢭⣝⣛⣛⣛⠿⡟⠛⢋⣭⣥⣶⣾⡟⠛⠋⢉⣁
+     ⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⢛⣛⠓⠉⠛⠇⣀⣤⠶⢎⠠⠇ ⣀⠈⢉⡉⠉⢀⡀⠰ ⠉⠉⠉⠉
+     ⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡎⡳⠂ ⣠⡾⣫⣶⣿⣿⣷⣦⣄⣉⣀⣈⣁⣀⣠⣤⣾⣶⣦⣄⡀
+     ⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⢟⠋⡱⠁ ⡰⡟⠑⠿⠿⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡦
+    ```
     i hate this stupid thing
 ---
 Track: idk man you name it im tired
+Bandcamp Track ID: 3048135403
 Duration: 2:36
-Art Tags:
-- Wanshi
-- Alternia
+Track Artwork:
+- Source: >-
+    [SoundCloud](https://soundcloud.com/jamesroachmusic/wanshis-theme-idk-man-you-name-it-im-tired)
+  Origin Details: >-
+    Uses character sprite by [[artist:adrienne-garcia]]
+  Tags:
+  - Wanshi
+  - Alternia
 URLs:
 - https://homestuck.bandcamp.com/track/idk-man-you-name-it-im-tired
 - https://soundcloud.com/jamesroachmusic/wanshis-theme-idk-man-you-name-it-im-tired
-- https://youtu.be/RsGAwDji55o
+- https://www.youtube.com/watch?v=RsGAwDji55o
 Commentary: |-
     <i>James Roach:</i>
     (Wanshi's theme)
@@ -378,16 +474,22 @@ Additional Names:
     GRAVEYARD SHIFT (PLAY THE ROUTE AND THEN TWEET @hamesatron ABOUT HOW GOOD THIS TITLE IS)
   Annotation: >-
     in-game credits
+Bandcamp Track ID: 1333823613
 Duration: 5:24
-Art Tags:
-- Fozzer
-- Trizza
-- Alternia
+Track Artwork:
+- Source: >-
+    [SoundCloud](https://soundcloud.com/jamesroachmusic/graveyard-shift-play-the-route-and-then-tweet-hamesatron-about-how-good-this-title-is)
+  Origin Details: >-
+    Uses character sprite by [[artist:kim-quach]]
+  Tags:
+  - Fozzer
+  - Trizza
+  - Alternia
 URLs:
 - https://homestuck.bandcamp.com/track/graveyard-shift
 - >-
     https://soundcloud.com/jamesroachmusic/graveyard-shift-play-the-route-and-then-tweet-hamesatron-about-how-good-this-title-is
-- https://youtu.be/KK0beN7Ycc4
+- https://www.youtube.com/watch?v=KK0beN7Ycc4
 Commentary: |-
     <i>James Roach:</i>
     (Fozzer's theme)
@@ -395,17 +497,23 @@ Commentary: |-
     i mentioned before we went through a handful of "haunted mansion" ideas for HARLEHOUSE that were like too spooky and not campy enough. this was one of those spooky takes. we ended up using this theme for something of more... significance.
 ---
 Track: CLOWNFUCKER
+Bandcamp Track ID: 521411889
 Artists:
 - James Roach
 - Toby Fox
 Duration: 2:52
-Art Tags:
-- Marvus
-- Alternia
+Track Artwork:
+- Source: >-
+    [SoundCloud](https://soundcloud.com/jamesroachmusic/clownfucker-by-james-roach-and-toby-fox)
+  Origin Details: >-
+    Uses character sprite by [[artist:kim-quach]]
+  Tags:
+  - Marvus
+  - Alternia
 URLs:
 - https://homestuck.bandcamp.com/track/clownfucker
 - https://soundcloud.com/jamesroachmusic/clownfucker-by-james-roach-and-toby-fox
-- https://youtu.be/c5hxeOCvlk8
+- https://www.youtube.com/watch?v=c5hxeOCvlk8
 Referenced Tracks:
 - take me to clown church
 Commentary: |-
@@ -422,15 +530,21 @@ Additional Names:
     trollkind cannot gain anything without first giving something in return. to obtain something of equal value must be lost. that is alchemys first law of equivalent exchange. in those days, we really believed that to be the worlds one, and only, truth.
   Annotation: >-
     in-game credits
+Bandcamp Track ID: 3823616368
 Duration: 2:10
-Art Tags:
-- Daraya
-- Trizza
-- Alternia
+Track Artwork:
+- Source: >-
+    [SoundCloud](https://soundcloud.com/jamesroachmusic/this-title-is-too-long-see-description-darayas-theme)
+  Origin Details: >-
+    Uses character sprite by [[artist:adrienne-garcia]]
+  Tags:
+  - Daraya
+  - Trizza
+  - Alternia
 URLs:
 - https://homestuck.bandcamp.com/track/this-title-was-too-long
 - https://soundcloud.com/jamesroachmusic/this-title-is-too-long-see-description-darayas-theme
-- https://youtu.be/Pbn5MtTvMG0
+- https://www.youtube.com/watch?v=Pbn5MtTvMG0
 Commentary: |-
     <i>James Roach:</i>
     (Daraya's theme)
@@ -445,10 +559,16 @@ Additional Names:
     lmao i still dont know if its nicky or nike (like the shoe, not like.. the name mike)
   Annotation: >-
     in-game credits
+Bandcamp Track ID: 3979315208
 Duration: 2:15
-Art Tags:
-- Nihkee
-- Alternia
+Track Artwork:
+- Source: >-
+    [SoundCloud](https://soundcloud.com/jamesroachmusic/lmao-i-still-dont-know-if-its-nicky-or-nike-like-the-shoe-not-like-the-name-mike)
+  Origin Details: >-
+    Uses character sprite by [[artist:adrienne-garcia]]
+  Tags:
+  - Nihkee
+  - Alternia
 URLs:
 - https://homestuck.bandcamp.com/track/turns-out-its-like-the-shoe
 - https://soundcloud.com/jamesroachmusic/lmao-i-still-dont-know-if-its-nicky-or-nike-like-the-shoe-not-like-the-name-mike
@@ -463,33 +583,36 @@ Commentary: |-
     I know it does not please do not @ me i am so fucking tired.
 ---
 Track: yall know i just do the music right
+Bandcamp Track ID: 245237872
 Artists:
 - James Roach
 - Toby Fox
 Duration: 2:40
 URLs:
 - https://homestuck.bandcamp.com/track/yall-know-i-just-do-the-music-right
-- https://youtu.be/vP6wB9wxSm0
+- https://www.youtube.com/watch?v=vP6wB9wxSm0
 Has Cover Art: false
 Commentary: |-
     <i>James Roach:</i>
     (Lanque's theme; no commentary)
 ---
 Track: the final clowntdown
+Bandcamp Track ID: 1195768432
 Duration: 3:11
 URLs:
 - https://homestuck.bandcamp.com/track/the-final-clowntdown
-- https://youtu.be/w-WcWlL1YLo
+- https://www.youtube.com/watch?v=w-WcWlL1YLo
 Has Cover Art: false
 Commentary: |-
     <i>James Roach:</i>
     (Soleil twins' theme; no commentary)
 ---
 Track: END OF FRIENDVANGELION
+Bandcamp Track ID: 4290788687
 Duration: 3:01
 URLs:
 - https://homestuck.bandcamp.com/track/end-of-friendvangelion
-- https://youtu.be/q0eDgNWy0o8
+- https://www.youtube.com/watch?v=q0eDgNWy0o8
 Has Cover Art: false
 Referenced Tracks:
 - Homestuck Anthem
@@ -497,24 +620,31 @@ Referenced Tracks:
 - Rustblood
 ---
 Track: VALID END
+Bandcamp Track ID: 138169003
 Duration: 2:01
 URLs:
 - https://homestuck.bandcamp.com/track/valid-end
-- https://youtu.be/NhNBgeZhXaY
+- https://www.youtube.com/watch?v=NhNBgeZhXaY
 Has Cover Art: false
 Commentary: |-
     <i>James Roach:</i>
     (Lanque's other theme; no commentary)
 ---
 Track: WORST END
+Bandcamp Track ID: 1255427822
 Duration: 2:30
-Art Tags:
-- Doc Scratch
-- Trizza
-- Alternia
+Track Artwork:
+- Source: >-
+    [SoundCloud](https://web.archive.org/web/20181231070207/https://soundcloud.com/jamesroachmusic/worst-end/)
+  Origin Details: >-
+    Uses character sprite by [[artist:kim-quach]]
+  Tags:
+  - Doc Scratch
+  - Trizza
+  - Alternia
 URLs:
 - https://homestuck.bandcamp.com/track/worst-end
-- https://youtu.be/tf_EvjG7Ir8
+- https://www.youtube.com/watch?v=tf_EvjG7Ir8
 Referenced Tracks:
 - Pascal Kepler, Thief of Mind
 - English

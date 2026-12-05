@@ -31,9 +31,11 @@ Suffix Directory: false
 # No official release
 Artists:
 - Super Smash Bros.
-- Hideki Sakamoto
-- Masahiro Sakurai (lyrics)
+- Hideki Sakamoto (composition and arrangement supervisor)
 Contributors:
+- Masahiro Sakurai (lyrics supervisor)
+- Mahito Yokota (recording management)
+- Noriko Sekiya (musician coordinator)
 - Erina Koga (vocals)
 - Super Smash Bros. Orchestra (performance)
 Duration: 3:46
@@ -83,11 +85,13 @@ Suffix Directory: false
 # No official release
 Artists:
 - Super Smash Bros.
-- Hideki Sakamoto
-- Masahiro Sakurai (Japanese lyrics)
+- Hideki Sakamoto (composition and arrangement supervisor)
+Contributors:
+- Masahiro Sakurai (lyrics supervisor)
 - Eric M. Smith (lyrics translation)
 - Ryan N. Kelley (lyrics translation)
-Contributors:
+- Mahito Yokota (recording management)
+- Noriko Sekiya (musician coordinator)
 - Abby Trott (vocals)
 - Super Smash Bros. Orchestra (performance)
 Duration: 3:46
@@ -451,25 +455,25 @@ Commentary: |-
 Section: Mario
 Color: '#f21213'
 ---
-Track: Ground Theme - Super Mario Bros 2.
+Track: Ground Theme - Super Mario Bros. 2
 Directory: ground-theme-smb2
 Artists:
 - Super Mario
 - Keiichi Okabe
 Duration: 2:43
 Referenced Tracks:
-- track:ground-theme-smb2
+- Ground BGM (Super Mario Bros. 2)
 ---
-Track: Ground Theme - Super Mario Bros 3.
+Track: Ground Theme - Super Mario Bros. 3
 Directory: ground-theme-smb3
 Artists:
 - Super Mario
 - Masafumi Takada
 Duration: 2:36
 Referenced Tracks:
-- track:ground-theme-smb3
+- Ground BGM (Super Mario Bros. 3)
 - track:course-clear-smb3
-- track:world-1-smb3
+- World 1 Map (Grass Land)
 ---
 Track: Fortress Boss - Super Mario Bros. 3
 Directory: fortress-boss-smb3
@@ -479,23 +483,25 @@ Artists:
 Duration: 2:37
 Referenced Tracks:
 - track:fortress-boss-smb3
-- track:world-6-smb3
-- track:world-8-smb3
+- World 6 Map (Ice Land)
+- World 8 Map (Dark Land)
 ---
-Track: King Bowser - Super Mario Bros 3.
+Track: King Bowser - Super Mario Bros. 3
 Directory: king-bowser-smb3
 Artists:
 - Super Mario
 - Koji Kondo
 Duration: 2:27
 Referenced Tracks:
-- track:king-bowser-smb3
-- track:world-8-smb3
+- King of the Koopas
+- World 8 Map (Dark Land)
 ---
 Track: Delfino Plaza
 Artists:
 - Super Mario
 - Noriyuki Iwadare
+Contributors:
+- Yuka Fujino (accordion)
 Duration: 2:39
 Referenced Tracks:
 - track:delfino-plaza
@@ -506,9 +512,9 @@ Artists:
 - Maasa Miyoshi
 Duration: 2:39
 Referenced Tracks:
-- Main Theme (Luigi's Mansion)
-- Title (Luigi's Mansion)
-- Training (Luigi's Mansion)
+- Title Theme (Humming) [Luigi's Mansion]
+- Title Theme (Luigi's Mansion)
+- 'Training Room: Second Half'
 - Library Piano
 ---
 Section: Donkey Kong
@@ -522,23 +528,25 @@ Artists:
 Duration: 2:34
 Referenced Tracks:
 - Game Start (Donkey Kong)
-- 25m Theme
-- Hammer Theme (Donkey Kong)
+- Round 1 BGM (Donkey Kong)
+- Hammer BGM (Donkey Kong)
 - Hurry Up! (Donkey Kong)
-- 25m / 75m Clear
-- 100m Theme
-- 100m Clear
+- Round 1 and 2 Clear (Donkey Kong)
+- Round 3 BGM (Donkey Kong)
+- Round 3 Clear (Donkey Kong)
 - Game Start (Donkey Kong Jr.)
-- Level 1 Theme (Donkey Kong Jr.)
-- Level 4 Theme (Donkey Kong Jr.)
-- Level 1 Clear (Donkey Kong Jr.)
-- Level 4 Clear (All Clear!) (Donkey Kong Jr.)
+- Round 1 BGM (Donkey Kong Jr.)
+- Round 4 BGM (Donkey Kong Jr.)
+- Round 1 Clear (Donkey Kong Jr.)
+- Round 4 Clear (All Clear!) (Donkey Kong Jr.)
 ---
 Track: The Map Page / Bonus Level
 Suffix Directory: false
 Artists:
 - Donkey Kong
 - Hiroshi Yamaguchi
+Contributors:
+- Naofumi Harada (guitar)
 Duration: 2:39
 Referenced Tracks:
 - Simian Segue
@@ -579,10 +587,10 @@ Artists:
 - Akihiro Honda
 Duration: 2:43
 Referenced Tracks:
-- Death Mountain (The Legend of Zelda)
-- Ganon Appear/Defeat Fanfare
+- Death Mountain Theme
+- Ganon Is Defeated
 - Game Over (The Legend of Zelda)
-- Ending (The Legend of Zelda)
+- Ending Theme (The Legend of Zelda)
 - Overworld Theme (The Legend of Zelda)
 ---
 Track: Termina Field
@@ -648,9 +656,12 @@ Track: Kass's Theme
 Artists:
 - The Legend of Zelda
 - Yoko Shimomura
+Contributors:
+- Mitsuhiro Ohta (classical guitar)
+- artist:akira (bass)
 Duration: 1:46
 Referenced Tracks:
-- Kass's Theme (Song of the Hero ver.)
+- Kass's Theme (Song of the Hero Ver.)
 ---
 Section: Metroid
 Color: '#f8883a'
@@ -669,8 +680,8 @@ Artists:
 - Yusuke Takahama
 Duration: 2:44
 Referenced Tracks:
-- Big Boss Confrontation BGM (Ridley, Draigon)
-- Opening (Destroyed Science Academy Research Station)
+- Boss Battle BGM (Ridley/Draygon)
+- Theme of Super Metroid
 ---
 Track: Vs. Parasite Queen
 Artists:
@@ -712,6 +723,8 @@ Artists:
 Duration: 2:30
 Referenced Tracks:
 - 'City Trial: City'
+URLs:
+- https://m.nintendo.com/shared/en-US/US/tracks/ea29d1c9-28f7-4f28-9e9b-32c00ea03bbe
 ---
 Section: Pokémon
 Color: '#f3d823'
@@ -722,7 +735,7 @@ Artists:
 - Soshi Abe
 Duration: 2:12
 Referenced Tracks:
-- 'Battle! (Steven) (Pokémon Omega Ruby / Pokémon Alpha Sapphire)'
+- 'Battle! (Steven) (Pokémon Omega Ruby & Pokémon Alpha Sapphire)'
 ---
 Track: Battle! (Lorekeeper Zinnia)
 Artists:
@@ -741,8 +754,8 @@ Artists:
 - Hiroyuki Kawada
 Duration: 2:14
 Referenced Tracks:
-- 'Battle! (Wild Pokémon) (Pokémon Sun / Pokémon Moon)'
-- Title Screen (Pokémon Red / Pokémon Blue)
+- 'Battle! (Wild Pokémon) (Pokémon Sun & Pokémon Moon)'
+- Title Screen (Pokémon Red & Pokémon Blue)
 ---
 Track: Battle! (Trainer) - Pokémon Sun / Pokémon Moon
 Artists:
@@ -750,7 +763,7 @@ Artists:
 - Yasushi Asada
 Duration: 2:17
 Referenced Tracks:
-- Battle! (Trainer) (Pokémon Sun / Pokémon Moon)
+- Battle! (Trainer) (Pokémon Sun & Pokémon Moon)
 ---
 Track: Battle! (Island Kahuna)
 Artists:
@@ -775,7 +788,7 @@ Artists:
 - Akihiro Honda
 Duration: 2:52
 Referenced Tracks:
-- Battle! (Elite Four) (Pokémon Sun / Pokémon Moon)
+- Battle! (Elite Four) (Pokémon Sun & Pokémon Moon)
 - Battle! (Solgaleo / Lunala)
 ---
 Track: The Battle at the Summit!
@@ -812,54 +825,57 @@ Suffix Directory: false
 Artists:
 - F-ZERO
 - Takenobu Mitsuyoshi
+Contributors:
+- Takenobu Mitsuyoshi (vocals)
 Duration: 2:33
 Referenced Tracks:
-- Life Lost (F-ZERO)
+- You Lost (F-ZERO)
 - Death Wind
-- White Land
+- White Land I
 - Fire Field
 - Mute City
 - Red Canyon
 - Port Town
-Lyrics: |-
-    F-ZERO!
-
-    F-ZERO!
-
-    He steps right out on the dangerous track
-    Stunning skyscrapers lining the perilous path
-    Endless Horizon above the sea and deserts
-    Silent, impressive, going fast as a valiant horse
-
-    For the first to win the Queen’s Distress
-    The silent city that fades away into darkness
-    Certain to taste fevered kinetic energy
-    Sonic booms rip through the rest of the scenery
-
-    Flashing white! (Flashing white)
-    Worlds asleep! (Worlds asleep)
-
-    From the left to the right, let me first fighting you
-    Who lets you do the fighting that we need to burst right through
-    Go towards the promise to rock and roll!
-
-    The king’s majesty broker in the silk city
-    (in the silk city)
-    Dwarf enemies, ride the wind with no pity
-    (the wind with no pity)
-
-    Once more the sea spreads itself before us
-    Cowering the monsters, the heavens up above
-
-    The rider up on the burning horizon
-    (the burning horizon)
-    The monsters of F-ZERO warp into real
-    (into real)
-
-    Fight to the ending, but don’t let up at speed of sound
-    (the speed of sound)
-    Pass the power, then grasp the power granted by the gods
-    (granted by the gods)
+#Lyrics: |-
+#    F-ZERO!
+#
+#    F-ZERO!
+#
+#    He steps right out on the dangerous track
+#    Stunning skyscrapers lining the perilous path
+#    Endless horizon above sea and deserts
+#    Silent, impressive, going fast as a valiant horse(?)
+#
+#    For the first to win the Queen’s Distress(?)
+#    The silent city that fades away into darkness
+#    Certain to taste fevered kinetic energy(???)
+#    Sonic booms drift through the rest of the scenery
+#
+#    Flashing white! (Flashing white)
+#    World asleep! (Worlds asleep)
+#
+#    From the left to the right
+#    Let me first fighting you(?)
+#    Who lets you do the fighting that we need to burst right through(???)
+#    To honour our promise to rock and roll!
+#
+#    The king’s majesty broker in the silk city(?)
+#    (in the silk city)
+#    Dwarf enemies, ride the wind with no pity
+#    (the wind with no pity)
+#
+#    Once more the sea spreads itself before us
+#    Towering the monsters, the heavens up above
+#
+#    The light of hope on the burning horizon
+#    (the burning horizon)
+#    The monsters of F-ZERO warp into real(?)
+#    (into real)(?)
+#
+#    Fight, don't let it [?] at speed of sound
+#    (the speed of sound)
+#    Passing by me, [?] granted by the gods
+#    (granted by the gods)
 ---
 Section: EarthBound
 Color: '#d80b1a'
@@ -878,8 +894,8 @@ Artists:
 - Motoi Sakuraba
 Duration: 2:31
 Referenced Tracks:
-- track:fourside
-- Eight Melodies
+- track:surrounded-by-skyscrapers
+- track:eight-melodies-the-depth-of-memory
 ---
 Section: Fire Emblem
 Color: '#adadad'
@@ -1069,8 +1085,7 @@ Duration: 1:58
 Referenced Tracks:
 - track:main-menu-wii-fit
 - Advanced Step
-- Settings (Wii Fit)
-- Rhythm Boxing
+- Rhythm Boxing (Expert)
 ---
 Track: Training Menu - Wii Fit U
 Artists:
@@ -1155,7 +1170,7 @@ Referenced Tracks:
 - Tide Goes Out
 Sampled Tracks:
 - track:bomb-rush-blush
-- Amen, Brother
+# - Amen, Brother
 ---
 Section: Metal Gear
 Color: '#df040c'
@@ -1250,7 +1265,7 @@ Artists:
 - Mega Man
 - Shota Kageyama
 Contributors: #https://twitter.com/shotakageyama/status/1072403141306580992
-- Yujin Imanishi (electric guitar)
+- Yujin Imanishi (acoustic & electric guitar)
 Duration: 2:23
 Referenced Tracks:
 - track:hard-man-stage
@@ -1277,6 +1292,7 @@ Artists:
 - Mega Man
 - Jun Senoue
 Contributors: #https://web.archive.org/web/20190428102738/http://sonic.sega.jp/SonicChannel/soundcolumn/senoue/20181220_001770/
+- Jun Senoue (guitars)
 - Takeshi Taneda (bass)
 - Akht. (drums)
 Duration: 2:43
@@ -1391,6 +1407,10 @@ Track: Vega Stage
 Artists:
 - Street Fighter
 - Yoko Shimomura
+Contributors:
+- Yoko Shimomura (piano)
+- Mitsuhiro Ohta (classical guitar)
+- artist:akira (bass)
 Duration: 2:26
 Referenced Tracks:
 - Vega's Theme
@@ -1408,10 +1428,13 @@ Referenced Tracks:
 - track:opening-bombing-mission
 ---
 Track: Aerith's Theme
+Always Reference By Directory: true
 Date First Released: December 22, 2020
 Artists:
 - Final Fantasy
 - Keiichi Okabe
+Contributors:
+- Shotaro Seo (chorus)
 Duration: 2:19
 Referenced Tracks:
 - track:aeriths-theme
@@ -1735,6 +1758,10 @@ Date First Released: November 6, 2019
 Artists:
 - Fatal Fury
 - Yoko Shimomura
+Contributors:
+- Mitsuhiro Ohta (guitar)
+- Yuka Fujino (accordion)
+- Akihisa Tsuboy (violin)
 Duration: 2:00
 Referenced Tracks:
 - Pasta (Italy Stage) Andy Bogard
@@ -1820,6 +1847,17 @@ Artists:
 - Yuzo Koshiro
 Contributors:
 - Kanako Kotera (vocals)
+- Mari Yoshida (choir)
+- Toshiharu Okajima (drums/percussions)
+- Toshiyuki Tanahashi (bass)
+- Daisuke Kunita (electric guitar)
+- AYAKI (keyboards)
+- Tei Sena (strings)
+- Moe Aoyagi (strings)
+- Hiroshi Ikei (brass)
+- Kazuyo Iriyama (brass)
+- 菊地武 (brass)
+- Isao Muramoto (brass)
 Duration: 3:13
 Color: '#e61b00'
 Referenced Tracks:
@@ -1861,6 +1899,17 @@ Artists:
 - Yuzo Koshiro
 Contributors:
 - Kanako Kotera (vocals)
+- Mari Yoshida (choir)
+- Toshiharu Okajima (drums/percussions)
+- Toshiyuki Tanahashi (bass)
+- Daisuke Kunita (electric guitar)
+- AYAKI (keyboards)
+- Tei Sena (strings)
+- Moe Aoyagi (strings)
+- Hiroshi Ikei (brass)
+- Kazuyo Iriyama (brass)
+- 菊地武 (brass)
+- Isao Muramoto (brass)
 Duration: 3:13
 Color: '#e61b00'
 Referenced Tracks:
@@ -1895,6 +1944,10 @@ Date First Released: November 6, 2019
 Artists:
 - Samurai Shodown
 - Masami Ueda
+Contributors:
+- 折本慶太 (shakuhachi)
+- Deguchi Kourei (shinobue)
+- Takumi Saito (electric guitar)
 Duration: 3:04
 Color: '#e61b00'
 Referenced Tracks:
@@ -2110,9 +2163,9 @@ Artists:
 Duration: 2:30
 Color: '#d35308'
 Referenced Tracks:
-- Title Theme (Duck Hunt)
+- Title BGM (Duck Hunt)
 - Game A/B Start (Duck Hunt)
-- Duck Get! (Duck Hunt)
+- Got a Duck! (Duck Hunt)
 - Perfect (Duck Hunt)
 - Miss (Duck Hunt)
 - Game C Start (Duck Hunt)
@@ -2126,8 +2179,8 @@ Artists:
 Duration: 2:49
 Color: '#00b446'
 Referenced Tracks:
-- BGM A (Wrecking Crew)
-- BGM B (Power Up) (Wrecking Crew)
+- Phase BGM (Wrecking Crew)
+- Golden Hammer (Wrecking Crew)
 ---
 Track: Yūyūki Medley
 Directory: yuyuki-medley
@@ -2214,8 +2267,8 @@ Artists:
 Duration: 2:41
 Color: '#8dd3d3'
 Referenced Tracks:
-- Title Theme (Find Mii)
-- Title Theme (Find Mii II)
+- Title (Find Mii)
+- Title (Find Mii II)
 - Fight On, Heroes!
 - Save the World, Heroes!
 ---

@@ -14,15 +14,17 @@ Cover Art File Extension: png
 Track Art File Extension: png
 Color: '#01DD00'
 Groups:
+- Maukustus
 - Fandom
 Commentary: |-
     <i>Maukustus:</i>
-    An album celebrating Homestuck's anniversary. Tracks released on April 13th and June 12th for Homestuck and Hivebent respectively. Also includes covers of [[track:showtime-original-mix|Showtime]] by [[artist:malcolm-brown]] and [[track:theme|Theme]] by [[artist:toby-fox|Toby "Radiation" Fox]].
+    An album celebrating Homestuck's anniversary. Tracks released on April 13th and June 12th for Homestuck and Hivebent respectively. Also includes covers of [[track:showtime-original-mix|Showtime]] by [[artist:malcolm-brown]] and [[Theme]] by [[artist:toby-fox|Toby "Radiation" Fox]].
 
     <i>Maukustus:</i> (original album art)
     <img src="media/misc/homestuck-anniversary-excl-act-6.jpg" width="250">
 ---
 Track: "[04/13/09] Today is this young man's birthday."
+Bandcamp Track ID: 2060322444
 Duration: 3:37
 URLs:
 - https://maukustus.bandcamp.com/track/04-13-09-today-is-this-young-mans-birthday
@@ -42,33 +44,48 @@ Referenced Tracks:
 - track:doctor
 - Black Rose / Green Sun
 - track:endless-climb
-Sampled Tracks:
-- Amen, Brother
+# Sampled Tracks:
+# - Amen, Brother
 ---
 Track: "[06/12/10] 12th bilunar perigee of the 6th dark season's equinox."
+Bandcamp Track ID: 4216927765
 Duration: 5:41
-Cover Artists:
-- Maukustus
-Art Tags:
-- Karkat
-- Skaia
-- Derse
+Track Artwork:
+- Artists:
+  - Maukustus
+  Tags:
+  - Karkat
+  - Skaia
+  - Derse
+- Label: Alternate art
+  Directory: alternate
+  # originally hivebent_human.png
+  Artists:
+  - Maukustus
+  Tags:
+  - Karkat
+  - Skaia
+  - Derse
+- Label: Original art
+  Directory: original
+  File Extension: jpg
+  Artists:
+  - Maukustus
+  Tags:
+  - Skaia
+  - Prospit
+  - Derse
 URLs:
 - https://maukustus.bandcamp.com/track/06-12-10-12th-bilunar-perigee-of-the-6th-dark-seasons-equinox
 - https://soundcloud.com/maukustus/06-12-10-12th-bilunar-perigee
 Referenced Tracks:
 - Rex Duodecim Angelus
 - Skaian Summoning
-Sampled Tracks:
-- Amen, Brother
-Commentary: |-
-    <i>Maukustus:</i> (original track art)
-    <img src="media/misc/06-12-10-12th-bilunar-perigee-of-the-6th-dark-seasons-equinox.jpg" width="250">
-
-    <i>Maukustus:</i> (alternate track art)
-    <img src="media/misc/hivebent_human.png" width="250">
+# Sampled Tracks:
+# - Amen, Brother
 ---
 Track: Artifact of Confection 
+Bandcamp Track ID: 3928730858
 Duration: 2:03
 URLs:
 - https://maukustus.bandcamp.com/track/artifact-of-confection
@@ -76,6 +93,7 @@ Referenced Tracks:
 - track:showtime-original-mix
 ---
 Track: Wriggling day 
+Bandcamp Track ID: 1564361452
 Duration: 1:30
 Cover Artists:
 - Maukustus

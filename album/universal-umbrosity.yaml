@@ -1,8 +1,9 @@
 Album: Universal Umbrosity
+Style: single
 Artists:
 - Raid
 Date: October 25, 2022
-Date Added: January 29, 2025
+Date Added: January 30, 2025
 URLs:
 - https://rudecustard.bandcamp.com/track/universal-umbrosity
 - https://www.youtube.com/watch?v=6zufQxNQSyM
@@ -12,6 +13,7 @@ Cover Artists:
 Color: '#d193fb'
 Cover Art File Extension: png
 Groups:
+- Raid
 - Fandom
 Wallpaper Artists:
 - Raid
@@ -21,14 +23,22 @@ Wallpaper Style: |-
     opacity: 0.4;
     background-repeat: repeat;
     background-size: 375px 750px;
+---
+Track: Universal Umbrosity
+Duration: 4:13
+Referenced Tracks:
+- track:umbral-ultimatum
+- track:dance-of-thorns
+- Doctor
+- Goya no Machiawase
 Commentary: |-
    <i>Raid:</i> ([Bandcamp about blurb](https://rudecustard.bandcamp.com/track/universal-umbrosity))
 
-   This is a sick ass remix/cover I made of two Homestuck tunes I like. [[artist:toby-fox|Toby Fox's]] [[track:umbral-ultimatum|"Umbral Ultimatum"]] and [[artist:tensei|Tensei's]] [[track:dance-of-thorns|"Dance of Thorns"]]. Virtual distorted guitar solo, intense jazz/post-hardcore drumming, and synth-filled chiptune bridge included.
+   This is a sick ass remix/cover I made of two Homestuck tunes I like. [[artist:toby-fox|Toby Fox's]] [["Umbral Ultimatum"]] and [[artist:tensei|Tensei's]] [["Dance of Thorns"]]. Virtual distorted guitar solo, intense jazz/post-hardcore drumming, and synth-filled chiptune bridge included.
 
    [Check it out on YouTube too.](https://www.youtube.com/watch?v=6zufQxNQSyM)
 
-   <i>Raid:</i> ([YouTube description](https://www.youtube.com/watch?v=6zufQxNQSyM), excerpt)
+   <i>Raid:</i> ([YouTube description](https://www.youtube.com/watch?v=6zufQxNQSyM))
 
    I Googled "cool nouns that begin with U" to arrive at this title
 
@@ -49,15 +59,3 @@ Commentary: |-
    I hope your day is going great!
 
    Extra note post-Spotify upload: I mixed the Spotify version of this track to be quieter than the version that wound up in the music video because [[artist:makin]], the manager of the Homestuck Community Discord, left a comment saying it got too loud at certain points. And they were right! I went and checked the volume of the track with a loudness meter plugin and it was peaking and clipping all over the place. Turns out my other recent streaming platform uploads, like [[track:moonslayer]] and [[track:black-raid-remix|Black]], also peak hella loud too. Oops. I should've paid more attention to their final volumes. But from now on, for all the tracks that I upload, I will make them a lot quieter so they don't clip and get distorted and give listeners hearing loss. I'm making a change.
----
-Track: Universal Umbrosity
-Duration: 4:13
-URLs:
-- https://rudecustard.bandcamp.com/track/universal-umbrosity
-- https://www.youtube.com/watch?v=6zufQxNQSyM
-- https://open.spotify.com/track/5YXUtmieKsA5wpIJNR0DRJ
-Referenced Tracks:
-- track:umbral-ultimatum
-- track:dance-of-thorns
-- Doctor
-- Goya no Machiawase

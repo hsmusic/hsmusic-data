@@ -29,11 +29,10 @@ Commentary: |-
 
     Solo Album about [[tag:skaia-desynced|Skaia]] and her Scholars.
 ---
-Section: Main album
----
 Track: Prelude
 Suffix Directory: true
 Always Reference By Directory: true
+Bandcamp Track ID: 1975785783
 Duration: 0:37
 URLs:
 - https://desynced.bandcamp.com/track/prelude
@@ -46,6 +45,7 @@ Referenced Tracks:
 Track: Matriarch
 Suffix Directory: true
 Always Reference By Directory: true
+Bandcamp Track ID: 671069261
 Duration: 4:39
 URLs:
 - https://desynced.bandcamp.com/track/matriarch
@@ -64,6 +64,7 @@ Referenced Tracks:
 Track: Tyrant
 Suffix Directory: true
 Always Reference By Directory: true
+Bandcamp Track ID: 112268110
 Duration: 3:52
 URLs:
 - https://desynced.bandcamp.com/track/tyrant
@@ -78,6 +79,7 @@ Referenced Tracks:
 Track: Luminary
 Suffix Directory: true
 Always Reference By Directory: true
+Bandcamp Track ID: 2153408185
 Duration: 3:30
 URLs:
 - https://desynced.bandcamp.com/track/luminary
@@ -95,6 +97,7 @@ Referenced Tracks:
 Track: Nemesis
 Suffix Directory: true
 Always Reference By Directory: true
+Bandcamp Track ID: 2125528049
 Duration: 3:52
 URLs:
 - https://desynced.bandcamp.com/track/nemesis
@@ -110,6 +113,7 @@ Referenced Tracks:
 Track: Machina
 Suffix Directory: true
 Always Reference By Directory: true
+Bandcamp Track ID: 3410706201
 Duration: 4:47
 URLs:
 - https://desynced.bandcamp.com/track/machina
@@ -120,6 +124,8 @@ Art Tags:
 Referenced Tracks:
 - Do You Dream of Electric Sheep?
 Lyrics: |-
+    <i>Makin:</i> (wiki lyrics, help needed)
+
     (Obey)
 
     (Three)
@@ -132,9 +138,18 @@ Lyrics: |-
 
     (Activated sequence)
 
-    (???)
+    [???]
+Commentary: |-
+    <i>Quasar Nebula, Makin|[[artist:quasar-nebula]]:</i> (wiki editor, [#686 Missing lyric in 'Machina' (Pantheon)](https://github.com/hsmusic/hsmusic-data/issues/686), 1/31/2025)
+
+    The last line is missing. [[artist:makin]] notes in [#651 (comment)](https://github.com/hsmusic/hsmusic-data/pull/651#issue-2796957842):
+
+    > partially done, I can't understand the line at 2:55, I think the character is Styx and that might be in the line, but there are more words
+    >
+    > Final line [...] needs a transcription by a Desynced fan
 ---
 Track: Divine Tapestry
+Bandcamp Track ID: 2794767250
 Duration: 4:18
 URLs:
 - https://desynced.bandcamp.com/track/divine-tapestry
@@ -144,7 +159,7 @@ Art Tags:
 Referenced Tracks:
 - Divine Counsel
 ---
-Section: Bonus tracks
+Aside Section: Bonus tracks
 ---
 Track: Flying Witch
 Additional Names:
@@ -152,6 +167,7 @@ Additional Names:
     [BONUS] ~ Flying Witch (Ft. Levc)
   Annotation: >-
     [Bandcamp](https://desynced.bandcamp.com/track/bonus-flying-witch-ft-levc)
+Bandcamp Track ID: 591258536
 Duration: 3:28
 Artists:
 - Rainy
@@ -172,6 +188,7 @@ Additional Names:
     [BONUS] ~ Tsukuyomi (Remix)
   Annotation: >-
     [Bandcamp](https://desynced.bandcamp.com/track/bonus-tsukuyomi-remix)
+Bandcamp Track ID: 318500725
 Duration: 1:41
 URLs:
 - https://www.youtube.com/watch?v=wb91nZJc5qE
@@ -194,6 +211,7 @@ Additional Names:
     [Unofficial Desynced Music] AUTOMATA
   Annotation: >-
     [SoundCloud](https://soundcloud.com/user-552040225/unofficial-desynced-music-automata)
+Bandcamp Track ID: 1810353751
 Duration: 1:13
 URLs:
 - https://www.youtube.com/watch?v=TbYNB-UWIG0
@@ -212,9 +230,9 @@ Lyrics: |-
     (Open the pod bay doors, HAL.)
     (I'm sorry Dave. I'm afraid I can't do that.)
 Commentary: |-
-    <i>Rainy:</i> ([SoundCloud description](https://soundcloud.com/user-552040225/unofficial-desynced-music-automata), excerpt)
+    <i>Rainy:</i> ([SoundCloud description](https://soundcloud.com/user-552040225/unofficial-desynced-music-automata))
 
-    I had a bad song writing block and decided to do a quick remix of [[track:do-you-dream-of-electric-sheep|"Do You Dream of Electric Sheep?"]] from Desynced Vol.2. I hope you enjoy.
+    I had a bad song writing block and decided to do a quick remix of [["Do You Dream of Electric Sheep?"]] from Desynced Vol.2. I hope you enjoy.
 ---
 Track: Josh's Theme
 Additional Names:
@@ -222,6 +240,7 @@ Additional Names:
     [BONUS] ~ Josh's Theme
   Annotation: >-
     [Bandcamp](https://desynced.bandcamp.com/track/bonus-joshs-theme)
+Bandcamp Track ID: 1358977870
 Duration: 2:33
 URLs:
 - https://www.youtube.com/watch?v=3VHyQhqLlYk
@@ -239,6 +258,7 @@ Additional Names:
     [BONUS] ~ Breakdown
   Annotation: >-
     [Bandcamp](https://desynced.bandcamp.com/track/bonus-breakdown)
+Bandcamp Track ID: 2673619292
 Duration: 2:01
 URLs:
 - https://www.youtube.com/watch?v=nsHHVTfndH0

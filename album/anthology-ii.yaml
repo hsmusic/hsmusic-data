@@ -1,6 +1,6 @@
 Album: Anthology II
 Date: January 1, 2025
-Date Added: January 29, 2025
+Date Added: January 30, 2025
 URLs:
 - https://desynced.bandcamp.com/album/anthology-ii
 #- https://youtu.be/jvDKxA9smp0?t=3720
@@ -26,7 +26,7 @@ Groups:
 - group:desynced
 - group:fandom
 Commentary: |-
-    <i>Desynced:</i> ([Bandcamp about blurb](https://desynced.bandcamp.com/album/anthology-ii), excerpt)
+    @@ [Bandcamp about blurb](https://desynced.bandcamp.com/album/anthology-ii)
 
     Two sides of the same story... Anthology II features tracks inspired by Desynced's two primary plots. Be it exploring the whimsy and wonder of SURRURAL in DISC 1, or facing the consequences of your actions on EARTH in DISC 2.
 ---
@@ -35,6 +35,7 @@ Color: '#ffd4ff'
 ---
 Track: In The Beginning
 Directory: in-the-beginning-anthology-ii
+Bandcamp Track ID: 2752925926
 #Suffix Directory: true
 Additional Names:
 - Name: >-
@@ -56,6 +57,7 @@ URLs:
 - https://desynced.bandcamp.com/track/disc-1-in-the-beginning
 ---
 Track: The One Who Should Pay Is
+Bandcamp Track ID: 1254502169
 # Q&A: https://youtu.be/jvDKxA9smp0?t=3838
 Duration: 4:00
 Artists:
@@ -71,8 +73,14 @@ Referenced Tracks:
 - track:redeye-nibiru
 URLs:
 - https://desynced.bandcamp.com/track/the-one-who-should-pay-is
+- https://www.youtube.com/watch?v=aiCOPuX3TbM
+Commentary: |-
+    <i>Levc:</i> ([YouTube description](https://www.youtube.com/watch?v=aiCOPuX3TbM), 5/24/2025)
+
+    If you're a TRUE Levc fan (nobody is), you should remember years ago I made a song called [["The Person That Should Pay Is"]]. It was a fansong inspired by some songs in the Live A Live OST.  I LOVE IT, so I decided to do a cool arrangement of it for Desynced. (Maybe this way, more than 3 people will hear it!)
 ---
 Track: Lunar Collapse
+Bandcamp Track ID: 2284948527
 Duration: 1:45
 Artists:
 - Spoofymaru
@@ -87,6 +95,7 @@ URLs:
 - https://desynced.bandcamp.com/track/lunar-collapse
 ---
 Track: Boptimism
+Bandcamp Track ID: 1128549492
 #Suffix Directory: true
 Additional Names:
 - Name: >-
@@ -110,6 +119,7 @@ Additional Names:
     NULL TYPE
   Annotation: >-
     [YouTube preview name](https://youtu.be/jvDKxA9smp0?t=4344)
+Bandcamp Track ID: 3647866810
 # Q&A: https://youtu.be/jvDKxA9smp0?t=4344
 Duration: 1:59
 Artists:
@@ -122,6 +132,7 @@ URLs:
 - https://desynced.bandcamp.com/track/null-type
 ---
 Track: Lost In Tsanzlation
+Bandcamp Track ID: 2317541541
 # Q&A: https://youtu.be/jvDKxA9smp0?t=4464
 Duration: 5:40
 Artists:
@@ -139,35 +150,43 @@ Additional Names:
     Wilted Pedal
   Annotation: >-
     [YouTube preview name](https://youtu.be/jvDKxA9smp0?t=4805), see commentary
+Bandcamp Track ID: 790573021
 # Q&A: https://youtu.be/jvDKxA9smp0?t=4805
 Duration: 7:19
 Artists:
 - autumnalEquinox
-Cover Artists:
-- artist:dizzims
-Art Tags:
-- Momo (Desynced)
-- Enid (Desynced)
-- LoWHaT (Desynced)
-- LoSaS (Desynced)
-- Josh (Desynced)
-- LoTaM (Desynced)
-- Evan (Desynced)
-- LoDaM (Desynced)
-- Kate (Desynced)
-- LoDaP (Desynced)
+Track Artwork:
+- Artists:
+  - artist:dizzims
+  Tags:
+  - Momo (Desynced)
+  - Enid (Desynced)
+  - LoWHaT (Desynced)
+  - LoSaS (Desynced)
+  - Josh (Desynced)
+  - LoTaM (Desynced)
+  - Evan (Desynced)
+  - LoDaM (Desynced)
+  - Kate (Desynced)
+  - LoDaP (Desynced)
+- Directory: placeholder
+  Label: Placeholder art
+  Source: >-
+    [5th anniversary stream](https://youtu.be/jvDKxA9smp0?t=4805)
+  Artists:
+  - artist:dizzims
+  Tags:
+  - 'cw: smoking'
 URLs:
 - https://desynced.bandcamp.com/track/wilted-petal
+- https://www.youtube.com/watch?v=fhvS6evdo_U
 Commentary: |-
     <i>Jebb:</i> (wiki editor, 1/2/2025)
 
     The YouTube preview version of this title was mistakenly typed like that, it was meant to be "Wilted Petal" from the start.
-
-    <i>Desynced:</i> (placeholder art during [preview stream](https://youtu.be/jvDKxA9smp0?t=4805))
-
-    <img src="media/misc/wilted-petal.png" width="250" warning="smoking">
 ---
 Track: Marked for Death
+Bandcamp Track ID: 211939116
 # Q&A: https://youtu.be/jvDKxA9smp0?t=5245
 Duration: 3:06
 Artists:
@@ -185,32 +204,36 @@ URLs:
 - https://www.youtube.com/watch?v=zurE4iLq40g
 ---
 Track: Burn Bright
+Bandcamp Track ID: 1957035130
 # Q&A: https://youtu.be/jvDKxA9smp0?t=5432
 Duration: 1:43
 Artists:
 - punkipatch
-Cover Artists:
-- artist:dizzims
-Art Tags:
-- Masky (Desynced)
-- Kade (Desynced)
-- LoDaP (Desynced)
-- 'cw: blood (abstract)'
+Track Artwork:
+- Artists:
+  - artist:dizzims
+  Tags:
+  - Masky (Desynced)
+  - Kade (Desynced)
+  - LoDaP (Desynced)
+  - 'cw: blood (abstract)'
+- Directory: placeholder
+  Label: Placeholder art
+  Source: >-
+    [5th anniversary stream](https://youtu.be/jvDKxA9smp0?t=5432)
+  Artists:
+  - artist:dizzims
 Referenced Tracks:
 - BURN BRIGHT (Preview)
 URLs:
 - https://desynced.bandcamp.com/track/burn-bright
 - https://soundcloud.com/punkipatch/desynced-anthology-ii-burn-bright
 Commentary: |-
-    <i>punkipatch:</i> ([SoundCloud description](https://soundcloud.com/punkipatch/desynced-anthology-ii-burn-bright), excerpt, 1/1/2025)
+    <i>punkipatch:</i> ([SoundCloud description](https://soundcloud.com/punkipatch/desynced-anthology-ii-burn-bright), 1/1/2025)
 
     I had the pleasure of doing a track for Desynced, a homestuck fancomic by Dizzims!
 
     I started on this as soon as I finished the comic. It's such a good read, and really put a lot of inspiration in my head.
-
-    <i>Desynced:</i> (placeholder art during [preview stream](https://youtu.be/jvDKxA9smp0?t=5432))
-
-    <img src="media/misc/burn-bright.png" width="250">
 ---
 Track: Dominus Decem Propugnator
 Additional Names:
@@ -218,6 +241,7 @@ Additional Names:
     Dominus Decim Propugnator
   Annotation: >-
     [composer's YouTube title](https://www.youtube.com/watch?v=azR034w46Ls), minus album name
+Bandcamp Track ID: 2517080185
 # Q&A: https://youtu.be/jvDKxA9smp0?t=5535
 Duration: 6:29
 Artists:
@@ -249,7 +273,7 @@ Referenced Tracks:
 - Unforgettable Face
 - track:megalovania-nibiru
 Sampled Tracks: 
-- 'Think (About It)'
+# - 'Think (About It)'
 - Crazy Phrog
 - SICKO MODE
 - Ah shit, here we go again.
@@ -268,6 +292,7 @@ Additional Names:
     [Disc 2] ~ If Then
   Annotation: >-
     [Bandcamp](https://desynced.bandcamp.com/track/disc-2-if-then)
+Bandcamp Track ID: 1189401601
 Duration: 2:40
 Artists:
 - METIANULL
@@ -281,6 +306,7 @@ URLs:
 ---
 Track: Change™
 Directory: change-tm
+Bandcamp Track ID: 3032604071
 # Q&A: https://youtu.be/jvDKxA9smp0?t=9643
 Duration: 3:35
 Artists:
@@ -296,6 +322,7 @@ URLs:
 - https://desynced.bandcamp.com/track/change
 ---
 Track: At My Own Tempo
+Bandcamp Track ID: 1079608366
 # Q&A: https://youtu.be/jvDKxA9smp0?t=9854
 Duration: 1:52
 Artists:
@@ -313,27 +340,32 @@ URLs:
 - https://www.youtube.com/watch?v=a4e7_aV4Dvs
 ---
 Track: Mind Over Chatter
+Bandcamp Track ID: 3526698633
 # Q&A: https://youtu.be/jvDKxA9smp0?t=9977
 Duration: 2:53
 Artists:
 - Rainy
-Cover Artists:
-- artist:dizzims
-Art Tags:
-- Mia (Desynced)
-- Earth
+Track Artwork:
+- Artists:
+  - artist:dizzims
+  Tags:
+  - Mia (Desynced)
+  - Earth
+- Directory: placeholder
+  Label: Placeholder art
+  Source: >-
+    [5th anniversary stream](https://youtu.be/jvDKxA9smp0?t=9977)
+  Artists:
+  - artist:dizzims
 Referenced Tracks:
 - Missing In Action
 - Desynced Anthem
 URLs:
 - https://desynced.bandcamp.com/track/mind-over-chatter
 - https://www.youtube.com/watch?v=zi0gnF3nUpU
-Commentary: |-
-    <i>Desynced:</i> (placeholder art during [preview stream](https://youtu.be/jvDKxA9smp0?t=9977))
-
-    <img src="media/misc/mind-over-chatter.png" width="250">
 ---
 Track: Dyspair
+Bandcamp Track ID: 931260754
 # Q&A: https://youtu.be/jvDKxA9smp0?t=10150
 Duration: 3:48
 Artists:
@@ -355,15 +387,23 @@ Additional Names:
     Face The Reaper Time Keeper
   Annotation: >-
     [composer's YouTube title](https://www.youtube.com/watch?v=ZWJNw9WaM_s), minus album name
+Bandcamp Track ID: 32473890
 # Q&A: https://youtu.be/jvDKxA9smp0?t=10379
 Duration: 2:33
 Artists:
 - Witch's Cadence
-Cover Artists:
-- artist:dizzims
-Art Tags:
-- Kade (Desynced)
-- Mako (Desynced)
+Track Artwork:
+- Artists:
+  - artist:dizzims
+  Tags:
+  - Kade (Desynced)
+  - Mako (Desynced)
+- Directory: placeholder
+  Label: Placeholder art
+  Source: >-
+    [5th anniversary stream](https://youtu.be/jvDKxA9smp0?t=10379)
+  Artists:
+  - artist:dizzims
 Referenced Tracks:
 - Temporal Guardian
 URLs:
@@ -397,12 +437,9 @@ Commentary: |-
     <i>Jebb:</i> (wiki editor, 1/2/2025)
 
     The YouTube preview version of this title was mistakenly typed like that, it was meant to be "Face The Reaper, Time Keeper" from the start.
-
-    <i>Desynced:</i> (placeholder art during [preview stream](https://youtu.be/jvDKxA9smp0?t=10379))
-
-    <img src="media/misc/face-the-reaper-time-keeper.png" width="250">
 ---
 Track: Wings Of Fate
+Bandcamp Track ID: 1482918411
 # Q&A: https://youtu.be/jvDKxA9smp0?t=10530
 Duration: 2:28
 Artists:
@@ -416,6 +453,7 @@ URLs:
 - https://desynced.bandcamp.com/track/wings-of-fate
 ---
 Track: If Then, Then Never
+Bandcamp Track ID: 213431826
 # Q&A: https://youtu.be/jvDKxA9smp0?t=10680
 Duration: 2:26
 Artists:
@@ -438,23 +476,32 @@ Additional Names:
     Perfection Personified
   Annotation: >-
     [YouTube preview name](https://youtu.be/jvDKxA9smp0?t=10829)
+Bandcamp Track ID: 2995117901
 # Q&A: https://youtu.be/jvDKxA9smp0?t=10829
 Duration: 5:05
 Artists:
 - Spad3s
-Cover Artists:
-- artist:dizzims
-Art Tags:
-- Mia (Desynced)
-- Enid (Desynced)
-- Guy Fieri (Desynced)
-- 'cw: blood'
+Track Artwork:
+- Artists:
+  - artist:dizzims
+  Tags:
+  - Mia (Desynced)
+  - Enid (Desynced)
+  - Guy Fieri (Desynced)
+  - 'cw: blood'
+- Directory: placeholder
+  Label: Placeholder art
+  Source: >-
+    [5th anniversary stream](https://youtu.be/jvDKxA9smp0?t=10829)
+  Artists:
+  - artist:dizzims
 URLs:
 - https://desynced.bandcamp.com/track/battle-against-perfection
+- https://www.youtube.com/watch?v=gU1AAELfG2Q
 Commentary: |-
-    <i>Desynced:</i> (placeholder art during [preview stream](https://youtu.be/jvDKxA9smp0?t=10829))
+    <i>Spad3s:</i> ([YouTube description](https://www.youtube.com/watch?v=gU1AAELfG2Q), 9/11/2025)
 
-    <img src="media/misc/battle-against-perfection.png" width="250">
+    I still make homestuck stuff :3
 ---
 Track: Fundamentals of Matter
 Additional Names:
@@ -462,42 +509,47 @@ Additional Names:
     Fundamentals Of Matter
   Annotation: >-
     [composer's YouTube title](https://www.youtube.com/watch?v=IBwNaOj3GSM)
+Bandcamp Track ID: 1952146254
 # Q&A: https://youtu.be/jvDKxA9smp0?t=11132
 Duration: 5:18
 Artists:
 - Witch's Cadence
-Cover Artists:
-- artist:dizzims
-Art Tags:
-- Kate (Desynced)
-- Enid (Desynced)
-- Momo (Desynced)
-- Evan (Desynced)
-- Romelia (Desynced)
-- Josh (Desynced)
-- Jes (Desynced)
-- Ella (Desynced)
-- Jack Noir (Desynced)
-- Layssah (Desynced)
-- Maragi (Desynced)
-- Pollyon (Desynced)
-- Guy Fieri (Desynced)
-- Weird Al (Desynced)
-- Mako (Desynced)
-- Ngā (Desynced)
-- Elton John (Desynced)
-- Mia (Desynced)
-- Kade (Desynced)
+Track Artwork:
+- Artists:
+  - artist:dizzims
+  Tags:
+  - Kate (Desynced)
+  - Enid (Desynced)
+  - Momo (Desynced)
+  - Evan (Desynced)
+  - Romelia (Desynced)
+  - Josh (Desynced)
+  - Jes (Desynced)
+  - Ella (Desynced)
+  - Jack Noir (Desynced)
+  - Layssah (Desynced)
+  - Maragi (Desynced)
+  - Pollyon (Desynced)
+  - Guy Fieri (Desynced)
+  - Weird Al (Desynced)
+  - Mako (Desynced)
+  - Ngā (Desynced)
+  - Elton John (Desynced)
+  - Mia (Desynced)
+  - Kade (Desynced)
+- Directory: placeholder
+  Label: Placeholder art
+  Source: >-
+    [5th anniversary stream](https://youtu.be/jvDKxA9smp0?t=11132)
+  Artists:
+  - artist:dizzims
 Referenced Tracks:
 - Desynced Anthem
 - Black
-- Light Of The Sun
+- Light of the Sun
 URLs:
 - https://desynced.bandcamp.com/track/fundamentals-of-matter
-Commentary: |-
-    <i>Desynced:</i> (placeholder art during [preview stream](https://youtu.be/jvDKxA9smp0?t=11132))
-
-    <img src="media/misc/fundamentals-of-matter.png" width="250">
+- https://www.youtube.com/watch?v=IBwNaOj3GSM
 ---
 Section: Bonus track
 ---

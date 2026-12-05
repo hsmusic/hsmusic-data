@@ -23,6 +23,7 @@ Banner Artists:
 Banner Dimensions: 1100x180
 Banner File Extension: png
 Banner Style: |-
+    --short-banner-alignment: 93%;
     image-rendering: pixelated;
     image-rendering: crisp-edges;
 Cover Art File Extension: png
@@ -41,11 +42,10 @@ Additional Files:
   Files:
   - banner.png
   - bg.jpg
-Commentary: |-
-    <i>Ngame:</i>
-    ([Community listening stream w/ chat](https://www.youtube.com/watch?v=tDkYJnwyi_k))
----
-Section: Main album
+Music Videos:
+- Label: Community listening stream with chat
+  Directory: community-listening-stream
+  URL: https://www.youtube.com/watch?v=tDkYJnwyi_k
 ---
 Track: '---- In The Beginning ----'
 Suffix Directory: true
@@ -54,6 +54,7 @@ Additional Names:
     In The Beginning
   Annotation: >-
     [YouTube title & in-video](https://www.youtube.com/watch?v=MBYTBz46eJk)
+Bandcamp Track ID: 2375070292
 Duration: 2:53
 URLs:
 - https://nightslights.bandcamp.com/track/in-the-beginning
@@ -62,16 +63,17 @@ Art Tags:
 - Nino (Oceanfalls)
 ---
 Track: Yellow and Purple
+Bandcamp Track ID: 1880305169
 Duration: 2:32
 URLs:
 - https://nightslights.bandcamp.com/track/yellow-and-purple
 - https://www.youtube.com/watch?v=UvKFN14mHu8
 Art Tags:
 - Five (Oceanfalls)
-Credit Sources: |-
-    <i>Witch's Cadence, Quasar Nebula:</i> ([HSMusic Discord](https://discord.com/channels/749042497610842152/749067042250031214/1326966543959068726) re: motifs in [[track:unholy-grudge]], excerpt, 1/9/2025)
+Referencing Sources: |-
+    <i>Witch's Cadence, Quasar Nebula:</i> ([HSMusic Discord](https://discord.com/channels/749042497610842152/749067042250031214/1326966543959068726) re: motifs in [[track:unholy-grudge]], 1/9/2025)
 
-    > `Oceanfalls https://nightslights.bandcamp.com/track/yellow-and-purple (1:55)`
+    > `Oceanfalls https://nightslights.bandcamp.com/track/yellow-and-purple (1:55)`<br>
     > *[[artist:quasar-nebula|Lan]]:* Is this url an error?
 
     Nope<br>
@@ -85,6 +87,7 @@ Credit Sources: |-
 Track: Illusions
 Suffix Directory: true
 Always Reference By Directory: true
+Bandcamp Track ID: 322137842
 Duration: 2:37
 URLs:
 - https://nightslights.bandcamp.com/track/illusions
@@ -95,6 +98,7 @@ Referenced Tracks:
 - Yellow and Purple
 ---
 Track: Rosen Wings
+Bandcamp Track ID: 1283782629
 Duration: 1:38
 URLs:
 - https://nightslights.bandcamp.com/track/rosen-wings
@@ -103,6 +107,7 @@ Art Tags:
 - Meimona (Oceanfalls)
 ---
 Track: Secret Below
+Bandcamp Track ID: 2273030758
 Duration: 1:54
 URLs:
 - https://nightslights.bandcamp.com/track/secret-below
@@ -113,6 +118,7 @@ Art Tags:
 Track: Surge
 Suffix Directory: true
 Always Reference By Directory: true
+Bandcamp Track ID: 6754092
 Duration: 1:26
 URLs:
 - https://nightslights.bandcamp.com/track/surge
@@ -126,6 +132,7 @@ Additional Names:
     Amidst It All
   Annotation: >-
     [YouTube title & in-video](https://www.youtube.com/watch?v=izzjs3Ge1VA)
+Bandcamp Track ID: 623987441
 Duration: 3:00
 URLs:
 - https://nightslights.bandcamp.com/track/amidst-it-all
@@ -147,6 +154,7 @@ Art Tags:
 Track: Iceshards
 Suffix Directory: true
 Always Reference By Directory: true
+Bandcamp Track ID: 3887420961
 Duration: 1:29
 URLs:
 - https://nightslights.bandcamp.com/track/iceshards
@@ -157,6 +165,7 @@ Referenced Tracks:
 - Yellow and Purple
 ---
 Track: Fiery Depths
+Bandcamp Track ID: 1313160533
 Duration: 2:57
 URLs:
 - https://nightslights.bandcamp.com/track/fiery-depths
@@ -169,6 +178,7 @@ Referenced Tracks:
 Track: Performance
 Suffix Directory: true
 Always Reference By Directory: true
+Bandcamp Track ID: 117914930
 Duration: 1:33
 URLs:
 - https://nightslights.bandcamp.com/track/performance
@@ -179,6 +189,7 @@ Referenced Tracks:
 - Yellow and Purple
 ---
 Track: Brought This (Upon Yourself)
+Bandcamp Track ID: 2962803709
 Duration: 2:56
 URLs:
 - https://nightslights.bandcamp.com/track/brought-this-upon-yourself
@@ -189,6 +200,7 @@ Referenced Tracks:
 - Yellow and Purple
 ---
 Track: Right Hand
+Bandcamp Track ID: 3008584823
 Duration: 1:39
 URLs:
 - https://nightslights.bandcamp.com/track/right-hand
@@ -204,6 +216,7 @@ Additional Names:
     Ending
   Annotation: >-
     [YouTube title & in-video](https://www.youtube.com/watch?v=fFZyu_zkYxo)
+Bandcamp Track ID: 3738442921
 Duration: 2:01
 URLs:
 - https://nightslights.bandcamp.com/track/ending
@@ -211,7 +224,7 @@ URLs:
 Art Tags:
 - Suvillan (Oceanfalls)
 ---
-Section: Bonus track
+Aside Section: Bonus track
 ---
 Track: Firefly
 Suffix Directory: true
@@ -221,6 +234,7 @@ Additional Names:
   Annotation: >-
     [Bandcamp](https://nightslights.bandcamp.com/track/firefly-bonus),
     [YouTube title & in-video](https://www.youtube.com/watch?v=uRqsh6yYkDg)
+Bandcamp Track ID: 3921042116
 Duration: 1:31
 URLs:
 - https://nightslights.bandcamp.com/track/firefly-bonus
@@ -230,6 +244,6 @@ Art Tags:
 Referenced Tracks:
 - Yellow and Purple
 Commentary: |-
-    <i>nights:</i> ([Bandcamp about blurb](https://nightslights.bandcamp.com/track/firefly-bonus))
+    <i>Nights:</i> ([Bandcamp about blurb](https://nightslights.bandcamp.com/track/firefly-bonus))
 
     I wasn't going to keep this one in, but i decided against it in the last minute.

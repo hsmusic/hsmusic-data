@@ -23,11 +23,14 @@ Banner Artists:
 - Makin (edits for wiki)
 Banner Dimensions: 1100x216
 Banner File Extension: png
+Banner Style: |-
+    --short-banner-alignment: 45%;
 Wallpaper Artists:
 - bobthetacocat
 - Makin (edits for wiki)
-Wallpaper Style: 'opacity: 0.6;'
 Wallpaper File Extension: png
+Wallpaper Style: |-
+    opacity: 0.6;
 Color: '#2f89e2'
 Groups:
 - Cool and New Music Team
@@ -36,15 +39,36 @@ Additional Files:
 - Title: Album Booklet
   Files:
   - volume_8_booklet_FINAL.pdf
+Music Videos:
+- Title: '[S] It Came From Volume 8'
+  Date: January 8, 2017
+  Directory: trailer
+  URL: https://www.youtube.com/watch?v=HcJpoAOPxTw
+  Contributors:
+  - artist:kobacat (art, animation, storyboard)
+  - William Leonard (art, animation)
+  - bobthetacocat (art)
+  - tempest2k (art)
+  - Shadok (art)
+  - Nights (art)
+  - greenTetrahedron (art)
+  - NyashAlex (art)
+  - CreatorOfJanespeak (art)
+  - Cloudaria (art)
+  - yazshu (art)
+  - artist:avocado-canmt (art)
+  - Wights End (art)
+  - Austinado (art)
+  - koykoy13 (art)
+  - Double Hats Eyewear (art)
+  - ostrichlittledungeon (music)
+  - Hadron (editing)
+- Title: Community listening stream with chat
+  Directory: community-listening-stream
+  URL: https://www.youtube.com/watch?v=rIxsF01kAaw&t=2593
 Commentary: |-
-    <i>Cool and New Music Team:</i>
-    ([\[S] It Came From Volume 8](https://www.youtube.com/watch?v=HcJpoAOPxTw))
-
-    <i>Ngame:</i>
-    ([Community listening stream w/ chat](https://www.youtube.com/watch?v=rIxsF01kAaw&t=2593))
-
     <i>bobthetacocat:</i> (Artist)
-    Let me tell you a little story that starts from [[album:cool-and-new-volume-v|Volume V]]. The art team were having an "let's go through our art and see how much it sucks" binge, when I came across my track art for "[[track:i-need-an-abumbalnce-mp3|i need an abumbalnce!!.mp3]]" and saw the LOWAS in the top left corner. The first thing I thought to myself was "hey, I could make that better." And so the editing of the original begins, and I end up with this. After getting a lot of positive reception and people asking me to make other planets, I decided to do this: start (and finish) LOHAC, then move on to LOLAR, then finally LOFAF. Over the course of working on LOHAC (which took too long to make the base circle of) I realized that I wasn't going to do anything with them, effectively making these for no reason. About this time is where I had the idea of arranging them in a Volume 8 cover fashion because, hey, I had the planets, I could do the thing, what's to lose?
+    Let me tell you a little story that starts from [[album:cool-and-new-volume-v|Volume V]]. The art team were having an "let's go through our art and see how much it sucks" binge, when I came across my track art for "[[i need an abumbalnce!!.mp3]]" and saw the LOWAS in the top left corner. The first thing I thought to myself was "hey, I could make that better." And so the editing of the original begins, and I end up with this. After getting a lot of positive reception and people asking me to make other planets, I decided to do this: start (and finish) LOHAC, then move on to LOLAR, then finally LOFAF. Over the course of working on LOHAC (which took too long to make the base circle of) I realized that I wasn't going to do anything with them, effectively making these for no reason. About this time is where I had the idea of arranging them in a Volume 8 cover fashion because, hey, I had the planets, I could do the thing, what's to lose?
     After finishing LOHAC, [[artist:xenozane|XenoZane]] (sup booklet guy) asked me to do LOLAR, and as a joke, I decided to do LOLAF, Rose's CANWC planet instead. That joke was the only reason I had LOLAF handy and decided to do LODAR soon after finshing LOLAR. (and by soon after i mean the same day)
     The same day is when i decided to make a base concept for what I was going to do with these planets that would have no use otherwise. After placing the planets that I had in their positions, more people starting noticing that the art for the planets had no use at the time.
     I made a second concept art the next day.
@@ -61,9 +85,8 @@ Commentary: |-
 
     I wanted to contribute to the team more than just uploading youtube videos, so i jumped on the opportunity to make a commentary booklet, as i think the previous ones are really funny. problem is: i had no idea how to even make these. i wouldnt have been able to make this without the help of [[artist:interrobang|interrobang]], who sent me the template for the [[album:cool-and-new-homestuck|canh]] commentary booklets and introduced me to adobe indesign.
 ---
-Section: Main album
----
 Track: Cool and New Music Team
+Bandcamp Track ID: 1398276408
 Artists:
 - MrMush
 Cover Artists:
@@ -77,7 +100,7 @@ Sampled Tracks:
 - Mush X Makin
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/cool-and-new-music-team
-- https://youtu.be/X5boL99uhkQ
+- https://www.youtube.com/watch?v=X5boL99uhkQ
 Lyrics: |-
     (Great, uhh there's good parts of the fandom and then there's this. I'm sitting here like, dude, let's do some comics, let's do some music, let's do some fucking voice act— that's fun. Then it's like hey, uhh, what about we just be super cancerous and uhh, make like a buncha shit. Um, but you have so much other stuff you can do. You have good, like, music people who are willing to do music. But, like w-wh-w-w-wha-what if we made, what if we made memes! I mean, yeah that's fun, but how about some... real stuff? Naaaaaah.... naaah... nah, I like memes. Alright, fine.)
 Commentary: |-
@@ -88,6 +111,7 @@ Commentary: |-
     i literally just put the bee movie script in the background, added some meme shit, then threw it into the hell that is blingee. fun fact: blingee still thinks myspace is the most popular social media platform. MYSPACE.
 ---
 Track: Fresh Jimmy Anthem
+Bandcamp Track ID: 4141461603
 Artists:
 - Wheals
 Cover Artists:
@@ -102,7 +126,7 @@ Referenced Tracks:
 - Party Rock Anthem
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/fresh-jimmy-anthem
-- https://youtu.be/HDnzQiYV7x4
+- https://www.youtube.com/watch?v=HDnzQiYV7x4
 Commentary: |-
     <i>Wheals:</i> (Composer)
     "This started as a thing I made for my effort to do some music at least once a day for two weeks in winter break. The original goal was to make something house-y (based on the obvious house-home pun), but it instead turned into a weird electronic song that I had no idea what to do with.
@@ -112,6 +136,7 @@ Commentary: |-
     yo i made this fuckin trackart gangster as fuck man fresh jimmys a fucking og motherfucker and i needed this fucking trackart to respect that yo so i gave my man fj a fuckin boombox and shit and put him behind an urban citty decaying wall and shit yeah man what a fuckin g id let him suck my fucking dick with his motherfucking scaly bubble mouth holy shit that sounds so fucking hot ngl anyways yeah fresh jimmys a fucking g shoutout to my man wheals for making this track hes pretty cool
 ---
 Track: Conflict! (Guitarkind)
+Bandcamp Track ID: 1544683411
 Artists:
 - Tensei
 Cover Artists:
@@ -125,7 +150,7 @@ Referenced Tracks:
 - track:conflict
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/conflict-guitarkind
-- https://youtu.be/bLq_G3EQZhA
+- https://www.youtube.com/watch?v=bLq_G3EQZhA
 Commentary: |-
     <i>cookiefonster:</i> (Good Cop)
     @Tensei do you have any commentary for conflict guitarkind
@@ -141,6 +166,7 @@ Commentary: |-
 ---
 Track: (Un)Intentional Touhou
 Directory: un-intentional-touhou
+Bandcamp Track ID: 1005437787
 Artists:
 - TirantBacon
 Cover Artists:
@@ -155,7 +181,7 @@ Referenced Tracks:
 - Oppa Toby Style
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/un-intentional-touhou
-- https://youtu.be/15i0jf9OJ1k
+- https://www.youtube.com/watch?v=15i0jf9OJ1k
 Commentary: |-
     <i>TirantBacon:</i> (Composer)
     Ah, unintentional touhou. How unintentionally touhou. This unintentionally reminds me of a particular song that ends with touhou and starts with unintentional.
@@ -166,6 +192,7 @@ Commentary: |-
     If you can't tell, I really like the idea of psychopathic Jhon. Making Hecka Jef shoot time-travel NANCHOS for the totally not intentional again Touhou looks cool too, you hafta admit. (Also, obligatory Rorb is the best part of the track art.)
 ---
 Track: HECKACIoUS
+Bandcamp Track ID: 2267409782
 Artists:
 - cryptologicalMystic
 Cover Artists:
@@ -175,7 +202,7 @@ Art Tags:
 Duration: 01:07
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/heckacious
-- https://youtu.be/YA6ed4Psd1w
+- https://www.youtube.com/watch?v=YA6ed4Psd1w
 Commentary: |-
     <i>cryptologicalMystic:</i> (Composer)
     The reason that this song sounds random is that it really is random. I found a sheet music generator online (randomsheetmusic.com, if you must know) and painstakingly typed the output into MuseScore (it was the only one I found that actually worked for what I want, and it didn't support MIDIs). I think my rationale for doing so was half deficiency in original composition techniques (seriously, look at my SoundCloud, it's all remixes, all of it) and half a pretense of "oh, since Hecka Jeff is a corrupt(ed?) character, his music should be corrupt as well" to hide the fact that I really didn't know what I was doing. I don't know why this made it onto Vol. 8 at all, actually.
@@ -184,6 +211,7 @@ Commentary: |-
     I have an old version of the track art. It's slightly disturbing in a way incompatible with the idea of the track, which is why it's not the final version. It looks like a dolphin. Not sure why I kept it, except to laugh at.
 ---
 Track: Bowstutzlogic
+Bandcamp Track ID: 2732923239
 Artists:
 - Makin
 Cover Artists:
@@ -200,12 +228,12 @@ Sampled Tracks:
 # - Bumper to Bumper
 # - Texas History
 # - Rice Bucket Challenge
-# - Your Bed
+- Your Bed
 # - Backyard Fun
 # - Good Cop Red Cop
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/bowstutzlogic
-- https://youtu.be/I9bNs3FoHCM
+- https://www.youtube.com/watch?v=I9bNs3FoHCM
 Lyrics: |-
     Thinking
     Favorite breakfast
@@ -265,6 +293,7 @@ Commentary: |-
     I dont even know what to type here, just throwing some bowman memes with shitty effects and done I guess.
 ---
 Track: u kiled swet bro - Prepare to Die
+Bandcamp Track ID: 2600280582
 Artists:
 - TirantBacon
 Cover Artists:
@@ -278,7 +307,7 @@ Referenced Tracks:
 - Doctor
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/u-kiled-swet-bro-prepare-to-die
-- https://youtu.be/zh0vrpdst58
+- https://www.youtube.com/watch?v=zh0vrpdst58
 Commentary: |-
     <i>TirantBacon:</i>
     "this is it the moament youre all been a waiting for
@@ -294,6 +323,7 @@ Commentary: |-
     yay im on this now, also greenhaerden said this: "i cleaned it up a bit in a shitty free paint app on my phone and added a cape."
 ---
 Track: I AM V8RY IM8ORT8ANT
+Bandcamp Track ID: 1304434577
 Artists:
 - MoreEpicThanYou747
 Cover Artists:
@@ -305,7 +335,7 @@ Referenced Tracks:
 - Killed by BR8K Spider!!!!!!!!
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/i-am-v8ry-im8ort8ant
-- https://youtu.be/390FjDtodoI
+- https://www.youtube.com/watch?v=390FjDtodoI
 Commentary: |-
     <i>MoreEpicThanYou747:</i> (Composer)
     "I've wanted to do something with Killed by 8r8k Spider!!!!!!!! for a while, and Vrasky's appearance in the comic was the perfect opportunity to do it.
@@ -315,6 +345,7 @@ Commentary: |-
     I don't even remember making the art for this. Fuckin' Vrasky.
 ---
 Track: '{s] coaster: Rise and fall'
+Bandcamp Track ID: 698582425
 Artists:
 - Ragzilla
 Cover Artists:
@@ -327,7 +358,7 @@ Referenced Tracks:
 - RollerCoaster Tycoon Theme
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/s-coaster-rise-and-fall
-- https://youtu.be/kdWGod89Pkw
+- https://www.youtube.com/watch?v=kdWGod89Pkw
 Commentary: |-
     <i>Ragzilla:</i> (Composer)
     Cool and new webcomic is the perfect mix of silly joke and actual effort into making silly jokes. I love the Roller Coaster Tycoon joke, and i wanted the "actual effort, but still a silly joke" feel to it. I love making EDM music, so I chose a quick tempo, and just rolled with it. I wanted it to be upbeat, and also happy.
@@ -338,6 +369,7 @@ Commentary: |-
     tl;dr: fuck you cookie even if it wasn't your song :jaedAngery: Also this track is pretty fucking good, I got lucky.
 ---
 Track: (intractive?) Character Selection Screen
+Bandcamp Track ID: 1758598223
 Artists:
 - William Leonard
 Cover Artists:
@@ -359,7 +391,7 @@ Art Tags:
 Duration: 01:28
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/intractive-character-selection-screen
-- https://youtu.be/kxf_5F9RxKA
+- https://www.youtube.com/watch?v=kxf_5F9RxKA
 Commentary: |-
     <i>William Leonard:</i> (Composer)
     i wanted to make a relatively simple chillout song for the almighty act 3nd character selection screen. that is what i did! it's a lot mellower than most stuff in the canmt discography, but i don't necessarily think that's a bad thing. variety is cool! in the second half of this song, i accidentally shifted the bass section forward 1 measure while i was making it. and it actually sounded great! like a neat spin on the existing bassline. so i kept it like that! probably the most clever thing i have done with my music, which says a lot. exclamation mark!
@@ -368,6 +400,7 @@ Commentary: |-
     i wonder how the mspa reader would've reacted after not a single moment of interaction in all of cool and new webcomic. he'd probably, like, shoot himself TWICE. cause that's possible
 ---
 Track: Starry Midnight
+Bandcamp Track ID: 2466677166
 Artists:
 - artist:kobacat
 Cover Artists:
@@ -383,19 +416,20 @@ Referenced Tracks:
 - Solar Voyage
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/starry-midnight
-- https://youtu.be/Nxk_SwHBWGQ
+- https://www.youtube.com/watch?v=Nxk_SwHBWGQ
 Commentary: |-
     <i>artist:kobacat:</i> (Composer)
     its not a vriska track i apologise
 
-    <i>nights:</i> (Artist)
+    <i>Nights:</i> (Artist)
     furriest thing i ever drawn in my life
 ---
 Track: Bowmanian Jungle
+Bandcamp Track ID: 2256326866
 Artists:
 - WHATISLOSTINTHEMINES
 Cover Artists:
-- groeuf
+- griffinwayne
 Art Tags:
 - Michael Guy Bowman
 - Mobius Trip
@@ -415,7 +449,7 @@ Sampled Tracks:
 # - 100%
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/bowmanian-jungle
-- https://youtu.be/oZEE9CiQjJ8
+- https://www.youtube.com/watch?v=oZEE9CiQjJ8
 Lyrics: |-
     It's a Michael Bowman Remix!
     Bobobobowman Bowman Bowman Bobobo— (Michael Bowman)
@@ -532,10 +566,11 @@ Commentary: |-
     I spent way too much time on this track in relation to the quality it ended up at. Originally, I just planned on a Sburbian Jungle remix with the Michael Bowman Remix as the backing drum track. When several people pointed out that would be relatively boring, I responded by shoving in a random assortment of other Bowman songs, along with audio clips from some of his videos. The ""I have no ideas"" clips within the piano solo section is meant to reflect how I was basically just placing audio clips semi-randomly at that point.
     Most of the actual instrumentation in this was just me fiddling with various synth presets, and just stacking and stacking them on top of each other. I'm surprised that it ended up as coherent as it did.
 
-    <i>groeuf:</i> (Artist)
+    <i>griffinwayne:</i> (Artist)
     i sent this image to bowman because i realized it would be fitting for a song called [[track:suicide-hotline|suicide hotline]] and he responded with "Thanks! You meme like one of the best." i've never been more proud
 ---
 Track: Dialup
+Bandcamp Track ID: 401342577
 Artists:
 - Gordian
 Cover Artists:
@@ -552,7 +587,7 @@ Referenced Tracks:
 - Doctor
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/dialup
-- https://youtu.be/cV8uHxvn_ZA
+- https://www.youtube.com/watch?v=cV8uHxvn_ZA
 Commentary: |-
     <i>Gordian:</i> (Composer)
     "The same note pattern over and over again gets grating after a while, regardless of how many layers you add."
@@ -562,6 +597,7 @@ Commentary: |-
     this song seemed to suit a tense, frantic moment in the webcomic. so i decided to pick the 3x INTERACTION COMBO scene in act 3nd! drawing three different arts at once definitely took a lot of time, but i think it's one of my best arts! also i discovered tilt shift blur in photoshop while i was making this, was that too obvious
 ---
 Track: Doomed Timeli ne
+Bandcamp Track ID: 456869384
 Artists:
 - MrCheeze
 Cover Artists:
@@ -571,12 +607,13 @@ Art Tags:
 Duration: 00:41
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/doomed-timeli-ne
-- https://youtu.be/LcSHXutWY4U
+- https://www.youtube.com/watch?v=LcSHXutWY4U
 Commentary: |-
     <i>MrCheeze:</i> (Composer)
     I've always felt these albums could use a bit more of an avant garde side. If it sounds like "normal music", are you even really trying? That said, this song is litterally just notes placed at random on a piano roll. It's about as good as you could expect from that, but the song [[track:o|"o" from volume s*x]] was a much better implementation of that philosophy.
 ---
 Track: Jhon's Lament
+Bandcamp Track ID: 819542413
 Artists:
 - meems
 Cover Artists:
@@ -590,7 +627,7 @@ Referenced Tracks:
 - Meet the Flintstones
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/jhons-lament
-- https://youtu.be/pw52VSqvSns
+- https://www.youtube.com/watch?v=pw52VSqvSns
 Commentary: |-
     <i>meems:</i> (Composer)
     A.J. McLean once said "Music is love, love is music, music is life, and I love my life. Thank you and good night." Ever since the beginning of time, music has affected the human race in many different ways. Whether it be used for worship services, laxed get-togethers, or frequent meetings of the mind, music has proven to be an effective mediator for many situations in life. We see it used in film scores, popular television broadcasts, unpopular television broadcasts; the limit to the application of music is really limitless. However, what many people do not see is the effort that is put into said songs by the composer. Today, I will be looking at how my song, "Jhon's Lament" exemplifies this lack of knowledge to the consumers by detailing the creation process, describing the emotion that was put into the song, and discussing my satisfaction with the result of the song, when considering the creation process. It was a rainy day in the dreary Southeastern United States. As I was preparing to rest myself, my mind was pierced with the consuming thought of "bitch you gotta write a song for your composition class you're fucked, you cheeky bastard." Frantically, like any reasonable-minded person, I ran into the kitchen and assembled myself a turkey sandwich. I was quite pleased (A/N: The sandwich was quite delicious, if you were wondering). However, that looming threat of failing my composition class penetrated me, like a skewer that is about to perforate the delicate skin of an olive being presented in the form of a delectable kebab. With this in mind, I decided that it was finally time to take action. I reluctantly sat down at my computer and opened Fruity Loops Studio 12.1. I dragged my VST of choice into the Channel Rack, and patiently waited until my fate was decided: It was time to make a song. Dramatically, I powered on my Yamaha P45B keyboard, and opened the piano roll. My hands were sweating. Not due to the threat of failing the semester, but due to the fact that someone probably spiked the turkey that went into my sandwich earlier.  That shit will fuck you up, yo. You gotta be careful where you get that turkey from :eyes_emoji: Anyways, I took a deep breath, spread my cape across my seat, and began to play a melody. Sadly enough, this melody wasn't good enough to be a melody, so I just made it an ostinato. This would later on prove to be very successful in the song, and would be the backbone of sheer art. As I was coming up with a melody, the turkey sandwich must have brought upon some extreme inspiration, because as I was hearing those notes repeatedly play, I assembled a melody. However, this inspiration did not last long, because on the second measure of the melody, the inspiration had left, and I was left with a skeleton of a song. So I did what any good musician would do: Half-ass it and through in some motifs, and I did just that. I broke the bass chord and added in Sburban Jungle. It was music to my ears. I figured I'd go through the chorus of Sburban Jungle and add it the same way that I started it. For originality purposes, I decided to go with everyone's favorite song and rarely-used meme, Flintstones. However, I was presented with a crisis. Flintstones is written in a major key. This song is in a minor. Therefore, I did what any reasonable person would do and put Flintstones in A Minor. It was perfect. The song was complete. I had accomplished my task, with minutes to spare. The last thing to do was to submit the song. The entire process ended up taking 45 minutes, and I was worried about the outcome. Would my teacher know? Would she fail me, anyways? No matter. I was forced to submit it. Within these last few hours, I conceived a thought. "What if I submitted this song to the Cool and New Music Team?" Oh yes. This was a grand idea. The song's name, however, was "River's Lament." That had to be changed. What better idea than to change it to "Jhon's Lament." Oh yes. That was great. The night was complete, I had written a song, even though I was not terribly fond of how the teacher would react. Fast-forward a few days and I am struck with utter surprise. The teacher had given me a perfect score on the assignment, and she even left a little note, too. As I was receiving my report on the song, I looked at the bottom of the paper, where it said, as clear as day, "is that Flintstones at the end? :)"
@@ -599,6 +636,7 @@ Commentary: |-
     meems' commentary is the only thing that matters.
 ---
 Track: Rose-a-Coaster
+Bandcamp Track ID: 3090584132
 Artists:
 - Interrobang
 - cookiefonster
@@ -614,7 +652,7 @@ Referenced Tracks:
 - Aggrieve
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/rose-a-coaster
-- https://youtu.be/6KxVN5-FCAQ
+- https://www.youtube.com/watch?v=6KxVN5-FCAQ
 Commentary: |-
     <i>Interrobang:</i> (Composer)
     Inspired by that one CANWC page where jhon makes a rollercoaster that looks like rose. I converted the first part of Aggreive into 3/4 and then put it together with RCT theme, and decided to use the most carnival instrument i could think of, the calliope. It sat like that for a long while and then cookie added another part to it, which i re-instrumentated.
@@ -626,6 +664,7 @@ Commentary: |-
     I have no skill whatsoever in 2D art. Therefore, you get to experience this grotesque 3D creation of Rose that's reminiscent of a certain Tank Engine.You can also see I also tinted the logo purple, which is about my limit of 2D art.
 ---
 Track: The Bird is Back
+Bandcamp Track ID: 3629247611
 Artists:
 - BitesizeBird
 Cover Artists:
@@ -639,7 +678,7 @@ Referenced Tracks:
 - Davesprite
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/the-bird-is-back
-- https://youtu.be/cGD-yOP2_Tk
+- https://www.youtube.com/watch?v=cGD-yOP2_Tk
 Commentary: |-
     <i>BitesizeBird:</i> (Composer)
     Not that anyone cares but it's been 3 months since I made a song, so I thought I'd make return with a song that I don't hear remixed all that often. Shoutout to [[artist:kalibration|Kali]], Bird and Bird and Simpleflips.
@@ -651,6 +690,7 @@ Commentary: |-
     I fixed some weirdly colored pixels left and right and also added a background that would be more fitting for davepeta because thats really the only time when the bird comes back even tho its not a track on davepeta
 ---
 Track: FairyDust (Vrasky's Theme)
+Bandcamp Track ID: 2037291578
 Artists:
 - TirantBacon
 Cover Artists:
@@ -664,7 +704,7 @@ Referenced Tracks:
 - track:moshi-moshi
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/fairydust-vraskys-theme
-- https://youtu.be/_OVwt1ze-ec
+- https://www.youtube.com/watch?v=_OVwt1ze-ec
 Commentary: |-
     <i>TirantBacon:</i> (Composer)
     <b>WHO LET THAT SAX IN</b>
@@ -680,6 +720,7 @@ Commentary: |-
     -TirantBacon
 ---
 Track: Amidst This Mess
+Bandcamp Track ID: 148144169
 Artists:
 - Wheals
 Cover Artists:
@@ -698,7 +739,7 @@ Referenced Tracks:
 - All We're Gonna Get
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/amidst-this-mess
-- https://youtu.be/Nk5gEu0GhQg
+- https://www.youtube.com/watch?v=Nk5gEu0GhQg
 Commentary: |-
     <i>Wheals:</i> (Composer)
     "This started as a really old project (originally planned for [[album:cool-and-new-volume-s-x|volume s*x]]!) to make a Rose song based on an original melody I had written and thought sounded pretty nice. That melody still remains, in the final section of the song.
@@ -709,6 +750,7 @@ Commentary: |-
     i was going to make good trackart but i am currently mildly worried because a test i did needs to be registered by tonight and it's not registering plus i have to go by 5:00 so just take the sketch i did. close your eyes now and imagine this is a beautiful work of art. beautiful, isn't it? i know. i may revisit it. i may not. who knows? life is brief. this art may never be finished in the history of the universe. quite tragic, no? there's probably another universe in which i do, in fact, finish this trackart, but this is not that universe. only those who have seen this trackart know how beautifully i sketch. i think. fun fact: this whole thing was done in paint.net, which is honestly a pretty bad medium for art. what if life is just a dream, and death is just usewaking up from a deep slumber of 78 years on average? also, if you're wondering, the test was a thing on how to respond to an emergency and it's needed for an exercise i'm doing tomorrow.
 ---
 Track: 'pysc0roins: licord boogaloo'
+Bandcamp Track ID: 2272461080
 Artists:
 - cookiefonster
 Cover Artists:
@@ -723,7 +765,7 @@ Sampled Tracks:
 - Gangnam Style
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/pysc0roins-licord-boogaloo
-- https://youtu.be/aXlx2j7OKDY
+- https://www.youtube.com/watch?v=aXlx2j7OKDY
 Commentary: |-
     <i>cookiefonster:</i> (Composer)
     I don't even know how this song got to be in the album. I'm sorry everyone.
@@ -732,6 +774,7 @@ Commentary: |-
     The cool and new music team's Kawaii is fuck idol girl icon person thing was too hard to pass up
 ---
 Track: Cool and New Incipisphere
+Bandcamp Track ID: 3921608665
 Artists:
 - Kusoro
 Cover Artists:
@@ -744,7 +787,7 @@ Art Tags:
 Duration: 02:27
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/cool-and-new-incipisphere
-- https://youtu.be/xak0DeJW6DQ
+- https://www.youtube.com/watch?v=xak0DeJW6DQ
 Commentary: |-
     <i>Kusoro:</i> (Composer)
     I messed around with Synth1 presets and that happened.
@@ -754,6 +797,7 @@ Commentary: |-
 ---
 Track: ｅｘｈａｌｅ
 Directory: exhale
+Bandcamp Track ID: 1264663498
 Artists:
 - swifterjack
 Cover Artists:
@@ -765,12 +809,13 @@ Sampled Tracks:
 - ｅｘｈａｌｅ (Full Ver.)
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/--11
-- https://youtu.be/xak0DeJW6DQ
+- https://www.youtube.com/watch?v=xak0DeJW6DQ
 Commentary: |-
     <i>Makin:</i> (lame and old)
     If you're reading this I failed in removing this track from volume 8. I'm so sorry.
 ---
 Track: Fighting Spirit ~Double Ascended Form~
+Bandcamp Track ID: 2493769298
 Artists:
 - cookiefonster
 Cover Artists:
@@ -802,10 +847,10 @@ Referenced Tracks:
 - Meet the Flintstones
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/fighting-spirit-double-ascended-form
-- https://youtu.be/RGm6kbbV8ZU
+- https://www.youtube.com/watch?v=RGm6kbbV8ZU
 Commentary: |-
     <i>cookiefonster:</i> (Composer)
-    People liked [[track:fighting-spirit-redux|Fighting Spirit Redux]] so I decided to do another song like that, this time remaking Fighting Spirit Second Form with cool and new motifs. This time I was a lot less self indulgent with picking melodies to use but I got to use some less common ones which was pretty cool and new. My favorite parts of this are Moshi Moshi? and Battle Against an Average Foe. I probably could've used [[track:unintentional-touhou|Unintentional Touhou]] as well but for some reason that didn't occur to me.
+    People liked [[Fighting Spirit Redux]] so I decided to do another song like that, this time remaking Fighting Spirit Second Form with cool and new motifs. This time I was a lot less self indulgent with picking melodies to use but I got to use some less common ones which was pretty cool and new. My favorite parts of this are Moshi Moshi? and Battle Against an Average Foe. I probably could've used [[Unintentional Touhou]] as well but for some reason that didn't occur to me.
 
     <i>trip:</i> (Artist)
     i tried to mimic the original fighting spirit second form art but with the lodar gang. thats about it. hot artists thoughts on this piece: hecka jef looks like gary oak with a fat ass and a blue onesie but honestly im at peace with that idea. also fresh germyquensprit looks like a fucking demon which is rad.
@@ -819,6 +864,7 @@ Commentary: |-
 ---
 Track: Aura of Colour
 Directory: aura-of-colour
+Bandcamp Track ID: 1155099519
 Artists:
 - olegoleg123
 Cover Artists:
@@ -828,7 +874,7 @@ Art Tags:
 Duration: 03:43
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/aura-of-colour
-- https://youtu.be/C1ieAWpteAU
+- https://www.youtube.com/watch?v=C1ieAWpteAU
 Commentary: |-
     <i>olegoleg123:</i> (Composer)
     This song was not originally meant for CANWC and/or Homestuck, however, I decided to apply it here because of two reasons: I felt like it would fit Rose fairly well and I wanted this song to become a persistent leitmotif in CANWC(since original, serious leitmotifs is what the CANWC soundtrack is still very much lacking). Later, I made a few candidates for the ""second version"" of this song(Aura of Void(unfinished), [Halloween Track](https://soundcloud.com/olegoleg123/halloween-2016-preview)(unrelated to CANWC), [Dance of Colour](https://soundcloud.com/olegoleg123/dance-of-colour)(didn't really turn out all that good), HQ Remaster(didn't really go anywhere after the first two bars, will possibly be continued and released as and ""Alpha Version""))
@@ -840,6 +886,7 @@ Commentary: |-
 Track: Quartet
 Directory: quartet-canmt
 Always Reference By Directory: true
+Bandcamp Track ID: 2123350688
 Artists:
 - Griever
 Cover Artists:
@@ -856,7 +903,7 @@ Sampled Tracks:
 - Quartet (Full Ver.)
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/quartet
-- https://youtu.be/dyz9RUQBY7g
+- https://www.youtube.com/watch?v=dyz9RUQBY7g
 Commentary: |-
     <i>Griever:</i> (Composer)
     "The new universe that the kids and trolls and even Calliope made their humble abode was, well, utopic. But it wasn't always that way, you know. In the year 4200, 800 years before the time period that Dave took everybody to, a great war broke out over the most petty of ideals and virtues. You see, there were religious scriptures being uncovered as time went on, and the new Earth was slowly globalizing. But conflict arose when some scriptures began to contradict each other in terms of the relationships between the gods. All of a sudden, sects began to gather, rallying around different pairs of their gods. This was how the shipping wars began. Was Dave really ever into Jade all that much? Or was he really getting along with Karkat on a space-trip that only one other man had seen? Davejade, Davekat, it didn't matter. True believers of every ship imaginable perished on the battlefield for their cause. The great shipping wars of 4200 raged for 4 centuries and thirteen years. On October 25th, 4613, civilization was destroyed as a result of defense portals rerouting weapons of mass destruction to nearly every inch of the planet, coincidentally missing the entire meteor, thankfully. The few survivors had to make a pilgrimage to the meteor to jump start society with ectobiology. Those were some of the bravest souls to ever live on this new universe.
@@ -867,6 +914,7 @@ Commentary: |-
     my thing is the simpsons so since they did everything i looked up the springfield quartet episode and i was like ""well lets just make it homestuck"", also read [[group:deconrecon|Vast Error]], this is a griever track so thats acceptable to put in
 ---
 Track: Bendalass
+Bandcamp Track ID: 71645882
 Artists:
 - NodaToyama
 Cover Artists:
@@ -883,7 +931,7 @@ Referenced Tracks:
 - track:archagent-everlasting
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/bendalass
-- https://youtu.be/t1swxNfKZcM
+- https://www.youtube.com/watch?v=t1swxNfKZcM
 Commentary: |-
     <i>NodaToyama:</i> (Composer)
     This track kinda just happened after some time. I don't know why.
@@ -891,6 +939,7 @@ Commentary: |-
     So, since the song is a bunch of leitmotifs along with Archagent and Black, I wanted to draw a Jack.  I completely forgot the yellow outfit, but hey, that's a jack and that's the most important thing about this piece of shit.
 ---
 Track: Sburban Tycoon
+Bandcamp Track ID: 3194870865
 Artists:
 - ft-rj
 Cover Artists:
@@ -905,7 +954,7 @@ Sampled Tracks:
 - Sburban Tycoon (Full Ver.)
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/sburban-tycoon
-- https://youtu.be/W-fuCr1Buyc
+- https://www.youtube.com/watch?v=W-fuCr1Buyc
 Commentary: |-
     <i>ft-rj:</i> (Composer)
     Well, I decided to put together a Sburban Jungle reskin but with some cool and new motifs. I couldn't get instrument VSTs to not kill my pc so i stuck to simple shit
@@ -917,6 +966,7 @@ Commentary: |-
     sylvarn what
 ---
 Track: THE 8EST FLARPER EVER!!!!!!!!
+Bandcamp Track ID: 2597314106
 Artists:
 - Kusoro
 Cover Artists:
@@ -927,7 +977,7 @@ Art Tags:
 Duration: 01:30
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/the-8est-flarper-ever
-- https://youtu.be/X4QjgQ9NTRY
+- https://www.youtube.com/watch?v=X4QjgQ9NTRY
 Referenced Tracks:
 - track:MeGaLoVania
 - Spider8ite!!!!!!!!
@@ -939,6 +989,7 @@ Commentary: |-
     the track title sounded to me like one of those attention-grabbing titles on a youtube video, so i ran with that. writing 'un-likes' instead of 'dislikes' has got to be the most subtle genius in all of cool and new music team track art history. also yes 99% of troltube's content is minecraft lets plays
 ---
 Track: SLEP POLISE THEMEME
+Bandcamp Track ID: 1096743206
 Artists:
 - Cecily Renns
 Cover Artists:
@@ -949,7 +1000,7 @@ Art Tags:
 Duration: 02:16
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/slep-polise-thememe
-- https://youtu.be/erWTvoVuyWw
+- https://www.youtube.com/watch?v=erWTvoVuyWw
 Referenced Tracks:
 - track:midnight-suffer
 - Showtime (Original Mix)
@@ -971,6 +1022,7 @@ Commentary: |-
     do
 ---
 Track: Sburban Blaster (Full Version)
+Bandcamp Track ID: 90859199
 Artists:
 - tempest2k
 Cover Artists:
@@ -978,7 +1030,7 @@ Cover Artists:
 Duration: 02:20
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/sburban-blaster-full-version
-- https://youtu.be/I1O6WH8VzWs
+- https://www.youtube.com/watch?v=I1O6WH8VzWs
 Referenced Tracks:
 - Sburban Jungle
 - Science Blaster
@@ -990,6 +1042,7 @@ Commentary: |-
     Game Theory logo plus Homestuck logo. That's all it really is. Used this for a few SBURB Theroy thumbnails and made it all fancy for the track art. I also edited it a bit and used it for my channel icon.
 ---
 Track: Dreams of hrates' O. T. P
+Bandcamp Track ID: 2277751934
 Artists:
 - NyashAlex
 Cover Artists:
@@ -999,7 +1052,7 @@ Art Tags:
 Duration: 02:12
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/dreams-of-hrates-o-t-p
-- https://youtu.be/_3hXP8S9WZY
+- https://www.youtube.com/watch?v=_3hXP8S9WZY
 Commentary: |-
     <i>NyashAlex:</i> (Composer)
     This track started as "testing" DVS Saxophone and choir soundfont's abilities to work and over the course of few days became this. And 2 months later I added tubular bells because why not (and also because they fit the theme of this track).
@@ -1008,6 +1061,7 @@ Commentary: |-
     CANMT-tan is my new waifu.
 ---
 Track: Savior of the Waking Patient
+Bandcamp Track ID: 1755360599
 Artists:
 - cookiefonster
 Cover Artists:
@@ -1021,7 +1075,7 @@ Referenced Tracks:
 - Savior of the Waking World
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/savior-of-the-waking-patient
-- https://youtu.be/A3K4CoUcgPE
+- https://www.youtube.com/watch?v=A3K4CoUcgPE
 Commentary: |-
     <i>cookiefonster:</i> (Composer)
     This is probably the most orchestra bullshit thing I'll ever make, but it's cool finally being able to do a legit song out of the whole Patient/Doctor thing. The flute parts are from a secret song I'm working on that'll probably never be released ever. Not really but it's fun to pretend.
@@ -1030,6 +1084,7 @@ Commentary: |-
     so
 ---
 Track: HOW DO I LIVE (bunnie tiem mix) (feat. renns)
+Bandcamp Track ID: 1069711790
 Artists:
 - Cecily Renns
 Cover Artists:
@@ -1041,7 +1096,7 @@ Referenced Tracks:
 - track:how-do-i-live
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/how-do-i-live-bunnie-tiem-mix-feat-renns
-- https://youtu.be/dAD5fmOQQo4
+- https://www.youtube.com/watch?v=dAD5fmOQQo4
 Commentary: |-
     <i>Cecily Renns:</i> (Composer)
     [https://www.reddit.com/r/homestuck/comments/5b3kxv/petition_to_canwc_music_team/](https://www.reddit.com/r/homestuck/comments/5b3kxv/petition_to_canwc_music_team/)
@@ -1051,6 +1106,7 @@ Commentary: |-
     WITHOUT YOU. THERE'D BE NO SUN IN MY SKYYY.
 ---
 Track: Waters of GameBrodyLoVania
+Bandcamp Track ID: 3967921741
 Artists:
 - Difarem
 Cover Artists:
@@ -1072,7 +1128,7 @@ Sampled Tracks:
 - Waters of Nazareth
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/waters-of-gamebrodylovania
-- https://youtu.be/nuE90JsKtdQ
+- https://www.youtube.com/watch?v=nuE90JsKtdQ
 Lyrics: |-
     (I'm so fresh you can... genitals... ahhhh)
 
@@ -1148,6 +1204,7 @@ Commentary: |-
 ---
 Track: Science
 Directory: science-v8lume
+Bandcamp Track ID: 248489899
 Artists:
 - Isoleucine
 Cover Artists:
@@ -1157,7 +1214,7 @@ Art Tags:
 Duration: 02:14
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/science
-- https://youtu.be/kmK94PwJgkY
+- https://www.youtube.com/watch?v=kmK94PwJgkY
 Commentary: |-
     <i>Isoleucine:</i> (Composer)
     I was like, hey [[artist:ostrichlittledungeon|ost]], I made this, can I be on the team? And much they were like yeah sure whatever. Then I finished it then lost the file.
@@ -1166,11 +1223,12 @@ Commentary: |-
     much
 ---
 Track: dabestep ULTRAMEGAMIX w aditionel drumbs
+Bandcamp Track ID: 2877562195
 Artists:
 - TirantBacon
 - Kusoro
 Cover Artists:
-- groeuf
+- griffinwayne
 Art Tags:
 - Dabe
 Duration: 01:53
@@ -1178,7 +1236,7 @@ Referenced Tracks:
 - Lotus
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/dabestep-ultramegamix-w-aditionel-drumbs
-- https://youtu.be/FJ6_Ru6UOhs
+- https://www.youtube.com/watch?v=FJ6_Ru6UOhs
 Commentary: |-
     <i>TirantBacon:</i> (Composer)
     Also ~~not~~ known as Dabe's theme (no or yes????????????????????? u decide)
@@ -1188,10 +1246,11 @@ Commentary: |-
     <i>Kusoro:</i> (Composer)
     I heard Tirant's song and added an intro and punchier drums, that's pretty much it.
 
-    <i>groeuf:</i> (Artist)
+    <i>griffinwayne:</i> (Artist)
     perspective brush amirite
 ---
 Track: Guilty of Being Alternia
+Bandcamp Track ID: 2746710832
 Artists:
 - '413'
 Cover Artists:
@@ -1204,7 +1263,7 @@ Referenced Tracks:
 - Atomyk Ebonpyre
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/guilty-of-being-alternia
-- https://youtu.be/KI4Xj2xCbOI
+- https://www.youtube.com/watch?v=KI4Xj2xCbOI
 Commentary: |-
     <i>Makin:</i> (:wackyZany:)
     I hate 413 so much and he didn't even finish his commentary this time. There will be a reckoning, some day.
@@ -1213,6 +1272,7 @@ Commentary: |-
     fucking
 ---
 Track: Conflictlovania
+Bandcamp Track ID: 3032291958
 Artists:
 - Difarem
 Cover Artists:
@@ -1225,7 +1285,7 @@ Referenced Tracks:
 - track:conflict
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/conflictlovania
-- https://youtu.be/RB8gWx0jHkk
+- https://www.youtube.com/watch?v=RB8gWx0jHkk
 Commentary: |-
     <i>Difarem:</i> (Composer)
     This one has actually a long story; the first version was made back in the [[album:cool-and-new-volume-2|volume 2]]/[[album:cool-and-new-volume-ii|ii]] days (if I recall correctly), but I wasn't really satisfied with it, nor with my later attempt to remake it for [[album:cool-and-new-volume-7|volume 7]]. Both these were titled EmeliaKLoVania, referencing the author of Conflict! and had some TTS at the start. Since the joke has worn out, I removed the TTS and changed the title, besides doing general improvements.
@@ -1234,6 +1294,7 @@ Commentary: |-
     <span style="font-family: comic sans ms, courier, courier new">shoutouts to simpleflips i have no commentary</span>
 ---
 Track: Willful Cryptanalysis
+Bandcamp Track ID: 1940304412
 Artists:
 - cryptologicalMystic
 Cover Artists:
@@ -1243,10 +1304,10 @@ Referenced Tracks:
 - track:unintentional-touhou
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/willful-cryptanalysis
-- https://youtu.be/DUXbspRogus
+- https://www.youtube.com/watch?v=DUXbspRogus
 Commentary: |-
     <i>cryptologicalMystic:</i> (Composer)
-    A while back, around when I first joined the team, people noticed that [[artist:discfortune|"Cryptanark"]] and "cryptologicalMystic" both have "crypt" in them. Obviously this meant that we should do a collab. Due to various factors, this ended up manifesting as "me making a remix of his latest song, which happened to be Unintentional Touhou". There's not much else to say.
+    A while back, around when I first joined the team, people noticed that [[artist:cryptanark|"Cryptanark"]] and "cryptologicalMystic" both have "crypt" in them. Obviously this meant that we should do a collab. Due to various factors, this ended up manifesting as "me making a remix of his latest song, which happened to be Unintentional Touhou". There's not much else to say.
 
     <i>Makin:</i> (REEEEEEEEEEEEE)
     I told this dude to stop putting his name on all his track art, he's being credited anyawy reeeeeeee
@@ -1256,6 +1317,7 @@ Commentary: |-
     The art is literally just based off of Code Lyoko (Sector 5, if anyone's curious). I debated putting a pixel Skidbladnir in there but eventually decided against it.
 ---
 Track: Germysprite
+Bandcamp Track ID: 4103863665
 Artists:
 - Kusoro
 Cover Artists:
@@ -1269,7 +1331,7 @@ Sampled Tracks:
 - GameBro (Original 1990 Mix)
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/germysprite
-- https://youtu.be/3cM0LKflZAM
+- https://www.youtube.com/watch?v=3cM0LKflZAM
 Lyrics: |-
     Alright bros, are you ready?
     It's time for the one, the only, Germysprite
@@ -1286,6 +1348,7 @@ Commentary: |-
     a very obvious pastiche of Davesprite's track art, with the added caveat of germysprite not having any arms!! so he just sits/floats there doing nothing. classic geromy
 ---
 Track: frogesong
+Bandcamp Track ID: 269926330
 Artists:
 - CogentInvalid
 Cover Artists:
@@ -1295,7 +1358,7 @@ Art Tags:
 Duration: 02:34
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/frogesong
-- https://youtu.be/O5fOgS-GNRM
+- https://www.youtube.com/watch?v=O5fOgS-GNRM
 Commentary: |-
     <i>CogentInvalid:</i> (Composer)
     Frogs were invented in 1812 by William "William" Haversley, a British aristocrat and amateur astrophysicist best known for his bold assertion, in a research paper published in the Oxford Journal of Natural Philosophy in summer 1808, that the holes visible on the moon's surface were signs of a vast sublunarian tunnel system dug out by a long-extinct race of giant space worms and not, as the conventional wisdom of the time had it, caused by the gaseous excretions of propionibacteria. This claim, being in direct contradiction with the teachings of the Catholic Church, had him branded a heretic, and a hefty price was put on his head - the reward for his capture so valuable that by some accounts, the Pope himself snuck into Haversley's bedchambers in the middle of the night in an attempt to assassinate the man, only to find a wax dummy lying in bed and the man himself hours into a long voyage to Bermuda, where he would spend the rest of his life in exile. Life in Bermuda was comfortable, if lonely, and Haversley spent many an evening sitting on the beach watching the sunset and contemplating the many sorrows of his life - until one day when, having had enough of the solitude, he became determined to build the perfect companion for himself, putting all of his scientific knowledge to the test. For months he laid out detailed plans for his creation, accounting for every organ in the creature's body, every stitch in its recycled skin, every bolt in its artificial skeleton (this was, by the way, several years before the publication of Mary Shelley's seminal work Frankenstein and, therefore, predated the popular grave-robbery-and-monster-assembly craze brought about by trend-obsessed plebians). Finally his plans were perfected, and he began to set them in motion - only to discover that he had a severe dearth of biomass to work with, given that the custom among native Bermudans was to cremate their dead and scatter them to the winds rather than dump them someplace convenient like a graveyard. Haversley therefore had to make do with what he could find - a handful of fish scooped out of a nearby swamp, the occasional squirrel - with a heaping of algae lending both raw cellular material and a distinct green hue to the creature's skin. In the end, it came out looking little like the hominid simulacrum he had intended, but his creation, the very first frog, was nevertheless an incredible achievement: an invasive species that crowded out the surrounding ecosystem, spread unstoppably, and still terrorizes us even today.
@@ -1304,6 +1367,7 @@ Commentary: |-
     I just reused some of my own old artwork
 ---
 Track: adoisTrader's Succesful Financial Operation
+Bandcamp Track ID: 3348571989
 Artists:
 - NyashAlex
 Cover Artists:
@@ -1316,7 +1380,7 @@ Referenced Tracks:
 - dESPERADO ROCKET CHAIRS,
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/adoistraders-succesful-financial-operation
-- https://youtu.be/m6MKUhE-aKs
+- https://www.youtube.com/watch?v=m6MKUhE-aKs
 Commentary: |-
     <i>NyashAlex:</i> (Composer)
     The sound of whatever instrument plays in Spanish Waltz has always been associated in my head with Tavros, so the idea of remixing it with another Tavros leitmotif was floating around me for quite a while.
@@ -1328,6 +1392,7 @@ Commentary: |-
     so do i
 ---
 Track: Rolla Coasta Tycoon
+Bandcamp Track ID: 4102004417
 Artists:
 - Pipko Fanfare
 Cover Artists:
@@ -1339,7 +1404,7 @@ Referenced Tracks:
 - Warhammer of Zillyhoo
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/rolla-coasta-tycoon
-- https://youtu.be/2s2ebXkekFo
+- https://www.youtube.com/watch?v=2s2ebXkekFo
 Lyrics: |-
     Ro-o-o-o-o-o-o-o-o-oolla
 
@@ -1358,6 +1423,7 @@ Commentary: |-
     Stained Glass. That's about all I have to say on the matter tbh.
 ---
 Track: Señor Española
+Bandcamp Track ID: 975300979
 Artists:
 - Kusoro
 Cover Artists:
@@ -1369,7 +1435,7 @@ Referenced Tracks:
 - Lord Spanish
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/se-or-espa-ola
-- https://youtu.be/3hlDH2BPJBo
+- https://www.youtube.com/watch?v=3hlDH2BPJBo
 Commentary: |-
     <i>Kusoro:</i> (Composer)
     Native Spanish speakers, please don't kill me.
@@ -1378,6 +1444,7 @@ Commentary: |-
     Él es la belleza, él es la gracia, él sacudió sus maracas en mi cara
 ---
 Track: Death by Eyewear
+Bandcamp Track ID: 2660427338
 Artists:
 - cookiefonster
 Cover Artists:
@@ -1395,17 +1462,18 @@ Sampled Tracks:
 - Death by Glamour
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/death-by-eyewear
-- https://youtu.be/tVtIsHClv9g
+- https://www.youtube.com/watch?v=tVtIsHClv9g
 Commentary: |-
     <i>cookiefonster:</i> (Composer)
-    One day I thought, hey I wonder how well Death by Glamour sounds combined with Conflict. This idea started as a simple high quality rip concept but it turned into this monstrosity of a song instead. Instead of transcribing the original song precisely except for melodies to replace with Conflict, I added a lot of my own doodling and interpretations of parts. Thanks to [[artist:pipko-fanfare|dragonChaser]] for helping with harmonizing that high piano part. In the later parts of the song I decided to use Tick to replace [[track:metal-crusher|Metal Crusher]] which it was supposedly based on, and Snow Halation in the sax part because I don't need to explain why. I'm firmly convinced that last part is better than the original, and not even just because of DVS Sax.
-    I think this is one of the best songs I've ever made, but let's be real here, it's only because the original Death by Glamour is so good. Still, people liked [[track:fighting-spirit-redux|Fighting Spirit Redux]] well enough so whose tastes am I to judge.
-    Also this song will never live up to [[track:sbowban-glamour|Sbowban Glamour]], sorry folks.
+    One day I thought, hey I wonder how well Death by Glamour sounds combined with Conflict. This idea started as a simple high quality rip concept but it turned into this monstrosity of a song instead. Instead of transcribing the original song precisely except for melodies to replace with Conflict, I added a lot of my own doodling and interpretations of parts. Thanks to [[artist:pipko-fanfare|dragonChaser]] for helping with harmonizing that high piano part. In the later parts of the song I decided to use Tick to replace [[Metal Crusher]] which it was supposedly based on, and Snow Halation in the sax part because I don't need to explain why. I'm firmly convinced that last part is better than the original, and not even just because of DVS Sax.
+    I think this is one of the best songs I've ever made, but let's be real here, it's only because the original Death by Glamour is so good. Still, people liked [[Fighting Spirit Redux]] well enough so whose tastes am I to judge.
+    Also this song will never live up to [[Sbowban Glamour]], sorry folks.
 
     <i>yazshu:</i> (Artist)
     i like drawing mettaton i just put knives in his eyes also this was originally going to be a collab with me and tti but i liked the shitty wade i drew as what i wanted so much that i kept it
 ---
 Track: I GOT A HOUSE FULL OF ROACHES BUT INSTEAD OF SPREADING DISEASE THEY JUST STARTED A SKA BAND IN MY BASEMENT (FUCKING YIKES MAN)
+Bandcamp Track ID: 1706326235
 Artists:
 - MrCheeze
 Cover Artists:
@@ -1423,7 +1491,7 @@ Sampled Tracks:
 - Old Skacret
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/i-got-a-house-full-of-roaches-but-instead-of-spreading-disease-they-just-started-a-ska-band-in-my-basement-fucking-yikes-man
-- https://youtu.be/6OM1lgZ2KAs
+- https://www.youtube.com/watch?v=6OM1lgZ2KAs
 Commentary: |-
     <i>MrCheeze:</i> (Composer)
     With apologies to James.
@@ -1436,6 +1504,7 @@ Commentary: |-
     tl;dr pheromosa prevented me from getting what should've otherwise been a ""ggez"" win
 ---
 Track: Rozepiano
+Bandcamp Track ID: 1410592063
 Artists:
 - Nights
 Cover Artists:
@@ -1445,9 +1514,9 @@ Art Tags:
 Duration: 01:47
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/rozepiano
-- https://youtu.be/Xv1M15R8kJI
+- https://www.youtube.com/watch?v=Xv1M15R8kJI
 Commentary: |-
-    <i>nights:</i> (Composer)
+    <i>Nights:</i> (Composer)
     this is my first track for canwc, it (hopefully) wont be my last. pleas enjoy.
 
     <i>Wights End:</i> (Artist)
@@ -1455,6 +1524,7 @@ Commentary: |-
 ---
 Track: Haunt
 Directory: haunt-v8lume
+Bandcamp Track ID: 2701919059
 Artists:
 - Kusoro
 Cover Artists:
@@ -1467,7 +1537,7 @@ Referenced Tracks:
 - track:MeGaLoVania
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/haunt
-- https://youtu.be/Cl1tqbPUqtw
+- https://www.youtube.com/watch?v=Cl1tqbPUqtw
 Commentary: |-
     <i>Kusoro:</i> (Composer)
     Another track from Vriska's album that never happened.
@@ -1476,6 +1546,7 @@ Commentary: |-
     "i forgot that even vriska, at one point, suffered in the course of the comic" -Cecily Renns, 2017
 ---
 Track: You've done this (I can't Believe)
+Bandcamp Track ID: 1951733339
 Artists:
 - GoomFloops
 Cover Artists:
@@ -1520,7 +1591,7 @@ Lyrics: |-
     Dooonnnnee thiiiiss
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/youve-done-this-i-cant-believe
-- https://youtu.be/oEc2IIElypI
+- https://www.youtube.com/watch?v=oEc2IIElypI
 Commentary: |-
     <i>GoomFloops:</i> (Composer)
     Ah fuck, I can't beleive you've done this. Don't really have much else to say, to be honest. It's a meme.
@@ -1529,6 +1600,7 @@ Commentary: |-
     tbh i forgot i even made this? oh also i made this entirely in mspaint dont do school stay in drugs if someones beckoning you down a dark alley with candy fucking go for it candy is delicious in fact as i write this commentary im eating a share sized bag of skittles its delicious i seriously love skittles honestly the only candy i like more then skittles is high quality dark chocolate from geneva chocolate company or something like that i cant remember but im pretty sure it starts with a g its probably not geneva because thats the name of the place where they said no more chemical weapons in war or something which stopped everyone from gassing each other in world war 2 like they did in world war 1 hopefully people still listen to geneva during world war 3 or else we might all die and ill finally be hap- i mean me too thanks.
 ---
 Track: '413143413414143'
+Bandcamp Track ID: 2074955667
 Artists:
 - CogentInvalid
 Cover Artists:
@@ -1538,7 +1610,7 @@ Art Tags:
 Duration: 01:16
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/413143413414143
-- https://youtu.be/WIT9in9AHfo
+- https://www.youtube.com/watch?v=WIT9in9AHfo
 Commentary: |-
     <i>CogentInvalid:</i> (Composer)
     Fun fact: this song was performed live. It was hard to track down five different harpsichords, and even harder to play them all simultaneously, but I think the results speak for themselves.
@@ -1547,6 +1619,7 @@ Commentary: |-
     art
 ---
 Track: Fresh Jimmy's Fresh Orchestraz
+Bandcamp Track ID: 71459491
 Artists:
 - Wheals
 Cover Artists:
@@ -1562,7 +1635,7 @@ Referenced Tracks:
 - Doctor
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/fresh-jimmys-fresh-orchestraz
-- https://youtu.be/5lzQGRA_JkI
+- https://www.youtube.com/watch?v=5lzQGRA_JkI
 Commentary: |-
     <i>Wheals:</i> (Composer)
     Unlike [[track:fresh-jimmy-anthem|Anthem]], this was made from the start as a Fresh Jimmy song, at least partially with the goal to use Good Grievous Bodily Harm, it being the other canon Jimmy leitmotif. Also unlike Anthem, the musical genre is intentionally very far away from FJFB. Originally this was going to be a remix of You're So Rad (an unfinished Malcolm Brown track) called You're So Fresh, but I ended up going in (or at least aiming for) a style closer to classical orchestral music than the movie-score style of You're So Rad. There are a still one or two elements borrowed from You're So Rad, but few enough that the name had to be changed. So, I decided to maximize on the silliness of the genre shift...
@@ -1571,6 +1644,7 @@ Commentary: |-
     i was depressed when i drew this
 ---
 Track: le canrival
+Bandcamp Track ID: 4096352842
 Artists:
 - Noisemaker
 Cover Artists:
@@ -1586,7 +1660,7 @@ Referenced Tracks:
 - Crustacean
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/le-canrival
-- https://youtu.be/TyOBgdutWq8
+- https://www.youtube.com/watch?v=TyOBgdutWq8
 Commentary: |-
     <i>Noisemaker:</i> (Composer)
     Y'know, I probably should've thought of a better title
@@ -1595,6 +1669,7 @@ Commentary: |-
     This is an awesome song!  Normally I prefer to do track art completely with hand-placed pixels, but what I had in mind for this invited a different hybrid approach (I didn't have much time and it's faster).  From the moment I first read CaNWC it brought me back to the old sprite comic scene so I really wanted to include a tribute to that.  Unfortunately I've kind of lost the knack for bad sprite edits since those days so I recruited the most qualified bad pixel artist I knew to help me with Jhon and Jaed.
 ---
 Track: It Came From Volume 8
+Bandcamp Track ID: 3971850804
 Artists:
 - ostrichlittledungeon
 Cover Artists:
@@ -1617,12 +1692,13 @@ Referenced Tracks:
 - Unite Synchronization
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/it-came-from-volume-8
-- https://youtu.be/vaZC4drhLMQ
+- https://www.youtube.com/watch?v=vaZC4drhLMQ
 Commentary: |-
     <i>ostrichlittledungeon:</i> (Artist)
     because it's a [trailer](https://www.youtube.com/watch?v=HcJpoAOPxTw), i decided to whip up a cool 50s scifi horror film poster thing for the track art! it's probably much more dramatic and cool than the actual trailer is, though. (that's [[artist:nights|nights]] on fire in the bottom right corner <img src="media/misc/mmmBukkake.png" width="48">)
 ---
 Track: 'AAAAAAAAAAAAA Canon remix (not actually cannon though) cannon remix: THIT ONE IS CANON.'
+Bandcamp Track ID: 3503016229
 Artists:
 - o
 Cover Artists:
@@ -1638,7 +1714,7 @@ Sampled Tracks:
 - AAAAAAAAAAAAAAAAAAAAA
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/aaaaaaaaaaaaa-canon-remix-not-actually-cannon-though-cannon-remix-thit-one-is-canon
-- https://youtu.be/jUkHP2UL8Mg
+- https://www.youtube.com/watch?v=jUkHP2UL8Mg
 Commentary: |-
     <i>NyashAlex:</i> (Artist)
     I can't believe that I had a chance to work on a track art for o's track.
@@ -1646,6 +1722,7 @@ Commentary: |-
 Track: Arise
 Directory: arise-canmt
 Always Reference By Directory: true
+Bandcamp Track ID: 2632739501
 Artists:
 - Wights End
 Cover Artists:
@@ -1690,15 +1767,16 @@ Sampled Tracks:
 - Sad Jhon (Full)
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/arise
-- https://youtu.be/fWG4kXtGAYA
+- https://www.youtube.com/watch?v=fWG4kXtGAYA
 Commentary: |-
     <i>Wights End:</i> (Composer)
-    I first started work on this song after listening to the really bass heavy section in the original at 1:20 and thinking "Hey, Waters of Nazareth would be cool here" I don't care for the intro section that uses the motif from my song Misery Loves Company. It doesn't have the grandure that I wanted to achieve, but I didn't really know how to improve it. In retrospect I would probably have referenced a different song. I tried to reference Cool and New Webcomic music motifs as much as possible, but I also included a few others for shits and giggles or because a certain part of the song reminded me of it. I also tried to use iconic soundfonts and VSTs such as DVS Sax (Used in [[Black]]), Zunpets ([[artist:touhou-project|Touhou]] Trumpets), Earthbound Overdriven Guitar (Used in MeGaLoVania) And two string soundfonts from Hopes and Dreams and [[Upward Movement (Dave Owns)|Upward Movement]]. My favorite part is the mashup of Michael Bowman Remix and a U.N. Owen Was Her acapella; and my least favorite part is the transition right after that. I really like Ska music so a lot of the parts of my song are inspired by it. All and all, I'm happy with the song, though there are some things I would have done differently in retrospect.
+    I first started work on this song after listening to the really bass heavy section in the original at 1:20 and thinking "Hey, Waters of Nazareth would be cool here" I don't care for the intro section that uses the motif from my song Misery Loves Company. It doesn't have the grandure that I wanted to achieve, but I didn't really know how to improve it. In retrospect I would probably have referenced a different song. I tried to reference Cool and New Webcomic music motifs as much as possible, but I also included a few others for shits and giggles or because a certain part of the song reminded me of it. I also tried to use iconic soundfonts and VSTs such as DVS Sax (Used in [[Black]]), Zunpets ([[group:touhou-project|Touhou]] Trumpets), Earthbound Overdriven Guitar (Used in MeGaLoVania) And two string soundfonts from Hopes and Dreams and [[Upward Movement (Dave Owns)|Upward Movement]]. My favorite part is the mashup of Michael Bowman Remix and a U.N. Owen Was Her acapella; and my least favorite part is the transition right after that. I really like Ska music so a lot of the parts of my song are inspired by it. All and all, I'm happy with the song, though there are some things I would have done differently in retrospect.
 
     <i>Wights End:</i> (Artist)
     i ship it
 ---
 Track: Cognize
+Bandcamp Track ID: 2976476597
 Artists:
 - Cecily Renns
 Cover Artists:
@@ -1750,18 +1828,19 @@ Referenced Tracks:
 - Tock
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/cognize
-- https://youtu.be/G4rzHIRa08Q
+- https://www.youtube.com/watch?v=G4rzHIRa08Q
 Commentary: |-
     <i>Cecily Renns:</i> (Composer)
     this was originally for the [Credits video(s)](https://www.youtube.com/watch?v=5UTMPTX45F8) of CANH, but we went with the [[track:revisit-rewind|other]] [[track:resend|two]] instead
-    it actually syncs up with the original Credits video, because i thought [[track:ascend|Ascend]] didnt do enough of that, but what resulted was a more of a typical [[artist:cecily-renns|JJR]] mess, which im very happy with
+    it actually syncs up with the original Credits video, because i thought [[Ascend]] didnt do enough of that, but what resulted was a more of a typical [[artist:cecily-renns|JJR]] mess, which im very happy with
 
-    <i>nights:</i> (Artist)
+    <i>Nights:</i> (Artist)
     i liked this track too much so i had to do something nice for it. of course by something nice i mean something anime as fuck
 ---
 Track: 1x SHOWDOWN COMBO
+Bandcamp Track ID: 3953359608
 Artists:
-- Discfortune
+- Cryptanark
 Cover Artists:
 - NyashAlex
 Art Tags:
@@ -1771,9 +1850,9 @@ Referenced Tracks:
 - Showdown
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/1x-showdown-combo
-- https://youtu.be/q8df6RTGq-k
+- https://www.youtube.com/watch?v=q8df6RTGq-k
 Commentary: |-
-    <i>Discfortune:</i> (Composer)
+    <i>Cryptanark:</i> (Composer)
     Missing some more flute ornamentation, dynamics aren't poppy enough, strings are plucked too quickly for real people, but fuck you I made a joke and it's funny and the song sounds like the 50s:
     [https://m.youtube.com/watch?v=bybgAnhv2dg](https://m.youtube.com/watch?v=bybgAnhv2dg)
 
@@ -1781,6 +1860,7 @@ Commentary: |-
     This track gave me Christmas vibes, so I decided to go along with the theme of a holiday party.
 ---
 Track: This song was made 30 minutes before the deadline so fuck you
+Bandcamp Track ID: 880246247
 Artists:
 - WHATISLOSTINTHEMINES
 Cover Artists:
@@ -1792,7 +1872,7 @@ Referenced Tracks:
 - Showtime (Piano Refrain)
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/this-song-was-made-30-minutes-before-the-deadline-so-fuck-you
-- https://youtu.be/OOYR34B9uS4
+- https://www.youtube.com/watch?v=OOYR34B9uS4
 Commentary: |-
     <i>WHATISLOSTINTHEMINES:</i> (Composer)
     The title is only a half truth. This track was made 30 minutes before the deadline, but that the deadline when we intended to release this album around Christmas. I'm not changing the name however. This track was pretty much just me mutilating an earlier crappy Showtime piece I made for the /r/homestuck community rewrite, randomly placing dvs sax notes over it, and then recording myself coughing into my laptop microphone.
@@ -1802,6 +1882,7 @@ Commentary: |-
     the best running gag in homestuck is bluh
 ---
 Track: cool and new an them
+Bandcamp Track ID: 4274804812
 Artists:
 - Difarem
 Cover Artists:
@@ -1814,18 +1895,18 @@ Referenced Tracks:
 - CONTACT
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/cool-and-new-an-them
-- https://youtu.be/7VFFL2IXNxc
+- https://www.youtube.com/watch?v=7VFFL2IXNxc
 Commentary: |-
     <i>Difarem:</i> (Composer)
     This track was originally going to be my take on the [[album:cool-and-new-homestuck-2|CANHS]] credits contest. It was supposed to be the introduction for it, but I ran out of ideas for the next part so I turned it into a standalone song for volume 8.
 
-    <i>nights:</i> (Artist)
+    <i>Nights:</i> (Artist)
     i somehow forgot that i drew this until now. the violin was the hardest thing to draw here
 
     <i>cookiefonster:</i> (shitty viola player)
     this was originally for rose's violin refrain but i fucked up so massively that the art had to be repurposed
 ---
-Section: Bonus Tracks
+Aside Section: Bonus tracks
 ---
 Track: ｅｘｈａｌｅ (Full Ver.)
 Directory: exhale-full-ver
@@ -1833,7 +1914,7 @@ Artists:
 - swifterjack
 Duration: 02:58
 URLs:
-- https://youtu.be/QNBUnL0D8vU
+- https://www.youtube.com/watch?v=QNBUnL0D8vU
 ---
 Track: Quartet (Full Ver.)
 Artists:

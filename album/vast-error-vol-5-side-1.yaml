@@ -1,4 +1,5 @@
 Album: 'Vast Error Vol. 5: Side 1'
+Directory Suffix: vast-error
 Date: September 05, 2022
 Date Added: April 13, 2024
 URLs:
@@ -7,32 +8,95 @@ Cover Artists:
 - Tyson Northcutt
 Cover Art File Extension: png
 Track Art File Extension: png
+Art Tags:
+- Arcjec (Vast Error)
+- Ellsee (Vast Error)
+- Sova (Vast Error)
+- Albion (Vast Error)
+- Taz (Vast Error)
+- Laivan (Vast Error)
+- Serpaz (Vast Error)
+- Calder (Vast Error)
+- Occeus (Vast Error)
+- Dismas (Vast Error)
+- Murrit (Vast Error)
+- Jentha (Vast Error)
+- White Noise (Vast Error)
+- Repiton (Vast Error)
+- LoCaD (Vast Error)
+- LoSaF (Vast Error)
+- LoMaM (Vast Error)
+- LoGaG (Vast Error)
 Color: '#CE5F04'
 Groups:
 - Deconreconstruction
 - Fandom
 ---
-Section: Main album
----
 Track: Two Sweeps Older
+Bandcamp Track ID: 2293256187
 Duration: 2:35
 Artists:
 - Rom M
-Cover Artists:
-- TK
-Cover Art File Extension: jpg
+Track Artwork:
+- File Extension: jpg
+  Artists:
+  - TK
+  Tags:
+  - Serpaz (Vast Error)
+  - Laivan (Vast Error)
+  - Murrit (Vast Error)
+  - Dismas (Vast Error)
+  - Jentha (Vast Error)
+  - Calder (Vast Error)
+  - Occeus (Vast Error)
+  - Ellsee (Vast Error)
+  - Arcjec (Vast Error)
+  - Taz (Vast Error)
+  - Albion (Vast Error)
+  - Sova (Vast Error)
+- Label: Alternate artwork
+  Directory: alternate
+  File Extension: gif
+  Attach Above: true
+  Source: album download
+  Tags:
+  - Serpaz (Vast Error)
+  - Laivan (Vast Error)
+  - Murrit (Vast Error)
+  - Dismas (Vast Error)
+  - Jentha (Vast Error)
+  - Calder (Vast Error)
+  - Occeus (Vast Error)
+  - Ellsee (Vast Error)
+  - Arcjec (Vast Error)
+  - Taz (Vast Error)
+  - Albion (Vast Error)
+  - Sova (Vast Error)
+  File Notes: >-
+    Downscaled - see additional files for original GIF file
 URLs:
 - https://vasterror.bandcamp.com/track/two-sweeps-older
+- https://www.youtube.com/watch?v=Bimf8rx8iws
+- https://soundcloud.com/romm_music/two-sweeps-older
 Referenced Tracks:
+- Two Sweeps Older (Original Draft)
 - track:perfection-vast-error
 - Gaiaeon (Outro)
+Additional Files:
+- Title: Alternate artwork (original file)
+  Description: Included in the album download.
+  Files: [Two Sweeps Older.gif]
 ---
 Track: A Story About Being Free
+Bandcamp Track ID: 4022496928
 Duration: 5:04
 Artists:
 - Grace Medley
 Cover Artists:
 - calt0
+Art Tags:
+- Arcjec (Vast Error)
+- LoMaM (Vast Error)
 URLs:
 - https://vasterror.bandcamp.com/track/a-story-about-being-free
 Referenced Tracks:
@@ -41,102 +105,142 @@ Referenced Tracks:
 - Show's Over
 ---
 Track: Absolute
-Directory: absolute-vast-error
+Suffix Directory: true
 Always Reference By Directory: true
+Bandcamp Track ID: 3228297354
 Duration: 2:51
 Artists:
 - Cerulean
 Cover Artists:
 - Brebby
+Art Tags:
+- Albion (Vast Error)
+- Sova (Vast Error)
 URLs:
 - https://vasterror.bandcamp.com/track/absolute
+- https://soundcloud.com/ctza/absolute
 ---
 Track: DEAD 2 RIGHTS
+Bandcamp Track ID: 3005513727
 Duration: 2:46
 Artists:
 - Rainy
 Cover Artists:
 - crabkat62
+Art Tags:
+- Murrit (Vast Error)
 URLs:
 - https://vasterror.bandcamp.com/track/dead-2-rights
 Referenced Tracks:
+- DEAD 2 RIGHTS!! (Take 1) [UF]
 - Freefall
 # Sampled Tracks:
 # - Dialogue from Serial Experiments Lane
 Commentary: |-
-    <i>Rainy:</i> ([YouTube description](https://www.youtube.com/watch?v=6Mw_rHk3Av0), excerpt)
+    <i>Rainy:</i> ([YouTube description](https://www.youtube.com/watch?v=6Mw_rHk3Av0))
 
     This song is a bit of a special one since it was my first Vast Error song I wrote when I joined the team. I had actually written the main riff a few months prior to joining the team but never really got around to making a finished song with it. When I was retooling it for Vol.5, I decided to take an entirely different approach then I had previously. I was listening to a lot of Daft Punk at the time and I decided to rewrite the song in the vein of the song [[track:aerodynamic-daft-punk|“Aerodynamic.”]] Just like that song, DEAD 2 RIGHTS is built around a processed, resampled guitar riffs that I took from the original demo and dance beats like 909s and Amen Breaks. In addition, I played around with repetition by having certain elements drop in and out throughout the track. It was a bit out of my wheel house but I think the final product was good.
 ---
 Track: False Security
+Bandcamp Track ID: 3145619415
 Duration: 3:52
 Artists:
 - Cristata
 Cover Artists:
 - Chumi
+Art Tags:
+- Serpaz (Vast Error)
 URLs:
 - https://vasterror.bandcamp.com/track/false-security
 ---
 Track: Post-Production
+Bandcamp Track ID: 1805146803
 Duration: 3:30
 Artists:
 - artist:kobacat
 Cover Artists:
 - Prab
+Art Tags:
+- Ellsee (Vast Error)
+- Laivan (Vast Error)
+- Taz (Vast Error)
+- Arcjec (Vast Error)
 URLs:
 - https://vasterror.bandcamp.com/track/post-production
 Referenced Tracks:
 - Curtain Call
 ---
 Track: Hallowed Halls
-Directory: hallowed-halls-vast-error
+Suffix Directory: true
 Always Reference By Directory: true
+Bandcamp Track ID: 462689874
 Duration: 3:47
 Artists:
 - SleeveAce22
 Cover Artists:
 - faulticode
+Art Tags:
+- Calder (Vast Error)
+- Occeus (Vast Error)
+- Caesar Consceleratus Persolus (Vast Error)
+- Laivan (Vast Error)
+- Calder's hive (Vast Error)
 URLs:
 - https://vasterror.bandcamp.com/track/hallowed-halls
 ---
 Track: Steadfast
-Directory: steadfast-vast-error
+Suffix Directory: true
 Always Reference By Directory: true
+Bandcamp Track ID: 451710700
 Duration: 3:08
 Artists:
 - bright0n
 Cover Artists:
 - magpierrot
+Art Tags:
+- Dismas (Vast Error)
+- Albion (Vast Error)
 URLs:
 - https://vasterror.bandcamp.com/track/steadfast
 ---
 Track: Scattershot
-Directory: scattershot-vast-error
+Suffix Directory: true
 Always Reference By Directory: true
+Bandcamp Track ID: 4914799
 Duration: 2:36
 Artists:
 - TirantBacon
 Cover Artists:
 - PrincePeachu
+Art Tags:
+- Laivan (Vast Error)
 URLs:
 - https://vasterror.bandcamp.com/track/scattershot
 ---
 Track: Flesh And Mortar
+Bandcamp Track ID: 3086020300
 Duration: 2:52
 Artists:
 - Seren Mist
 Cover Artists:
 - halcyotis
+Art Tags:
+- Occeus (Vast Error)
+- LoBaG (Vast Error)
 URLs:
 - https://vasterror.bandcamp.com/track/flesh-and-mortar
 ---
 Track: Purple Hot Mess
+Bandcamp Track ID: 1684486718
 Duration: 2:30
 Artists:
 - Rom M
 Cover Artists:
 - bart skrampson
+Art Tags:
+- Murrit (Vast Error)
 Referenced Tracks:
+- track:gofuckyourself-wav-2019
 - Black
 - Mammory Master
 - Deep Sea Trouble
@@ -149,46 +253,66 @@ Referenced Tracks:
 # - Audio from Jet Set Radio
 URLs:
 - https://vasterror.bandcamp.com/track/purple-hot-mess
+- https://www.youtube.com/watch?v=IGqvkl6H85o
+- https://soundcloud.com/romm_music/purple-hot-mess
 ---
 Track: Storyteller
+Bandcamp Track ID: 2772030291
 Duration: 7:29
 Artists:
 - Cristata
 Cover Artists:
 - Necrotopus
+Art Tags:
+- White Noise (Vast Error)
+- The Static (Vast Error)
 URLs:
 - https://vasterror.bandcamp.com/track/storyteller
 Referenced Tracks:
 - Pink Champagne On Ice
 ---
 Track: Slithering Samba
+Bandcamp Track ID: 2620558121
 Duration: 2:11
 Artists:
 - Rabooski
 Cover Artists:
 - uskibl
+Art Tags:
+- Snakes (Vast Error)
+- Arcjec (Vast Error)
+- LoMaM (Vast Error)
 URLs:
 - https://vasterror.bandcamp.com/track/slithering-samba
+- https://soundcloud.com/rab-cant-think-of-a-url/slithering-samba
 ---
 Track: Aurora
-Directory: aurora-vast-error
+Suffix Directory: true
 Always Reference By Directory: true
+Bandcamp Track ID: 1126849296
 Duration: 2:34
 Artists:
 - Ash Taylor
 Cover Artists:
 - expirequiem
+Art Tags:
+- Jentha (Vast Error)
 URLs:
 - https://vasterror.bandcamp.com/track/aurora
 Referenced Tracks:
 - Lite-Brite
 ---
 Track: Friends Forever
+Bandcamp Track ID: 2354281780
 Duration: 2:04
 Artists:
 - Kohauro
 Cover Artists:
 - 8-8it
+Art Tags:
+- Arcjec (Vast Error)
+- Taz (Vast Error)
+- LoMaM (Vast Error)
 URLs:
 - https://vasterror.bandcamp.com/track/friends-forever
 Referenced Tracks:
@@ -196,32 +320,45 @@ Referenced Tracks:
 - I'm Right Here
 ---
 Track: 'INTERMISSION: Lyreflower'
+Bandcamp Track ID: 3641862247
 Duration: 1:00
 Artists:
 - Teegarden
 Cover Artists:
 - topperflop
 Cover Art File Extension: jpg
+Art Tags:
+- Sova (Vast Error)
+- LoDaL (Vast Error)
 URLs:
 - https://vasterror.bandcamp.com/track/intermission-lyreflower
 ---
 Track: Dependent's Dogma
+Bandcamp Track ID: 1075959183
 Duration: 3:54
 Artists:
 - Grace Medley
 Cover Artists:
 - SceptiX
+Art Tags:
+- Laivan (Vast Error)
+- Laivan's lusus (Vast Error)
+- LoCaD (Vast Error)
 URLs:
 - https://vasterror.bandcamp.com/track/dependents-dogma
 Referenced Tracks:
 - The Red Weed, Pt. 1
 ---
 Track: Mechanical Heart
+Bandcamp Track ID: 3509238854
 Duration: 4:16
 Artists:
 - Cerulean
 Cover Artists:
 - sKetchooDles
+Art Tags:
+- Ellsee (Vast Error)
+- Occeus (Vast Error)
 Lyrics: |-
     To fall in love
     When broken down
@@ -232,10 +369,12 @@ Lyrics: |-
     Was not the truth
 URLs:
 - https://vasterror.bandcamp.com/track/mechanical-heart
+- https://soundcloud.com/ctza/mechnical-heart
 ---
 Track: Indomitable
-Directory: indomitable-vast-error
+Suffix Directory: true
 Always Reference By Directory: true
+Bandcamp Track ID: 26257012
 Duration: 4:49
 Artists:
 - SplitSuns
@@ -243,78 +382,302 @@ Artists:
 - CASTIGADORA
 Cover Artists:
 - Tyson Northcutt
+Art Tags:
+- Taz (Vast Error)
 Referenced Tracks:
 - MCHNGRL VS WLFGRL
 - Down With The Sickness
 URLs:
 - https://vasterror.bandcamp.com/track/indomitable
+- https://soundcloud.com/splitsuns/indomitable
+Lyrics: |-
+    @@ [Bandcamp lyrics](https://vasterror.bandcamp.com/track/indomitable)
+
+    Call me
+    When you answer
+    Slowly
+    Moving like the
+    Rage that's
+    Slipping through my soul
+    Hold me
+    Leave this planet
+    Kill me
+    Like somebody else that’s
+    Trying to control
+
+    I'm here
+    I'm free
+    From this
+    Indomitable
+    We're live
+    So here
+    I am
+    Indomitable
+
+    [unintelligible whispering]
+
+    Making sense of something
+    Wriggles through the outer wilds
+    Are you here with me?
+    Tear down, every fraction
+    Growing through a hell that faded
+    Into something more
+
+    ANOTHER NIGHT
+    ANOTHER CORPSE
+    ANOTHER DEAD SIDESHOW
+    NEW BLOOD ON MY OLD SHOES
+    BLOOD ON THE CANVAS
+    MY HEAD ON A PIKE
+    CHEERING FOR MY DEATH
+
+    CAN'T LEAVE, CAN'T LEAVE
+    CAN'T LEAVE, CAN'T LEAVE
+    CAN'T LEAVE, CAN'T LEAVE
+    CAN'T LEAVE, CAN'T LEAVE
+    CAN'T LEAVE, CAN'T LEAVE
+    CAN'T LEAVE, CAN'T LEAVE
+    CAN'T LEAVE, CAN'T LEAVE
+    CAN'T LEAVE, CAN'T LEAVE
+
+    Can't leave, Can't leave
+    Aren't you glad?
+    Can't leave, Can't leave
+    Aren't you glad?
+    Can't leave, Can't leave
+    Aren't you glad?
+    Can't leave, Can't leave
+    Aren't you glad?
+    Can't leave, Can't leave
+    Aren't you glad?
+    Can't leave, Can't leave
+    Aren't you glad?
+
+    @@ [SoundCloud lyrics](https://soundcloud.com/splitsuns/indomitable)
+
+    Call me when you answer
+    Slowly moving like the rage that's
+    Slipping through my soul
+    Hold me, leave this planet
+    Kill me, like somebody else that’s
+    Trying to control
+
+    I'm here, I'm free
+    From this, indomitable
+    We're live, so here
+    I am, indomitable
+
+    [unintelligible whispering]
+
+    Making sense of something
+    Wriggling through the outer wilds
+    Are you here with me?
+    Tear down every fraction
+    Growing through a hell that faded
+    Into something more
+
+    ANOTHER NIGHT
+    ANOTHER CORPSE
+    ANOTHER DEAD SIDESHOW
+    NEW BLOOD ON MY OLD SHOES
+    BLOOD ON THE CANVAS
+    MY HEAD ON A PIKE
+    CHEERING FOR MY DEATH
+
+    CAN'T LEAVE, CAN'T LEAVE
+    CAN'T LEAVE, CAN'T LEAVE
+    CAN'T LEAVE, CAN'T LEAVE
+    CAN'T LEAVE, CAN'T LEAVE
+    CAN'T LEAVE, CAN'T LEAVE
+    CAN'T LEAVE, CAN'T LEAVE
+    CAN'T LEAVE, CAN'T LEAVE
+    CAN'T LEAVE, CAN'T LEAVE
+
+    Can't leave, can't leave
+    Aren't you glad?
+    Can't leave, can't leave
+    Aren't you glad?
+    Can't leave, can't leave
+    Aren't you glad?
+    Can't leave, can't leave
+    Aren't you glad?
+    Can't leave, can't leave
+    Aren't you glad?
+    Can't leave, can't leave
+    Aren't you glad--
+Commentary: |-
+    <i>SplitSuns:</i> ([SoundCloud description](https://soundcloud.com/splitsuns/indomitable), 9/6/2022)
+
+    Here is the first song of mine for Vast Error Volume 5! This is my first track on Side 1. It's a hard hitting industrial rock piece for Taz, done in a [[artist:nine-inch-nails]] sort of style. I deliberately pushed myself far out of my comfort zone with this track, as it's not a style I am used to. It was originally composed as an instrumental, but I decided to add vocals with [[artist:rom-m|Rom]] and [[artist:castigadora|Julia's]] aid. Their assistance was invaluable!
+Crediting Sources: |-
+    @@ [Bandcamp about blurb](https://vasterror.bandcamp.com/track/indomitable)
+
+    Music by [[artist:splitsuns]], Lyrics, vocals and additional production by [[artist:rom-m]] and [[artist:castigadora]], Art by [[artist:tyson-northcutt]]
+
+    <i>SplitSuns:</i> ([SoundCloud description](https://soundcloud.com/splitsuns/indomitable), 9/6/2022)
+
+    Lyrics, vocals, and additional production by [[artist:rom-m]] and [[artist:castigadora]].
+    Artwork by [[artist:tyson-northcutt]].
+    Thanks to [[artist:austinado|austinado]] for coming up with the song's name.
+Referencing Sources: |-
+    @@ [Bandcamp about blurb](https://vasterror.bandcamp.com/track/indomitable)
+
+    Includes samples from:
+
+    Machine Girl- [[MCHNGRL VS WLFGRL]]<br>
+    Disturbed- [[Down With the Sickness]]
+
+    <i>SplitSuns:</i> ([SoundCloud description](https://soundcloud.com/splitsuns/indomitable), 9/6/2022)
+
+    Samples:<br>
+    Machine Girl - [[MCHNGRL VS WLFGRL]]<br>
+    Disturbed - [[Down With the Sickness]]<br>
+    Plus a couple of secrets, too...
 ---
 Track: End Scene
+Bandcamp Track ID: 1725990200
 Duration: 2:09
 Artists:
 - Gryotharian
 Cover Artists:
 - acidwarfare
+Art Tags:
+- Arcjec (Vast Error)
+- Taz (Vast Error)
+- Taz's lusus (Vast Error)
+- Laivan (Vast Error)
+- Ellsee (Vast Error)
 URLs:
 - https://vasterror.bandcamp.com/track/end-scene
+- https://www.youtube.com/watch?v=HeS5oK7R3ck
 Referenced Tracks:
 - Curtain Call
 ---
 Track: Dark Mirror
+Bandcamp Track ID: 2100144037
 Duration: 2:56
 Artists:
 - Rabooski
 Cover Artists:
 - Olschu
+Art Tags:
+- Calder (Vast Error)
 URLs:
 - https://vasterror.bandcamp.com/track/dark-mirror
+- https://soundcloud.com/rab-cant-think-of-a-url/dark-mirror
 Referenced Tracks:
 - track:oversaturated-vast-error
 ---
 Track: A Narrative Force
+Bandcamp Track ID: 63377082
 Duration: 2:11
 Artists:
 - Rom M
 Cover Artists:
 - temzias
+Art Tags:
+- White Noise (Vast Error)
 URLs:
 - https://vasterror.bandcamp.com/track/a-narrative-force
+- https://www.youtube.com/watch?v=v4TBGa-rF_g
+- https://soundcloud.com/romm_music/a-narrative-force
 Referenced Tracks:
-- Waltz in the Static Void
+- Waltz In The Static Void
 ---
 Track: Three Minutes To Midnight
+Bandcamp Track ID: 4017587205
 Duration: 5:14
 Artists:
 - Cerulean
-Cover Artists:
-- hematophagys
+Track Artwork:
+- Artists:
+  - hematophagys
+  Tags:
+  - Sova (Vast Error)
+  - Murrit (Vast Error)
+  - Taz (Vast Error)
+  - Occeus (Vast Error)
+  - Calder (Vast Error)
+  - Laivan (Vast Error)
+  - Dismas (Vast Error)
+  - Serpaz (Vast Error)
+  - Arcjec (Vast Error)
+  - Ellsee (Vast Error)
+- Label: Alternate art
+  Directory: alternate
+  Source: album download
+  Artists:
+  - hematophagys
+  Tags:
+  - Sova (Vast Error)
+  - Albion (Vast Error)
+  - Jentha (Vast Error)
 URLs:
 - https://vasterror.bandcamp.com/track/three-minutes-to-midnight
+- https://soundcloud.com/ctza/three-minutes-to-midnight
 ---
 Track: Signal To Noise
+Bandcamp Track ID: 2201137769
 Duration: 2:56
 Artists:
 - Teegarden
 Cover Artists:
 - limeviper
+Art Tags:
+- Arcjec (Vast Error)
+- White Noise (Vast Error)
+- Ellsee (Vast Error)
+- The Static (Vast Error)
 URLs:
 - https://vasterror.bandcamp.com/track/signal-to-noise
 ---
 Track: Searching For Answers
+Bandcamp Track ID: 3021022518
 Duration: 6:32
 Artists:
 - SplitSuns
 Cover Artists:
 - Xamag
+Art Tags:
+- Albion (Vast Error)
+- LoAaR (Vast Error)
+- LoMaM (Vast Error)
+- LoSaF (Vast Error)
+- LoTGaS (Vast Error)
+- LoVaT (Vast Error)
+- LoBaG (Vast Error)
+- LoCaD (Vast Error)
+- LoGaG (Vast Error)
+- LoLaS (Vast Error)
+- LoMaQ (Vast Error)
+- LoWaR (Vast Error)
+- LoDaL (Vast Error)
 URLs:
 - https://vasterror.bandcamp.com/track/searching-for-answers
+- https://soundcloud.com/splitsuns/searching-for-answers
+Commentary: |-
+    <i>SplitSuns:</i> ([SoundCloud description](https://soundcloud.com/splitsuns/searching-for-answers))
+
+    Here is the second song of mine for Vast Error: Volume 5! This is my second track on Side 1. I originally made this piece back in January 2020 as an ode to [[artist:oneohtrix-point-never|Oneohtrix Point Never's]] early progressive electronic style (although a little more maximalist). It was meant to be released on a solo EP, but thanks to the pandemic that never quite materialized. I always loved the track, though, and when time came for work on Volume 5 to begin I decided to throw it on the album. I still consider it to be one of my best songs.
+
+    <i>SplitSuns:</i> ([SoundCloud description](https://soundcloud.com/splitsuns/searching-for-answers), 1/6/2020)
+
+    "What once was is now lost."
+
+    I've had [[artist:oneohtrix-point-never]] stuck in my head for the last few months so this is my synthesis of his ideas in music form. Shoutout to Returnal and Memory Vague for helping me through finals.
+
+    Going to try and release an EP before the year's over. This will be on it, as well as another song I've published here and some others in progress.
 ---
 Track: Fresh Start
+Bandcamp Track ID: 2598919858
 Duration: 4:32
 Artists:
 - Cristata
 Cover Artists:
 - yakumos
+Art Tags:
+- Ellsee (Vast Error)
+- LoVaT (Vast Error)
 URLs:
 - https://vasterror.bandcamp.com/track/fresh-start
 Referenced Tracks:
@@ -322,39 +685,52 @@ Referenced Tracks:
 - Invigorated Wasteland
 ---
 Track: Torchlight
-Directory: torchlight-vast-error
+Suffix Directory: true
 Always Reference By Directory: true
+Bandcamp Track ID: 3848199137
 Duration: 2:10
 Artists:
 - Rainy
 Cover Artists:
 - halcyotis
+Art Tags:
+- Jentha (Vast Error)
+- LoTGaS (Vast Error)
 URLs:
 - https://vasterror.bandcamp.com/track/torchlight
+Referenced Tracks:
+- Torchlight [Beta]
 Commentary: |-
-    <i>Rainy:</i> ([YouTube description](https://www.youtube.com/watch?v=PKqRYTXaLiQ), excerpt)
+    <i>Rainy:</i> ([YouTube description](https://www.youtube.com/watch?v=PKqRYTXaLiQ))
 
-    Okay so. this song had a bit of a troubled development. For various reasons, this song went through like 3-4 different iterations before it became the song you’re hearing now. More so, this final version of the song was almost completely written 48 hours before the album came out. Despite all of that however, Torchlight probably one of my favorite songs I’ve ever written at up to this point. In terms of inspiration for this track, I took influence from the songs [[track:softly|“Softly”]] and [[track:stellarum-salve|“Stellarum Salve”]] by RJ Lake. In addition, I also drew inspiration from the song [“Shanghai”](https://www.youtube.com/watch?v=-01sgnVgkRc) by King Gizzard and the Lizard Wizard. I wanted this song to be bright, saccharine and little cute like those songs I mentioned previously because I felt that vibe fit Jentha perfectly. I’m pretty proud of this one not just because of how I was able to write this in such a short period of time but also because the song gave me an avenue to experiment with synthpop production for the first time. For that I will probably always love this song despite the issues.
+    Okay so. this song had a bit of a troubled development. For various reasons, this song went through like 3-4 different iterations before it became the song you’re hearing now. More so, this final version of the song was almost completely written 48 hours before the album came out. Despite all of that however, Torchlight probably one of my favorite songs I’ve ever written at up to this point. In terms of inspiration for this track, I took influence from the songs [[“Softly”]] and [[“Stellarum Salve”]] by RJ Lake. In addition, I also drew inspiration from the song [“Shanghai”](https://www.youtube.com/watch?v=-01sgnVgkRc) by King Gizzard and the Lizard Wizard. I wanted this song to be bright, saccharine and little cute like those songs I mentioned previously because I felt that vibe fit Jentha perfectly. I’m pretty proud of this one not just because of how I was able to write this in such a short period of time but also because the song gave me an avenue to experiment with synthpop production for the first time. For that I will probably always love this song despite the issues.
 ---
 Track: Rashomon Effect
+Bandcamp Track ID: 1835988291
 Duration: 2:54
 Artists:
 - slime
 Cover Artists:
 - Ka
+Art Tags:
+- White Noise (Vast Error)
 URLs:
 - https://vasterror.bandcamp.com/track/rashomon-effect
 Referenced Tracks:
-- Waltz in the Static Void
+- Waltz In The Static Void
 - Commercial Break
 ---
 Track: 'VI-rulent VI-ndication'
+Bandcamp Track ID: 347869506
 Duration: 3:40
 Artists:
 - Grace Medley
 Cover Artists:
 - Cedar
 Cover Art File Extension: jpg
+Art Tags:
+- Calder (Vast Error)
+- Void
 URLs:
 - https://vasterror.bandcamp.com/track/vi-rulent-vi-ndication
 Referenced Tracks:
@@ -362,6 +738,12 @@ Referenced Tracks:
 - Negative Feedback
 ---
 Track: 'Mx. Misery'
+Additional Names:
+- Name: >-
+    Mx. Misery (Single)
+  Annotation: >-
+    [YouTube title](https://www.youtube.com/watch?v=VD2JYejbaog)
+Bandcamp Track ID: 3999115554
 Duration: 7:10
 Artists:
 - Ephemerald
@@ -369,13 +751,17 @@ Artists:
 Cover Artists:
 - RAMGODD
 Cover Art File Extension: jpg
+Art Tags:
+- Murrit (Vast Error)
 Referenced Tracks:
-- HEAT
+- Murrit's Theme
+- Commercial Break
+- track:heat-brock-hampton
 - Andro
 - JPEGMAFIA TYPE BEAT
 - track:miserlou
 - Dissolved Girl
-- Stem / Long Stem
+- stem / long stem
 - Star Fruits Surf Rider
 - Sorrow In a Pacifist Pillbox
 - We Were a Small But Peaceful Community
@@ -384,7 +770,7 @@ Referenced Tracks:
 - The Number Song
 - track:masodik-galamb
 - Venus Mansion
-- Piece of My love
+- Piece of My Love
 - Tranz
 - Vaudeville Villain
 - Blammed
@@ -420,7 +806,7 @@ Referenced Tracks:
 - The Tourist
 - Sad Machine
 - Bending Sky
-- Nocturne
+- track:nocturne
 - track:godzilla-blue-oyster-cult
 - Frankenstein
 - No Reptiles
@@ -448,12 +834,13 @@ Referenced Tracks:
 - Don't Look Back in Anger
 - how to lie
 - The Downward Spiral
+- track:glimpses-of-perfection
 - Ultraviolent Junglist
 - The Reverse Will
 - Frontier Psychiatrist
 - The Wolf
 - Bomber Barbara
-- Go With the Flow
+- Go With The Flow
 - Panic Switch
 - Personal Jesus
 - The Headmaster Ritual
@@ -468,8 +855,10 @@ Referenced Tracks:
 - Life Should Be Easy
 - 1-800-WORSHIP
 - kodak moment
+- Thriller
 - Spotlight
 - One More Time
+- I Feel Sick
 - someone else
 - Boss Mode
 - track:intro-c418
@@ -477,7 +866,7 @@ Referenced Tracks:
 - Does It Look Like I'm Here?
 - Jesus Forgive Me, I Am A Thot
 - Dumping Core
-- Baby Blue
+- track:baby-blue-badfinger
 - Astronaut in the Ocean
 - Do What I Say (Wanna Fade Away)
 - With No Fear
@@ -486,27 +875,27 @@ Referenced Tracks:
 - Mouse Trap
 - Wagering Lights
 - T69 Collapse
-- Implosion
-- track:father-it-follows
-- For Reverend Green
-- Murrit's Theme
-- Commercial Break
 - Sortir
 - Pandora
-- Mind in the Shutter
+- Minute To Win It
+- Mind In The Shutter
 - Albion's Theme
-- Hound Dog
+- track:hound-dog-vast-error
 - DEAD 2 RIGHTS
 - That's Right!
-- Road to Recovery
+- Road To Recovery
 - Gaiaeon (Outro)
 - corruptedcultist
 - Six By Six
 - Pursuit of Happiness
 - Blood Right
-- Made for Spades
+- Made For Spades
 - track:corporate-vast-error
 - Two Sweeps Older
+- Implosion
+- track:father-it-follows
+- For Reverend Green
+- Negative Feedback
 # Sampled Tracks:
 # - Sound Effects from Jerma985
 # - no59.ogg from Umineko When They Cry
@@ -517,16 +906,410 @@ Referenced Tracks:
 # - Dialogue from Breaking Bad
 URLs:
 - https://vasterror.bandcamp.com/track/mx-misery
+- https://www.youtube.com/watch?v=VD2JYejbaog
+- https://soundcloud.com/ephemeralemerald/mx-misery
+Commentary: |-
+    <i>Ephemerald:</i> ([SoundCloud description](https://soundcloud.com/ephemeralemerald/mx-misery), 9/6/2022)
+
+    For my inaugural Vast Error outing, I made a Murrit-themed song out of other songs! Some are songs I really love, some are linked to Murrit, some are linked to the other trolls, and others are Vast Error songs themselves... See how many you can spot!
+
+    The song is based around the lead-up to the End of Act 2. We start with Murrit's braggadocio, followed by their heated conversation with Metatron, and passages centered around the main cast while Murrit reflects on being their unofficial guardian. But, just as Murrit recounts the ritual he saw that went wrong, forces beyond the static intervene...
+
+    I thought of making a song around looping [[track:miserlou]] back in January 2021, and had to work for many months to get my skills to the level I needed. Since I used Audacity, I had to do a lot of guesswork for timing and applied a lot of effects to various samples, but in the end, I pulled it off. I hope you enjoy!
+
+    <i>Ephemerald:</i> ([YouTube description](https://www.youtube.com/watch?v=VD2JYejbaog), 1/1/2023)
+
+    Oh, the misery.
+Referencing Sources: |-
+    <i>Ephemerald:</i> ([YouTube description](https://www.youtube.com/watch?v=VD2JYejbaog), 1/1/2023)
+
+    SAMPLES USED:<br>
+    SplitSuns — [[track:murrits-theme|Murrit’s Theme]]<br>
+    SplitSuns — [[track:commercial-break]]<br>
+    BROCKHAMPTON — [[track:heat-brock-hampton|HEAT]]<br>
+    Oneohtrix Point Never — [[track:andro]]<br>
+    JPEGMAFIA — [[JPEGMAFIA TYPE BEAT]]
+
+    Dick Dale — [[track:miserlou]]<br>
+    Massive Attack — [[Dissolved Girl]]<br>
+    DJ Shadow — [[track:stem-long-stem|Stem / Long Stem]]<br>
+    Cornelius — [[Star Fruits Surf Rider]]<br>
+    NEUPINK — [[Sorrow in a Pacifist Pillbox]]<br>
+    Disasterpeace — [[We Were a Small But Peaceful Community]]<br>
+    Carpenter Brut — [[Turbo Killer]]<br>
+    Supertramp — [[track:gone-hollywood]]
+
+    Dick Dale — [[track:miserlou]]<br>
+    DJ Shadow — [[The Number Song]]<br>
+    Venetian Snares — [[Második Galamb]]<br>
+    Jukio Kallio — [[track:venus-mansion|Venuz Mansion]]<br>
+    Guy — [[Piece of My Love]]<br>
+    Gorillaz — [[Tranz]]<br>
+    Carpenter Brut — [[Turbo Killer]]<br>
+    Viktor Vaughn — [[Vaudeville Villain]]<br>
+    KawaiiSprite — [[Blammed]]<br>
+    Danny Brown — [[Really Doe]]<br>
+    Nine Inch Nails — [[Mr. Self Destruct]]<br>
+    Super Paper Mario — [[The Ultimate Show]]<br>
+    Jane Remover — [[your clothes]]<br>
+    Disasterpeace — [[The Refiner’s Fire]]<br>
+    Darren Korb — [[Slinger’s Song]]<br>
+    Aphex Twin — [[Cock/ver10]]<br>
+    Joonas Turner — [[Where the Guns At]]<br>
+    Jane Remover — [[pretender]]<br>
+    Oneohtrix Point Never — [[Nil Admirari]]<br>
+    BROCKHAMPTON — [[BOOGIE]]<br>
+    Daniel Saylor — [[Crossing Paths]]<br>
+    leroy — [[move for me & the penultimate dagger]]<br>
+    Vektroid — [[Hard Toys]]<br>
+    SplitSuns — [[Arcjec’s Theme]]<br>
+    MF DOOM — [[Rapp Snitch Knishes]]<br>
+    Tyler, the Creator — [[EARFQUAKE]]<br>
+    Childish Gambino — [[track:riot-childish-gambino]]<br>
+    JPEGMAFIA — [[track:bald-jpegmafia|BALD!]]
+
+    Carpenter Brut — [[Turbo Killer]]<br>
+    Godspeed You! Black Emperor — [[track:static-gybe]]<br>
+    Machine Girl — [[A Decent Man]]<br>
+    Dick Dale — [[track:miserlou]]<br>
+    Daft Punk — [[track:aerodynamic-daft-punk]]<br>
+    Oneohtrix Point Never — [[Andro]]<br>
+    Marianas Trench — [[Masterpiece Theatre III]]<br>
+    Queen — [[The Prophet’s Song]]<br>
+    MGMT — [[Little Dark Age]]<br>
+    deadmau5 & Gerard Way — [[Professional Griefers]]<br>
+    death’s dynamic shroud — [[Judgment Bolt]]<br>
+    Oneohtrix Point Never — [[Physical Memory]]
+
+    Dick Dale — [[track:miserlou]]<br>
+    Tom Petty — [[Runnin’ Down a Dream]]<br>
+    Death Grips — [[Up My Sleeves]]<br>
+    Radiohead — [[The Tourist]]<br>
+    Porter Robinson — [[Sad Machine]]<br>
+    Peter Adams — [[Bending Sky]]<br>
+    Supertramp — [[Gone Hollywood]]<br>
+    Gorillaz — [[Tranz]]<br>
+    Aaron Cherof — [[track:nocturne]]<br>
+    Blue Öyster Cult — [[track:godzilla-blue-oyster-cult]]<br>
+    Edgar Winter Group — [[Frankenstein]]<br>
+    Everything Everything — [[No Reptiles]]<br>
+    Radiohead — [[Just]]<br>
+    Anamanaguchi — [[The Dark One]]<br>
+    The Smashing Pumpkins — [[Here Is No Why]]<br>
+    Tame Impala — [[Feels Like We Only Go Backwards]]<br>
+    glass beach — [[bone skull]]<br>
+    Madeon — [[track:ok-madeon|OK]]<br>
+    Madeon — [[Imperium]]<br>
+    Madeon — [[Pay No Mind]]<br>
+    Andy Stott — [[No Surrender]]<br>
+    Mystery Skulls — [[Magic]]<br>
+    Lights — [[Quiet]]<br>
+    Ridiculon — [[track:everlasting-hymn-cathedral|Everlasting Hymn]]<br>
+    Lena Raine — [[Confronting Myself]]<br>
+    Massive Attack — [[track:teardrop-massive-attack]]<br>
+    Röyksopp — [[In Space]]<br>
+    Sweet — [[Ballroom Blitz]]<br>
+    Kero Kero Bonito — [[Make Believe]]<br>
+    OK Go — [[Obsession]]<br>
+    Neil Cicierega — [[Space Monkey Mafia]]<br>
+    Beck — [[Loser]]<br>
+    Two Door Cinema Club — [[What You Know]]<br>
+    Oasis — [[Don’t Look Back in Anger]]<br>
+    Jane Remover — [[how to lie]]<br>
+    Nine Inch Nails — [[The Downward Spiral]]<br>
+    SplitSuns — [[track:glimpses-of-perfection|Glimpses of Perfection]]<br>
+    Venetian Snares — [[Ultraviolent Junglist]]<br>
+    Akira Yamaoka — [[The Reverse Will]]<br>
+    The Avalanches — [[Frontier Psychiatrist]]<br>
+    SIAMES — [[The Wolf]]<br>
+    Hideki Naganuma — [[Bomber Barbara]]<br>
+    Queens of the Stone Age — [[Go With the Flow]]<br>
+    Silversun Pickups — [[Panic Switch]]<br>
+    Depeche Mode — [[Personal Jesus]]<br>
+    The Smiths — [[The Headmaster Ritual]]<br>
+    Radiohead — [[Electioneering]]<br>
+    The Simpsons — [[Deep Deep Trouble]]<br>
+    Talking Heads — [[The Great Curve]]<br>
+    Travis Scott — [[SICKO MODE]]<br>
+    Cheap Dinosaurs — [[Rootie]]<br>
+    BROCKHAMPTON — [[track:heat-brock-hampton|HEAT]]<br>
+    Slint — [[Good Morning, Captain]]<br>
+    Boris — [[Feedbacker, Pt. 4]]<br>
+    Clarence Clarity — [[Become Death]]
+
+    death’s dynamic shroud — [[Life Should Be Easy]]<br>
+    Dialogue from Jerma985  (“D’oh”)<br>
+    Clarence Clarity — [[1-800-WORSHIP]]<br>
+    Jane Remover — [[kodak moment]]<br>
+    Carpenter Brut — [[Turbo Killer]]<br>
+    Michael Jackson — [[Thriller]]<br>
+    Umineko: When They Cry — no59.ogg<br>
+    Jessie Ware — [[Spotlight]]<br>
+    Daft Punk — [[One More Time]]<br>
+    Danganronpa: Trigger Happy Havoc — Default Text Sound<br>
+    VRTHLVN — [[I Feel Sick]]<br>
+    Audio from Chicken Little<br>
+    father2006 — [[someone else]]<br>
+    Supertramp — [[Gone Hollywood]]<br>
+    Knife Party — [[Boss Mode]]<br>
+    C418 — [[track:intro-c418]]<br>
+    Nine Inch Nails — [[The Downward Spiral]]<br>
+    Santana — [[track:smooth-santana]]<br>
+    Godspeed You! Black Emperor — [[track:static-gybe]]<br>
+    Dialogue from Bojack Horseman (“Let’s Find Out”)<br>
+    Emeralds — [[Does it Look Like I’m Here?]]<br>
+    JPEGMAFIA — [[Jesus Forgive Me, I Am A Thot]]<br>
+    Gretchen Bender — [[Dumping Core]]<br>
+    Dialogue from Pulp Fiction<br>
+    Badfinger — [[track:baby-blue-badfinger|Baby Blue]]<br>
+    Masked Wolf — [[Astronaut in the Ocean]]<br>
+    Boris — [[Feedbacker, Pt. 4]]<br>
+    7HL — [[Do What I Say (Wanna Fade Away)]]<br>
+    Clarence Clarity — [[With No Fear]]<br>
+    Gnarls Barkley — [[track:crazy-gnarls-barkley]]<br>
+    Kikuo — [[Festival of the Dark]]<br>
+    Ride — [[Mouse Trap]]<br>
+    Disasterpeace — [[Wagering Lights]]<br>
+    Aphex Twin — [[T69 Collapse]]<br>
+    Dialogue from Breaking Bad (“Crawl Space”)
+
+    Husr — [[track:sortir]]<br>
+    Oneohtrix Point Never — [[Nil Admirari]]<br>
+    pragmaticNihilist — [[track:pandora-vast-error]]<br>
+    SplitSuns — [[track:commercial-break]]<br>
+    SplitSuns — [[Minute to Win It]]<br>
+    Cryptanark — [[Mind in the Shutter]]<br>
+    power464646 — [[Albion’s Theme]]<br>
+    sympolite — [[track:hound-dog-vast-error]]<br>
+    Rainy — [[DEAD 2 RIGHTS]]<br>
+    pragmaticNihilist — [[That’s Right!]]<br>
+    votl — [[Road to Recovery]]<br>
+    CASTIGADORA — [[track:gaiaeon-outro|Gaiaeon]]<br>
+    Rom M — [[corruptedcultist]]<br>
+    Viridian — [[Six By Six]]<br>
+    SplitSuns — [[track:glimpses-of-perfection|Glimpses of Perfection]]<br>
+    VeritasUnae & dbnet — [[Pursuit of Happiness]]<br>
+    psithurist — [[track:blood-right]]<br>
+    Cerulean — [[Made for Spades]]<br>
+    Moonsweater — [[track:corporate-vast-error]]<br>
+    Rom M — [[Two Sweeps Older]]<br>
+    Fax Gang — [[Implosion]]<br>
+    Disasterpeace — [[track:father-it-follows|Father]]<br>
+    slime — [[Negative Feedback]]
+
+    <i>Ephemerald:</i> (["MX. MISERY SAMPLE LIST"](https://pastebin.com/c6c4MQH5) via [SoundCloud description](https://soundcloud.com/ephemeralemerald/mx-misery), 9/6/2022)
+
+    Since the song is split into multiple parts, I have each part listed separately. If a sample appears in multiple parts, I list it multiple times. Oh, and fair warning: there are at least three uncredited samples I won't be listing, either for secrecy's sake or because they'd be literally impossible to find. Otherwise, I assure you -- every single sample listed here is actually in the song.
+
+    \[[0:00 - 0:12]]<br>
+    SplitSuns — [[Murrit’s Theme]]<br>
+    SplitSuns — [[Commercial Break]]<br>
+    BROCKHAMPTON — [[track:heat-brock-hampton|HEAT]]<br>
+    Oneohtrix Point Never — [[Andro]]<br>
+    JPEGMAFIA — [[JPEGMAFIA TYPE BEAT]]
+
+    \[[0:12 - 0:46]]<br>
+    Dick Dale — [[track:miserlou|Miserlou]]<br>
+    Massive Attack — [[Dissolved Girl]]<br>
+    DJ Shadow — [[Stem / Long Stem]]<br>
+    Cornelius — [[Star Fruits Surf Rider]]<br>
+    NEUPINK — [[Sorrow in a Pacifist Pillbox]]<br>
+    Disasterpeace — [[We Were a Small But Peaceful Community]]<br>
+    Carpenter Brut — [[Turbo Killer]]<br>
+    Supertramp — [[Gone Hollywood]]
+
+    \[[0:46-1:52]]<br>
+    Dick Dale — [[track:miserlou|Miserlou]]<br>
+    DJ Shadow — [[The Number Song]]<br>
+    Venetian Snares — [[Második Galamb]]<br>
+    Jukio Kallio — [[track:venus-mansion|Venuz Mansion]]<br>
+    Guy — [[Piece of My Love]]<br>
+    Gorillaz — [[Tranz]]<br>
+    Carpenter Brut — [[Turbo Killer]]<br>
+    Viktor Vaughn — [[Vaudeville Villain]]<br>
+    KawaiiSprite — [[Blammed]]<br>
+    Danny Brown — [[Really Doe]]<br>
+    Nine Inch Nails — [[Mr. Self Destruct]]<br>
+    Super Paper Mario — [[The Ultimate Show]]<br>
+    Jane Remover — [[your clothes]]<br>
+    Disasterpeace — [[The Refiner’s Fire]]<br>
+    Darren Korb — [[Slinger’s Song]]<br>
+    Aphex Twin — [[Cock/ver10]]<br>
+    Joonas Turner — [[Where the Guns At]]<br>
+    Jane Remover — [[pretender]]<br>
+    Oneohtrix Point Never — [[Nil Admirari]]<br>
+    BROCKHAMPTON — [[BOOGIE]]<br>
+    Daniel Saylor — [[Crossing Paths]]<br>
+    leroy — [[move for me & the penultimate dagger]]<br>
+    Vektroid — [[Hard Toys]]<br>
+    SplitSuns — [[Arcjec’s Theme]]<br>
+    MF DOOM — [[Rapp Snitch Knishes]]<br>
+    Tyler, the Creator — [[EARFQUAKE]]<br>
+    Childish Gambino — [[track:riot-childish-gambino|Riot]]<br>
+    JPEGMAFIA — [[track:bald-jpegmafia|BALD!]]
+
+    \[[1:52-2:54]]<br>
+    Carpenter Brut — [[Turbo Killer]]<br>
+    Godspeed You! Black Emperor — [[track:static-gybe|Static]]<br>
+    Machine Girl — [[A Decent Man]]<br>
+    Dick Dale — [[track:miserlou|Miserlou]]<br>
+    Daft Punk — [[track:aerodynamic-daft-punk|Aerodynamic]]<br>
+    Oneohtrix Point Never — [[Andro]]<br>
+    Marianas Trench — [[Masterpiece Theatre III]]<br>
+    Queen — [[The Prophet’s Song]]<br>
+    MGMT — [[Little Dark Age]]<br>
+    deadmau5 & Gerard Way — [[Professional Griefers]]<br>
+    death’s dynamic shroud — [[Judgment Bolt]]<br>
+    Oneohtrix Point Never — [[Physical Memory]]
+
+    \[[2:54-5:46]]<br>
+    Dick Dale — [[track:miserlou|Miserlou]]<br>
+    Tom Petty — [[Runnin’ Down a Dream]]<br>
+    Death Grips — [[Up My Sleeves]]<br>
+    Radiohead — [[The Tourist]]<br>
+    Porter Robinson — [[Sad Machine]]<br>
+    Peter Adams — [[Bending Sky]]<br>
+    Supertramp — [[Gone Hollywood]]<br>
+    Gorillaz — [[Tranz]]<br>
+    Aaron Cherof — [[track:nocturne|Nocturne]]<br>
+    Blue Öyster Cult — [[track:godzilla-blue-oyster-cult|Godzilla]]<br>
+    Edgar Winter Group — [[Frankenstein]]<br>
+    Everything Everything — [[No Reptiles]]<br>
+    Radiohead — [[Just]]<br>
+    Anamanaguchi — [[The Dark One]]<br>
+    The Smashing Pumpkins — [[Here Is No Why]]<br>
+    Tame Impala — [[Feels Like We Only Go Backwards]]<br>
+    glass beach — [[bone skull]]<br>
+    Madeon — [[track:ok-madeon|OK]]<br>
+    Madeon — [[Imperium]]<br>
+    Madeon — [[Pay No Mind]]<br>
+    Andy Stott — [[No Surrender]]<br>
+    Mystery Skulls — [[Magic]]<br>
+    Lights — [[Quiet]]<br>
+    Ridiculon — [[track:everlasting-hymn-cathedral|Everlasting Hymn]]<br>
+    Lena Raine — [[Confronting Myself]]<br>
+    Massive Attack — [[track:teardrop-massive-attack|Teardrop]]<br>
+    Röyksopp — [[In Space]]<br>
+    Sweet — [[Ballroom Blitz]]<br>
+    Kero Kero Bonito — [[Make Believe]]<br>
+    OK Go — [[Obsession]]<br>
+    Neil Cicierega — [[Space Monkey Mafia]]<br>
+    Beck — [[Loser]]<br>
+    Two Door Cinema Club — [[What You Know]]<br>
+    Oasis — [[Don’t Look Back in Anger]]<br>
+    Jane Remover — [[how to lie]]<br>
+    Nine Inch Nails — [[The Downward Spiral]]<br>
+    SplitSuns — [[Murrit’s Theme]]<br>
+    SplitSuns — [[Commercial Break]]<br>
+    BROCKHAMPTON — [[track:heat-brock-hampton|HEAT]]<br>
+    Oneohtrix Point Never — [[Andro]]<br>
+    SplitSuns — [[track:glimpses-of-perfection|Glimpses of Perfection]]<br>
+    Venetian Snares — [[Ultraviolent Junglist]]<br>
+    Akira Yamaoka — [[The Reverse Will]]<br>
+    The Avalanches — [[Frontier Psychiatrist]]<br>
+    SIAMES — [[The Wolf]]<br>
+    Hideki Naganuma — [[Bomber Barbara]]<br>
+    Queens of the Stone Age — [[Go With the Flow]]<br>
+    Silversun Pickups — [[Panic Switch]]<br>
+    Depeche Mode — [[Personal Jesus]]<br>
+    The Smiths — [[The Headmaster Ritual]]<br>
+    Radiohead — [[Electioneering]]<br>
+    The Simpsons — [[Deep Deep Trouble]]<br>
+    Talking Heads — [[The Great Curve]]<br>
+    Travis Scott — [[SICKO MODE]]<br>
+    Cheap Dinosaurs — [[Rootie]]<br>
+    BROCKHAMPTON — [[track:heat-brock-hampton|HEAT]]<br>
+    Slint — [[Good Morning, Captain]]<br>
+    Boris — [[Feedbacker, Pt. 4]]<br>
+    Clarence Clarity — [[Become Death]]
+
+    \[[5:46-6:13]]<br>
+    death’s dynamic shroud — [[Life Should Be Easy]]<br>
+    Dialogue from Jerma985  (“D’oh”)<br>
+    Clarence Clarity — [[1-800-WORSHIP]]<br>
+    Jane Remover — [[kodak moment]]<br>
+    Carpenter Brut — [[Turbo Killer]]<br>
+    Michael Jackson — [[Thriller]]<br>
+    Umineko: When They Cry — no59.ogg<br>
+    Jessie Ware — [[Spotlight]]<br>
+    Daft Punk — [[One More Time]]<br>
+    Danganronpa: Trigger Happy Havoc — Default Text Sound<br>
+    VRTHLVN — [[I Feel Sick]]<br>
+    Audio from Chicken Little<br>
+    father2006 — [[someone else]]<br>
+    Supertramp — [[Gone Hollywood]]<br>
+    Knife Party — [[Boss Mode]]<br>
+    C418 — [[track:intro-c418|Intro]]<br>
+    Nine Inch Nails — [[The Downward Spiral]]<br>
+    Santana — [[track:smooth-santana|Smooth]]<br>
+    Godspeed You! Black Emperor — [[track:static-gybe|Static]]<br>
+    Dialogue from Bojack Horseman (“Let’s Find Out”)<br>
+    Emeralds — [[Does it Look Like I’m Here?]]<br>
+    JPEGMAFIA — [[Jesus Forgive Me, I Am A Thot]]<br>
+    Gretchen Bender — [[Dumping Core]]<br>
+    Dialogue from Pulp Fiction<br>
+    Badfinger — [[track:baby-blue-badfinger|Baby Blue]]<br>
+    Masked Wolf — [[Astronaut in the Ocean]]<br>
+    Boris — [[Feedbacker, Pt. 4]]<br>
+    7HL — [[Do What I Say (Wanna Fade Away)]]<br>
+    Clarence Clarity — [[With No Fear]]<br>
+    Gnarls Barkley — [[track:crazy-gnarls-barkley|Crazy]]<br>
+    Kikuo — [[Festival of the Dark]]<br>
+    Ride — [[Mouse Trap]]<br>
+    Disasterpeace — [[Wagering Lights]]<br>
+    Aphex Twin — [[T69 Collapse]]<br>
+    Dialogue from Breaking Bad (“Crawl Space”)
+
+    \[[6:13-7:12]]<br>
+    Husr — [[Sortir]]<br>
+    Oneohtrix Point Never — [[Nil Admirari]]<br>
+    pragmaticNihilist — [[Pandora]]<br>
+    SplitSuns — [[Commercial Break]]<br>
+    SplitSuns — [[Minute to Win It]]<br>
+    Cryptanark — [[Mind in the Shutter]]<br>
+    power464646 — [[Albion’s Theme]]<br>
+    sympolite — [[track:hound-dog-vast-error]]<br>
+    Rainy — [[DEAD 2 RIGHTS]]<br>
+    pragmaticNihilist — [[That’s Right!]]<br>
+    votl — [[Road to Recovery]]<br>
+    CASTIGADORA — [[track:gaiaeon-outro|Gaiaeon]]<br>
+    Rom M — [[corruptedcultist]]<br>
+    Viridian — [[Six By Six]]<br>
+    SplitSuns — [[track:glimpses-of-perfection|Glimpses of Perfection]]<br>
+    VeritasUnae & dbnet — [[Pursuit of Happiness]]<br>
+    psithurist — [[Blood Right]]<br>
+    Cerulean — [[Made for Spades]]<br>
+    Moonsweater — [[track:corporate-vast-error|Corporate]]<br>
+    Rom M — [[Two Sweeps Older]]<br>
+    Fax Gang — [[Implosion]]<br>
+    Disasterpeace — [[track:father-it-follows|Father]]<br>
+    Animal Collective — [[For Reverend Green]]<br>
+    slime — [[Negative Feedback]]
 ---
 Track: Negative Feedback
+Bandcamp Track ID: 1181014121
 Duration: 8:43
 Artists:
 - slime
 Cover Artists:
 - riversrequiem
-Cover Art Dimensions: 4464x4314
+Art Tags:
+- Arcjec (Vast Error)
+- Ellsee (Vast Error)
+- Taz (Vast Error)
+- Occeus (Vast Error)
+- Murrit (Vast Error)
+- Dismas (Vast Error)
+- Serpaz (Vast Error)
+- Laivan (Vast Error)
+- Calder (Vast Error)
+- Jentha (Vast Error)
+- Sova (Vast Error)
+- Albion (Vast Error)
+- White Noise (Vast Error)
 Referenced Tracks:
-- The Beast II
+- Negative Feedback [Beta]
+- THE BEAST II
 - Lost Cause
 - Clint Eastwood
 - 'The End of Evangelion - TV Spot #1'
@@ -537,17 +1320,40 @@ URLs:
 - https://vasterror.bandcamp.com/track/negative-feedback
 ---
 Track: Until Next Time
-Directory: until-next-time-vast-error
+Suffix Directory: true
 Always Reference By Directory: true
+Bandcamp Track ID: 2586212499
 Duration: 3:45
 Artists:
 - Rabooski
 Cover Artists:
 - KingDundo
+Art Tags:
+- Sova (Vast Error)
+- Occeus (Vast Error)
+- Rogi (Vast Error)
+- Ellsee (Vast Error)
+- Taz (Vast Error)
+- Calder (Vast Error)
+- Arcjec (Vast Error)
+- Laivan (Vast Error)
+- Edolon (Vast Error)
+- Serpaz (Vast Error)
+- Dismas (Vast Error)
+- Murrit (Vast Error)
+- Jentha (Vast Error)
+- Albion (Vast Error)
+- Sova's hive (Vast Error)
+- Occeus's hive (Vast Error)
+- Calder's hive (Vast Error)
+- LoMaM (Vast Error)
+- Serpaz's hive (Vast Error)
+- Albion's hive (Vast Error)
 URLs:
 - https://vasterror.bandcamp.com/track/until-next-time
+- https://soundcloud.com/rab-cant-think-of-a-url/until-next-time
 ---
-Section: Bonus track
+Aside Section: Bonus track
 ---
 Track: Arcalicious
 Additional Names:
@@ -556,6 +1362,7 @@ Additional Names:
   Annotation: >-
     [Bandcamp](https://vasterror.bandcamp.com/track/bonus-arcalicious),
     album download
+Bandcamp Track ID: 2132026058
 Duration: 4:54
 Artists:
 - Ash Taylor
@@ -564,6 +1371,8 @@ Artists:
 - SplitSuns
 Cover Artists:
 - evilprism
+Art Tags:
+- Arcjec (Vast Error)
 URLs:
 - https://vasterror.bandcamp.com/track/bonus-arcalicious
 - https://www.youtube.com/watch?v=qWhIBaKPC8U
@@ -679,7 +1488,7 @@ Lyrics: |-
     Oh– oh GOD– it's happening again!
     AAA-
 Commentary: |-
-    <i>Ash Taylor:</i> (composer, [YouTube description](https://www.youtube.com/watch?v=qWhIBaKPC8U), excerpt)
+    <i>Ash Taylor:</i> ([YouTube description](https://www.youtube.com/watch?v=qWhIBaKPC8U))
 
     well, i've peaked. time to pack it up
 

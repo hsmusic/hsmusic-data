@@ -5,17 +5,17 @@ Date: April 13, 2012
 Date Added: November 15, 2019
 URLs:
 - https://homestuck.bandcamp.com/album/colours-and-mayhem-universe-a-b
-- https://www.youtube.com/playlist?list=PLD729D6C2BFB4844C
+- https://www.youtube.com/playlist?list=PLnVpmehyaOFbJk29t02T9DPkpAm59HmRZ
 Cover Artists:
 - Shelby Cragg
 Color: '#a5d2e2'
 Groups:
 - group:official
 Art Tags:
-- John
-- Rose
-- Dave
-- Jade
+- John (god tier)
+- Rose (god tier)
+- Dave (god tier)
+- Jade (dog tier)
 - Jane
 - Roxy
 - Dirk
@@ -23,11 +23,20 @@ Art Tags:
 - Lil Cal
 - Thorns of Oglogoth
 - Twin M9 Berettas
+- Junior Battermaster's Bowlbuster Stirring Solution 50000
+- Space (on outfit)
+- Time (on outfit)
+- Time
+- Light (on outfit)
+- Breath (on outfit)
 Banner Artists:
 - Shelby Cragg
 - Niklink (edits for wiki)
 Banner Dimensions: 1100x180
 Banner File Extension: png
+Banner Style: |-
+    --short-banner-alignment: 64%;
+Wallpaper Brightness: 0.85
 Wallpaper Parts:
 - Asset: none
   Style: |-
@@ -35,13 +44,13 @@ Wallpaper Parts:
     opacity: 1;
 - Asset: bg-left.png
   Style: |-
-    background-position-x: calc(1% + 0.5 * min(0px, 100vw - 1380px / 1206px * 100vh));
+    background-position-x: calc(1% + 0.5 * min(0px, 100vw - 1380 / 1206 * 100vh));
     background-size: contain;
     background-repeat: no-repeat;
     opacity: 1;
 - Asset: bg-right.png
   Style: |-
-    background-position-x: calc(99% - 0.5 * min(0px, 100vw - 1380px / 1206px * 100vh));
+    background-position-x: calc(99% - 0.5 * min(0px, 100vw - 1380 / 1206 * 100vh));
     background-size: contain;
     background-repeat: no-repeat;
     opacity: 1;
@@ -60,7 +69,7 @@ Additional Files:
   - CREDITS_B.txt
   - LYRICS_ETC_B.txt
 Commentary: |-
-    <i>Homestuck:</i> ([Bandcamp about blurb](https://web.archive.org/web/20120414114842/https://homestuck.bandcamp.com/album/colours-and-mayhem-universe-b))
+    @@ [Bandcamp about blurb](https://web.archive.org/web/20120414114842/https://homestuck.bandcamp.com/album/colours-and-mayhem-universe-b)
 
     *What Pumpkin Music proudly presents coloUrs and mayhem: Universe B, the second of [[album:coloUrs-and-mayhem-universe-a|TWO albums]] to feature many incredibly fine musicians who haven't had a chance in the limelight until now.*
 
@@ -72,42 +81,42 @@ Commentary: |-
 
     [[flash-act:a6a3|A6A3]] will also begin on 4/13, coinciding with the second installment of coloUrs and mayhem, and the end of Homestuck's third year. Please use the next ten days wisely, mostly by making an effort not to go insane. I recommend distractions.
 
-    <i>Homestuck:</i> ([Bandcamp credits blurb](https://web.archive.org/web/20120414114842/https://homestuck.bandcamp.com/album/colours-and-mayhem-universe-b))
+    @@ [Bandcamp credits blurb](https://web.archive.org/web/20120414114842/https://homestuck.bandcamp.com/album/colours-and-mayhem-universe-b)
 
     Includes tracks by:
 
     [[artist:monobrow]]<br>
     [[artist:david-decou]]<br>
-    [[artist:nathan-h|Nathan "EbonHawk7x" H.]]<br>
-    [[artist:david-ellis|David Ellis (A Lunatic's Daydream)]]<br>
-    [[artist:ryan-ames|Ryan Ames (Nachturne)]]<br>
+    [[artist:nathan-h]]<br>
+    [[artist:david-ellis]]<br>
+    [[artist:buyo]]<br>
     [[artist:plumegeist]]<br>
-    [[artist:elisa-mccabe|Elisa "Moony" McCabe]]<br>
+    [[artist:elisa-mccabe]]<br>
     [[artist:maya-kern]]<br>
     [[artist:shandy]]<br>
     [[artist:clydesdale-edwin]]<br>
     [[artist:brian-schaefer]]<br>
-    [[artist:thomas-ibarra|Thomas Ibarra (AutoDevote, SparksD2145)]]<br>
-    [[artist:eligecos|Gec]]<br>
+    [[artist:thomas-ibarra]]<br>
+    [[artist:eligecos]]<br>
     [[artist:liam-odonnell]]<br>
     [[artist:tristan-scroggins]]<br>
-    [[artist:elliot-colp|Elliot "TheLastBanana" Colp]]<br>
+    [[artist:elliot-colp]]<br>
     [[artist:will-kommor]]<br>
-    [[artist:kris-flacke|Kris "Astartus" Flacke]]<br>
-    [[artist:twirlin-curtis|Solarbear]]<br>
-    [[artist:marcy-nabors|Marcy "Shadolith" Nabors]]<br>
+    [[artist:kris-flacke]]<br>
+    [[artist:twirlin-curtis]]<br>
+    [[artist:marcy-nabors]]<br>
     [[artist:haunter]]<br>
-    [[artist:pixelseph|viaSatellite]] & [[artist:paradiddlesjosh|infiniteKnife]]<br>
-    [[artist:max-wright|Max 'Imbrog' Wright]]<br>
-    [[artist:david-dycus|David "Dirtiest" Dycus]]<br>
-    [[artist:catboss|Mai Yishan (konec0)]]<br>
-    [[artist:elaine-wang|Elaine "OJ" Wang]]<br>
-    [[artist:gabe-stilez|Gabe 'zorg' Stilez]]<br>
-    [[artist:james-roach|James "soselfimportant" Roach]]
+    [[artist:pixelseph]] & [[artist:paradiddlesjosh]]<br>
+    [[artist:max-wright]]<br>
+    [[artist:david-dycus]]<br>
+    [[artist:catboss]]<br>
+    [[artist:elaine-wang]]<br>
+    [[artist:gabe-stilez]]<br>
+    [[artist:james-roach]]
 
     Cover art - [[artist:shelby-cragg]]
-    Mixing, transitions, and contest management – [[artist:toby-fox|Toby “Radiation” Fox]]
-    Special Thanks – [[artist:sarah-fu|Sarahfu]], Liane Behrens
+    Mixing, transitions, and contest management – [[artist:toby-fox]]
+    Special Thanks – [[artist:sarah-fu]], Liane Behrens
 
     Homestuck and associated characters © [[artist:andrew-hussie]]
 
@@ -117,31 +126,34 @@ Section: Side 1
 ---
 Track: ~~SIDE 1~~
 Suffix Directory: true
+Bandcamp Track ID: 191880417
 Artists:
 - Toby Fox
 Duration: 0:08
 URLs:
 - https://homestuck.bandcamp.com/track/universe-b-side-1
-- https://youtu.be/ScD8J0igQwU
+- https://www.youtube.com/watch?v=ScD8J0igQwU
 Referenced Tracks:
 - English
 ---
 Track: Green Ghost
 Additional Names:
 - Cosmic Surgeon (contest-submitted name)
+Bandcamp Track ID: 2103638023
 Artists:
 - Monobrow
 Duration: 5:58
 Color: '#4ac925'
 URLs:
 - https://homestuck.bandcamp.com/track/green-ghost-2
-- https://youtu.be/nx2CqNp16IA
+- https://www.youtube.com/watch?v=nx2CqNp16IA
 - https://soundcloud.com/robobrow/green_ghost
 Cover Artists:
 - artist:kobacake
 Cover Art File Extension: png
 Art Tags:
-- John
+- John (god tier)
+- Firefly Cloud
 - LoWaS
 Referenced Tracks:
 - Doctor
@@ -150,13 +162,13 @@ Referenced Tracks:
 - A Bell is Tolling
 - Terra's Theme
 Sheet Music Files:
-- Title: Piano score by adamus
-  Files:
-  - 'Green Ghost - adamus (piano score).pdf'
+- Title: Piano score
+  Artists: [adamus]
+  Files: [Green Ghost - adamus (piano score).pdf]
 MIDI Project Files:
-- Title: MIDI by adamus
-  Files:
-  - 'Green Ghost - adamus (piano).mid'
+- Title: MIDI
+  Artists: [adamus]
+  Files: [Green Ghost - adamus (piano).mid]
 Commentary: |-
     <i>Monobrow:</i> (via [[media:misc/commentary-collection.txt|early commentary collection]])
 
@@ -169,13 +181,14 @@ Commentary: |-
 Track: Orchid Horror
 Additional Names:
 - Dersite Lament (contest-submitted name)
+Bandcamp Track ID: 1517667217
 Artists:
 - David DeCou
 Duration: 4:07
 Color: '#b536da'
 URLs:
 - https://homestuck.bandcamp.com/track/orchid-horror-2
-- https://youtu.be/ZOVhMJgdIX0
+- https://www.youtube.com/watch?v=ZOVhMJgdIX0
 Cover Artists:
 - Sukka
 Cover Art File Extension: png
@@ -202,30 +215,55 @@ Commentary: |-
 Track: Red Disc
 Additional Names:
 - Ebonyk Attyre (contest-submitted name)
+Bandcamp Track ID: 2816727808
 Artists:
 - Nathan H.
 Duration: 2:52
 Color: '#e00707'
 URLs:
 - https://homestuck.bandcamp.com/track/red-disc-2
-- https://youtu.be/Y4lJcMpYGZk
-Cover Artists:
-- Aurum
-Art Tags:
-- Dave
-- Caledscratch
-- LoHaC
+- https://www.youtube.com/watch?v=Y4lJcMpYGZk
+Track Artwork:
+- Artists:
+  - Aurum
+  Tags:
+  - Dave
+  - Caledscratch
+  - LoHaC
+- Label: Artist's cut
+  Directory: deviantart
+  Attach Above: true
+  Date: June 28, 2011
+  Source: >-
+    [DeviantArt](https://www.deviantart.com/geolu/art/Dave-Strider-215388648)
 Referenced Tracks:
 - Atomyk Ebonpyre
 Commentary: |-
     <i>Nathan H.:</i> (via [[media:misc/commentary-collection.txt|early commentary collection]])
 
     This was the first entry I made for the contest, and likely the one that took me the longest to complete; probably because I was running into walls during transitions while trying to keep whole song congruent. Nonetheless, I think it turned out great. I had a battle between Hephaestus and Dave in mind as I wrote the piece, and took inspiration for it from the first few boss fights in the game Dark Souls.
+
+    <i>Aurum:</i> ([DeviantArt comments](https://www.deviantart.com/geolu/art/Dave-Strider-215388648), 7/3/2011)
+
+    > <i>meteor-echo:</i><br>
+    > 1\. I love your crosshatching technique.<br>
+    > 2\. I love how you color/tint.<br>
+    > 3\. You are pretty damn awesome :>
+
+    Aw, gosh, well thank you! I'm glad you like my colors, I wasn't too sure about those, haha.
+Crediting Sources: |-
+    <i>Aurum:</i> (re: [[media:misc/red-disc-wallpaper.png|fan-made wallpaper]], 11/1/2011)
+
+    > <i>mspawalls:</i><br>
+    > I added the bars and did some slight edits. I’m using it right now.
+
+    lol this one is also mine.  Not originally a wallpaper, but I could make it into one?  (unless people like the feathers idk).  I think the version on my DA is also a little bigger: http://geolu.deviantart.com/art/Dave-Strider-215388648
 ---
 Track: Blue Atom
 Additional Names:
 - The Middle of Something Truly Wonderful (contest-submitted name)
 - Jack and Jade's fantastic corpseparty (working title)
+Bandcamp Track ID: 3878412707
 Artists:
 - David Ellis
 Contributors:
@@ -234,27 +272,34 @@ Duration: 4:46
 Color: '#5c66e8'
 URLs:
 - https://homestuck.bandcamp.com/track/blue-atom-2
-- https://youtu.be/QrB8PrwBIY0
-Cover Artists:
-- Petra K.
-Art Tags:
-- Jade
-- Frogs
+- https://www.youtube.com/watch?v=QrB8PrwBIY0
+Track Artwork:
+- Artists:
+  - Petra K.
+  Tags:
+  - Jade (dog tier)
+  - Frogs
+- Label: Artist's cut
+  Directory: tumblr
+  Attach Above: true
+  Date: March 2, 2012
+  Source: >-
+    [Tumblr](https://sigimigi.tumblr.com/post/18631349704/i-havent-done-a-decent-watercolor-painting-in)
 Referenced Tracks:
 - The Beginning of Something Really Excellent
 Sheet Music Files:
-- Title: Sheet music by OI3L1V1OUS
-  Files:
-  - 'Blue Atom - OI3L1V1OUS.pdf'
-- Title: Bass sheets by Dontrush
-  Files:
-  - 'Blue Atom - Dontrush (bass).pdf'
+- Title: Sheet music
+  Artists: [OI3L1V1OUS]
+  Files: [Blue Atom - OI3L1V1OUS.pdf]
+- Title: Bass sheets
+  Artists: [Dontrush]
+  Files: [Blue Atom - Dontrush (bass).pdf]
 MIDI Project Files:
-- Title: MIDI by Unknown (piano)
-  Files:
-  - 'Blue Atom - Unknown (piano).mid'
+- Title: MIDI (piano)
+  Artists: [Unknown Artist]
+  Files: [Blue Atom - Unknown (piano).mid]
 Commentary: |-
-    <i>David Ellis:</i> (composer, [Tumblr](https://ducksual.tumblr.com/post/21030369047/heh-didnt-expect-radiation-to-actually-put-that), excerpt, 4/13/2012)
+    <i>David Ellis:</i> ([Tumblr](https://ducksual.tumblr.com/post/21030369047/heh-didnt-expect-radiation-to-actually-put-that), 4/13/2012)
 
     <b>Heh. Didn’t expect Radiation to actually put that in.</b>
 
@@ -264,21 +309,19 @@ Commentary: |-
 
     *(Continued in [[track:cyan-beast]])*
 
-    <i>David Ellis:</i> ([Tumblr](https://ducksual.tumblr.com/post/21739915695/cyan-beastblue-atom-commentary), excerpt, 4/24/2012)
+    <i>David Ellis:</i> ([Tumblr](https://ducksual.tumblr.com/post/21739915695/cyan-beastblue-atom-commentary), 4/24/2012)
 
     First off, people seem to have been saying a lot of nice stuff about the two tunes I wrote and I’d just like to say thanks!
 
     I wrote some track commentary for my tunes, thought I’d post it here as I don’t know when/if all the submitted commentary will be posted. Feel free to ask me stuff if there are things about the songs I don’t cover that you want to know about or if you have any recording questions.
 
-    When I started writing the pieces for the contest I knew I wanted one of them to be based around a theme that already existed. Running through a few ideas I landed on doing a kind of jazzy shuffle piece around the main theme from [[track:the-beginning-of-something-really-excellent|'The Beginning of Something Really Excellent’]]. As soon as I hit the first chord with the Rhodes piano it became smooth. The writing process was really quick and the piece was almost completely sketched out on the keyboard in one go. As the piece was intended for Jade - given the use of the earlier theme - I added in a little bass solo.
+    When I started writing the pieces for the contest I knew I wanted one of them to be based around a theme that already existed. Running through a few ideas I landed on doing a kind of jazzy shuffle piece around the main theme from [['The Beginning of Something Really Excellent’]]. As soon as I hit the first chord with the Rhodes piano it became smooth. The writing process was really quick and the piece was almost completely sketched out on the keyboard in one go. As the piece was intended for Jade - given the use of the earlier theme - I added in a little bass solo.
 
     Technical note: Sometimes when I think I've finished writing something I'll find that it's a bit too long and something needs to change, this was one of those times. The sound you hear at 3:53 is the sound of me finding a way to avoid playing an extra intro/verse and tightening up the song a bit. Using almost the same build up heard earlier in the piece and changing the resolution at the end has the added advantage of (hopefully) making you think it's heading back towards the intro riff until the key shifts in the last bar and the song jumps straight to the final chorus.
 
     *(Continued in [[track:cyan-beast]])*
 
-    <i>Petra K.:</i> (full-size artwork, [Tumblr](https://sigimigi.tumblr.com/post/18631349704/i-havent-done-a-decent-watercolor-painting-in), 3/2/2012)
-
-    <img src="media/misc/blue-atom-full.jpg" width="450">
+    <i>Petra K.:</i> ([Tumblr](https://sigimigi.tumblr.com/post/18631349704/i-havent-done-a-decent-watercolor-painting-in), 3/2/2012)
 
     I haven’t done a decent watercolor painting in years. THIS WAS SO MUCH FUN YOU HAVE NO IDEA!
 
@@ -294,12 +337,13 @@ Section: Side 2
 ---
 Track: ~~SIDE 2~~
 Suffix Directory: true
+Bandcamp Track ID: 485446255
 Artists:
 - Toby Fox
 Duration: 0:13
 URLs:
 - https://homestuck.bandcamp.com/track/universe-b-side-2
-- https://youtu.be/fhaFzwEZ-VI
+- https://www.youtube.com/watch?v=fhaFzwEZ-VI
 Referenced Tracks:
 - track:side-1-universe-b
 ---
@@ -307,13 +351,14 @@ Track: Cyan Beast
 Additional Names:
 - The Windy Thing (contest-submitted name)
 - Heir of the Dog (working title)
+Bandcamp Track ID: 4184399193
 Artists:
 - David Ellis
 Duration: 3:44
 Color: '#00d5f2'
 URLs:
 - https://homestuck.bandcamp.com/track/cyan-beast-2
-- https://youtu.be/qhP_QTvAeQg
+- https://www.youtube.com/watch?v=qhP_QTvAeQg
 Cover Artists:
 - PaperArtichokes
 Cover Art File Extension: png
@@ -321,14 +366,16 @@ Art Tags:
 - Jane
 - God Cat
 - Rabbit
+- Junior Battermaster's Bowlbuster Poking Solution 50000
+- Junior Battermaster's Bowlbuster Stirring Solution 50000
 Commentary: |-
-    <i>David Ellis:</i> (composer, [Tumblr](https://www.tumblr.com/ducksual/21030369047/heh-didnt-expect-radiation-to-actually-put-that), excerpt, 4/13/2012)
+    <i>David Ellis:</i> ([Tumblr](https://www.tumblr.com/ducksual/21030369047/heh-didnt-expect-radiation-to-actually-put-that), 4/13/2012)
 
     *(Continued from [[track:blue-atom]])*
 
     Side note, the working title for 'Cyan Beast' was 'Heir of the Dog'. Which is probably worse.
 
-    <i>David Ellis:</i> ([Tumblr](https://ducksual.tumblr.com/post/21739915695/cyan-beastblue-atom-commentary), excerpt, 4/24/2012)
+    <i>David Ellis:</i> ([Tumblr](https://ducksual.tumblr.com/post/21739915695/cyan-beastblue-atom-commentary), 4/24/2012)
 
     *(Continued from [[track:blue-atom]])*
 
@@ -338,7 +385,7 @@ Commentary: |-
 
     <i>Extra: This is no longer true since I recorded [the video](https://www.youtube.com/watch?v=XGLUBAgOS7E). For the original recording the two handed parts in the verses and the outro were originally done as 2 separate takes for each one. It wasn't until I started the video that I thought 'I could turn these into single parts' and made things really difficult for myself.</i>
 
-    <i>PaperArtichokes:</i> (track artist, [Tumblr](http://paperartichokes.tumblr.com/post/17340229037/your-name-is-jane-crocker-and-youre-pretty-sure), 2/9/2012)
+    <i>PaperArtichokes:</i> ([Tumblr](http://paperartichokes.tumblr.com/post/17340229037/your-name-is-jane-crocker-and-youre-pretty-sure), 2/9/2012)
 
     Your name is Jane Crocker
 
@@ -347,26 +394,56 @@ Commentary: |-
 Track: Pink Cat
 Additional Names:
 - Void Hopper (contest-submitted name)
+Bandcamp Track ID: 1066550954
 Artists:
-- Ryan Ames
+- Buyo
 Duration: 3:52
 Color: '#ff6ff2'
 URLs:
 - https://homestuck.bandcamp.com/track/pink-cat-2
-- https://youtu.be/mF7WdQcSkHI
-Cover Artists:
-- OhThatNK
-Cover Art File Extension: png
-Art Tags:
-- Roxy
-- Vodka Mutini
-- 'cw: alcohol'
+- https://www.youtube.com/watch?v=mF7WdQcSkHI
+Track Artwork:
+- File Extension: png
+  Artists:
+  - OhThatNK
+  Tags:
+  - Roxy
+  - Vodka Mutini
+  - 'cw: alcohol'
+- Label: Artist's cut
+  Directory: tumblr
+  File Extension: png
+  Attach Above: true
+  Date: January 19, 2012
+  Source: >-
+    [Tumblr](https://ohthatnk.tumblr.com/post/16135664428/what-a-classy-dame-u)
+- Label: Alternate artist's cut
+  Directory: tumblr-alt
+  File Extension: png
+  Attach Above: true
+  Source: >-
+    [Tumblr](https://ohthatnk.tumblr.com/post/98954374276/its-a-little-easier-to-set-these-two-side-by-side)
+- Label: Redraw
+  Directory: '2014'
+  File Extension: png
+  Date: October 1, 2014
+  Artists:
+  - OhThatNK
+  Tags:
+  - Roxy
+  - Vodka Mutini
+  - 'cw: alcohol'
+  Source: >-
+    [Tumblr](https://ohthatnk.tumblr.com/post/98935131271/so-like-a-couple-of-years-ago-some-homestuck)
 Referenced Tracks:
+- Void Hopper
 - Chorale for Jaspers
 - Aggrieve
 - track:carefree-action
 Commentary: |-
-    <i>Ryan Ames:</i> (via [[media:misc/commentary-collection.txt|early commentary collection]])
+    <i>Buyo:</i> ([Tumblr](https://king-bu-blog.tumblr.com/post/17623781965), 2/14/2012)
+
+    <b>About Void Hopper</b>
 
     I don't want to clog up the audio post so I figured I'd make a separate post for my reasoning behind the different parts of the song!
 
@@ -392,15 +469,11 @@ Commentary: |-
 
     Wow I did not expect to type this much. Anyway this song was a blast to make and even if it's not accepted, I still learned a whole lot! I hope you all enjoy listening to it as much as I enjoyed making it!
 
-    <i>OhThatNK:</i> (full-size artwork, [Tumblr](https://ohthatnk.tumblr.com/post/16135664428/what-a-classy-dame-u), 1/19/2012)
-
-    <img src="media/misc/pink-cat-full-original.png" width="225" warning="alcohol">
+    <i>OhThatNK:</i> ([Tumblr](https://ohthatnk.tumblr.com/post/16135664428/what-a-classy-dame-u), 1/19/2012)
 
     What a classy dame.  * u *
 
-    <i>OhThatNK:</i> (artwork redraw, [Tumblr](https://ohthatnk.tumblr.com/post/98935131271/so-like-a-couple-of-years-ago-some-homestuck), 10/1/2014)
-
-    <img src="media/misc/pink-cat-2014.png" width="225" warning="alcohol">
+    <i>OhThatNK:</i> ([Tumblr](https://ohthatnk.tumblr.com/post/98935131271/so-like-a-couple-of-years-ago-some-homestuck), 10/1/2014)
 
     SO LIKE a couple of years ago some Homestuck drawings I'd done were used as album art which is still preeetty cool for me.
 
@@ -408,11 +481,11 @@ Commentary: |-
 
     So I felt like redrawing it. And now I'm happy.
 
-    <i>OhThatNK:</i> (redraw comparison, [Tumblr](https://ohthatnk.tumblr.com/post/98954374276/its-a-little-easier-to-set-these-two-side-by-side), 10/1/2014)
+    <i>OhThatNK:</i> ([Tumblr](https://ohthatnk.tumblr.com/post/98954374276/its-a-little-easier-to-set-these-two-side-by-side), 10/1/2014)
 
     It's a little easier to set these two side by side for comparison, haha.
 
-    [[media:misc/pink-cat-full-adjusted.png|To the left]] is from 2012 (I moved bits around to fit the dimensions for the album), [[media:misc/pink-cat-2014.png|and then]]... yeah 2014.
+    [[media:album-art/coloUrs-and-mayhem-universe-b/pink-cat-full-alternate.png|To the left]] is from 2012 (I moved bits around to fit the dimensions for the album), [[media:misc/pink-cat-2014.png|and then]]... yeah 2014.
 
     <i>Quasar Nebula:</i> (wiki editor, 10/22/2024)
 
@@ -421,42 +494,63 @@ Commentary: |-
 Track: Orange Hat
 Additional Names:
 - Breakdown (contest-submitted name)
+Bandcamp Track ID: 3755639154
 Artists:
 - Plumegeist
 Duration: 2:36
 Color: '#f2a400'
 URLs:
 - https://homestuck.bandcamp.com/track/orange-hat-2
-- https://youtu.be/sMkNFjy8xcU
+- https://www.youtube.com/watch?v=5sMVgbTOiOc
 Cover Artists:
 - Meggie Fox
 Art Tags:
 - Dirk
 - Brobot
 - Dirk's bots
+- Unbreakable Katana
+Commentary: |-
+    <i>Plumegeist:</i> ([YouTube description](https://www.youtube.com/watch?v=5sMVgbTOiOc))
+
+    Roughly two months ago I submitted two tracks to the Homestuck music contest, and they both won a spot. The first track I submitted was [[Rust Maid]], and it appeared on the album [[album:coloUrs-and-mayhem-universe-a|"coloUrs and Mayhem: Universe A"]]. This is the second track I submitted, and it appeared on the follow up album that was released today. This is a track for the character Dirk Strider, and it's called Orange Hat.
+
+    I'd like to extend some special thanks to [[artist:toby-fox|Radiation]] for helping me master and tweak this track, and also the music team and [[artist:andrew-hussie]] for letting me be a part of this project. It's been a fantastic experience which I will never forget.
+
+    <i>Plumegeist:</i> ([YouTube comments](https://www.youtube.com/watch?v=5sMVgbTOiOc), 4/18/2012)
+
+    > Congrats on getting on BOTH albums! Were your tracks originally made for Aradia and Dirk?
+
+    Thank you! Yes, both were made with Aradia and Dirk in mind. The original title for [[Rust Maid]] was Apocalypse Maid while this track was originally titled Breakdown since I envisioned a sort of futuristic, spiritual successor to [[track:beatdown-strider-style|Beatdown]].
 ---
 Track: Emerald Terror
 Additional Names:
 - Hellmurder Island (contest-submitted name)
+Bandcamp Track ID: 3638599569
 Artists:
 - Elisa McCabe
 Duration: 2:31
 Color: '#1f9400'
 URLs:
 - https://homestuck.bandcamp.com/track/emerald-terror-2
-- https://youtu.be/CWDbNoGgGyQ
-Cover Artists:
-- HamsterParade
-Art Tags:
-- Jake
-- Brobot
-- Lusii
-- Twin M9 Berettas
-- Pacific Island
+- https://www.youtube.com/watch?v=CWDbNoGgGyQ
+Track Artwork:
+- Artists:
+  - HamsterParade
+  Tags:
+  - Jake
+  - Brobot
+  - Lusii
+  - Twin M9 Berettas
+  - Pacific Island
+- Label: Artist's cut
+  Directory: deviantart
+  Attach Above: true
+  Source: >-
+    [DeviantArt](https://www.deviantart.com/hamsterparade/art/Hellmurder-Island-295783015)
 Sheet Music Files:
-- Title: Sheet music by Phantasmicka
-  Files:
-  - 'Emerald Terror - Phantasmicka.pdf'
+- Title: Sheet music
+  Artists: [Phantasmicka]
+  Files: [Emerald Terror - Phantasmicka.pdf]
 Commentary: |-
     <i>Elisa McCabe:</i> (via [[media:misc/commentary-collection.txt|early commentary collection]])
 
@@ -469,36 +563,101 @@ Commentary: |-
     The song is mainly influenced by ELO's 'Jungle', haha. Mainly in the way it goes, "duh DUH, duh DUH!" I love how that sounds. I tried to do more jungley percussion but it didn't end up sounding that good. I made the drum track in this app, which I pretty much use for all my drum tracks cuz it's awesome.
 
     I did everything except the guitar - which was my bandmate playing - in Garageband using my midi keyboard and various soundfonts. I'm so in love with the one that does the main melody. It's a flugelhorn. It just sounded so much like Jake to me!
+
+    <i>Elisa McCabe:</i> ([Tumblr](https://web.archive.org/web/20120130133356/http://makingtriangles.tumblr.com/tagged/homestuck-music-contest), 1/18/2012)
+
+    Ah god ok.
+
+    Here it is.
+
+    This has been pummeling the crap out of the inside of my skull for weeks in a desperate bid for escape.
+
+    It’s a theme for Jake. The first part is a theme for Grandpa Harley, then the second part is for Jake post-scratch and is called Hellmurder Island.
+
+    It’s all written and played by me on my trusty midi keyboard + soundfonts in Garageband, except for the guitar parts which were done by my cofriendbandleader, and the beat, which I made in the KORG iELECTRIBE iPad app (which is friggin awesome, by the way).
+
+    So yeah I’m pretty much going to be having a continuous heart attack until mid February. Just FYI.
+
+    Have I mentioned that I’m a musician, on here? It’s like…the main thing that I do…I never get a chance to make music for fandoms so this is like…the coolest thing ever…
+
+    <i>HamsterParade:</i> ([DeviantArt](https://www.deviantart.com/hamsterparade/art/Hellmurder-Island-295783015), 4/13/2012)
+
+    <b>Hellmurder Island</b>
+
+    Winning entry for the homestuck album art contest!! :D And the song that won actually turned out to be the song that inspired me to draw this in the first place! o:
+
+    Oh man everytime I look at this I remember how much Danny Phantom has inspired my art. :p
+
+    <i>HamsterParade:</i> ([DeviantArt comments](https://www.deviantart.com/hamsterparade/art/Hellmurder-Island-295783015), 4/13/2012-4/20/2012)
+
+    > love the painterly technique used here!
+
+    Thanks! It was my first real attempt at speed painting (because I was basically forced to in order to get it done before the deadline.... :p ).
+
+    > God damn, that song is addictive!
+
+    I know right o: And the beginning is so amazing.
+
+    > I feel guilty for not commenting. I know you didn't make the song, but it's my favorite on the 2 albums, so much so that i don't want to delete your gorgeous picture from my inbox. I felt like you deserved to know its been in my box for almost 2 weeks now
+
+    Yeah, that song is awesome. :D I'm really happy my art got used for it <3
+
+    > ahh this looks so cool!! And congrats !!<br>
+    > (i love that song so much im so glad it won UuU)
+
+    Thanks! I'm glad it won too, I was really hoping it would as soon as I first heard it on tumblr. c: I especially like the beginning of it. :p
+
+    > Over Pesterchum...We accountably found this many characters besides Jake...<br>
+    > Tinkerbull<br>
+    > Crabdad<br>
+    > Goatdad<br>
+    > That robot thing...<br>
+    > Mutie<br>
+    > Pounce de Leon<br>
+    > Terezi's Lusus<br>
+    > And have no clue about the other one.
+
+    I don't remember too well but I think I just drew a random pair of eyes for that last one haha
 ---
 Section: Additional Mayhem
 ---
 Track: ~~ADDITIONAL MAYHEM~~
 Suffix Directory: true
+Bandcamp Track ID: 3563875388
 Artists:
 - Toby Fox
 Duration: 0:18
 URLs:
 - https://homestuck.bandcamp.com/track/universe-b-additional-mayhem
-- https://youtu.be/GetfDAZKshg
+- https://www.youtube.com/watch?v=GetfDAZKshg
 Referenced Tracks:
 - Jadesprite
 MIDI Project Files:
-- Title: MIDI by IronInvoker47
-  Files:
-  - 'Additional Mayhem (Universe B) - IronInvoker47.mid'
+- Title: MIDI
+  Artists: [IronInvoker47]
+  Files: [Additional Mayhem (Universe B) - IronInvoker47.mid]
 ---
 Track: Squiddle Song
+Bandcamp Track ID: 373544394
 Artists:
 - Maya Kern
 Duration: 2:27
 URLs:
 - https://homestuck.bandcamp.com/track/squiddle-song-2
-- https://youtu.be/eWNMf4-ZMOQ
+- https://www.youtube.com/watch?v=eWNMf4-ZMOQ
 - https://soundcloud.com/isthatwhatyoumint/squiddle-song
-Cover Artists:
-- Maya Kern
-Art Tags:
-- Squiddles
+Track Artwork:
+- Artists:
+  - Maya Kern
+  Tags:
+  - Squiddles
+- Label: Alternate art
+  Directory: alternate
+  File Extension: png
+  Attach Above: true
+  Date: January 5, 2012
+  Source: >-
+    [Tumblr](https://www.tumblr.com/mayakern/18598207373/isthatwhatyoumint-im-a-good-artist-okay-time)
 Lyrics: |-
     (<i>C G6 Am F</i>)
 
@@ -574,126 +733,163 @@ Commentary: |-
 
     <i>Maya Kern:</i> ([Tumblr](https://www.tumblr.com/mayakern/18598207373/isthatwhatyoumint-im-a-good-artist-okay-time), 3/2/2012)
 
-    <img src="media/misc/squiddle-song-tumblr.png" width="250">
-
     i’m a good artist
 
     okay time to pick the giveaway winner!
 ---
 Track: Pendulum
+Bandcamp Track ID: 1705843225
 Artists:
 - Shandy
 Duration: 3:16
 URLs:
 - https://homestuck.bandcamp.com/track/pendulum-2
-- https://youtu.be/Mv0zF9BRfOI
-Cover Artists:
-- Rii Abrego
-Art Tags:
-- Dave
-- 'cw: blood'
-- 'cw: corpse (abstract)'
+- https://www.youtube.com/watch?v=Mv0zF9BRfOI
+Track Artwork:
+- Artists:
+  - Rii Abrego
+  Tags:
+  - Dave
+  - 'cw: blood'
+  - 'cw: corpse (abstract)'
+- Label: Artist's cut
+  Directory: tumblr
+  Attach Above: true
+  Date: January 19, 2012
+  Source: >-
+    [Tumblr](https://riibrego.tumblr.com/post/21034154125)
+- Label: Extra alternate art
+  Directory: tumblr-extra
+  Attach Above: true
+  Tags:
+  - Dave
+  - 'cw: blood'
 Referenced Tracks:
 - Sburban Jungle
 ---
 Track: Pale Rapture
+Bandcamp Track ID: 3323995739
 Artists:
 - Clydesdale Edwin
 Duration: 4:06
 URLs:
 - https://homestuck.bandcamp.com/track/pale-rapture-2
-- https://youtu.be/iWnZhSjbPrs
+- https://www.youtube.com/watch?v=iWnZhSjbPrs
 - https://soundcloud.com/clydesdale-edwin/pale-rapture
 Cover Artists:
 - The-Everlasting-Ash
 Cover Art File Extension: png
 Art Tags:
-- John
+- John (god tier)
 - Skaia
+Commentary: |-
+    <i>Clydesdale Edwin:</i> ([SoundCloud description](https://soundcloud.com/clydesdale-edwin/pale-rapture), 2/19/2014)
+
+    I wrote and entered this song in a 'Home Stuck' fan music contest, a couple years ago. "Pale Rapture" was chosen to be placed on the second part of a 2 part album. "Colours and Mayhem: Universe B".
+
+    <i>Clydesdale Edwin:</i> ([SoundCloud tags](https://soundcloud.com/clydesdale-edwin/pale-rapture))
+
+    <small>#Chill #Yacht #Electronic</small>
 ---
 Track: Do The Windy Thing
+Bandcamp Track ID: 61153660
 Artists:
 - Brian Schaefer
 Duration: 2:45
 URLs:
 - https://homestuck.bandcamp.com/track/do-the-windy-thing-2
-- https://youtu.be/T-CliOV5-sg
+- https://www.youtube.com/watch?v=T-CliOV5-sg
 Cover Artists:
 - Emily Blundell
 Cover Art File Extension: png
 Art Tags:
-- John
+- John (god tier)
+- Breath (on outfit)
 Referenced Tracks:
 - Doctor
 - Showtime (Original Mix)
 Sheet Music Files:
-- Title: Sheet music by Kurama101
-  Files:
-  - 'Do The Windy Thing - Kurama101.pdf'
+- Title: Sheet music
+  Artists: [Kurama101]
+  Files: [Do The Windy Thing - Kurama101.pdf]
 MIDI Project Files:
-- Title: MIDI by Unknown (marching band)
-  Files:
-  - 'Do The Windy Thing - Unknown (marching band).mid'
+- Title: MIDI (marching band)
+  Artists: [Unknown Artist]
+  Files: [Do The Windy Thing - Unknown (marching band).mid]
 ---
 Track: Pilot Light
+Bandcamp Track ID: 648337284
 Artists:
 - Thomas Ibarra
 Duration: 2:51
 URLs:
 - https://homestuck.bandcamp.com/track/pilot-light-2
-- https://youtu.be/05nEUculjxM
+- https://www.youtube.com/watch?v=05nEUculjxM
 Cover Artists:
 - KIIPPU
 Cover Art File Extension: png
 Art Tags:
-- Jade
+- Jade (dog tier)
 - Green Sun
 - LoWaS
 - LoLaR
 - LoHaC
 - LoFaF
+- Space (on outfit)
 Referenced Tracks:
 - Flare
 ---
 Track: Ohgodcat
+Bandcamp Track ID: 1664381596
 Artists:
 - Eligecos
 Duration: 2:22
 URLs:
 - https://homestuck.bandcamp.com/track/ohgodcat-2
-- https://youtu.be/s-4SihyV1yU
-Cover Artists:
-- Shelby Cragg
-Art Tags:
-- God Cat
+- https://www.youtube.com/watch?v=s-4SihyV1yU
+Track Artwork:
+- Artists:
+  - Shelby Cragg
+  Tags:
+  - God Cat
+- Label: Artist's cut
+  Directory: tumblr
+  Attach Above: true
+  Date: January 2, 2012
+  Source: >-
+    [Tumblr](https://whenkiwisfly.tumblr.com/post/15375353272/duedlyfirearms-space-cat)
+    ([archive](https://web.archive.org/web/20120119172206/https://duedlyfirearms.tumblr.com/post/15167542608/space-cat))
 Sheet Music Files:
-- Title: Sheet music by adamus
-  Files:
-  - 'Ohgodcat - adamus.pdf'
+- Title: Sheet music
+  Artists: [adamus]
+  Files: [Ohgodcat - adamus.pdf]
 MIDI Project Files:
-- Title: MIDI by Gec
-  Files:
-  - 'Ohgodcat - Gec.mid'
+- Title: MIDI
+  Artists: [Eligecos]
+  Files: [Ohgodcat - Gec.mid]
 ---
 Track: Cupcake Girl
+Bandcamp Track ID: 3707445580
 Artists:
 - Liam O'Donnell
 Duration: 1:21
 URLs:
 - https://homestuck.bandcamp.com/track/cupcake-girl-2
-- https://youtu.be/zvtTVc1s70A
+- https://www.youtube.com/watch?v=zvtTVc1s70A
 Cover Artists:
 - dodostad
 Art Tags:
 - Jane
+- Cake
 ---
 Track: Phantasmic Youngsters
+Bandcamp Track ID: 852374432
 Artists:
 - Tristan Scroggins
 Duration: 3:21
 URLs:
 - https://homestuck.bandcamp.com/track/phantasmic-youngsters-2
-- https://youtu.be/q4VTyykeKFw
+- https://www.youtube.com/watch?v=q4VTyykeKFw
 Cover Artists:
 - Ari Hunt
 Cover Art File Extension: png
@@ -703,12 +899,13 @@ Art Tags:
 - Squiddles
 ---
 Track: Battle Brotocol
+Bandcamp Track ID: 2615364496
 Artists:
 - Elliot Colp
 Duration: 2:16
 URLs:
 - https://homestuck.bandcamp.com/track/battle-brotocol-2
-- https://youtu.be/XeHvUfWSYS4
+- https://www.youtube.com/watch?v=XeHvUfWSYS4
 Cover Artists:
 - Hanni Brosh
 Cover Art File Extension: png
@@ -731,58 +928,63 @@ Lyrics: |-
     You win
     Thanks for p-p-p-p-playing
 MIDI Project Files:
-- Title: MIDI by IronInvoker47 (piano)
-  Files:
-  - 'Battle Brotocol - IronInvoker47 (piano).mid'
+- Title: MIDI (piano)
+  Artists: [IronInvoker47]
+  Files: [Battle Brotocol - IronInvoker47 (piano).mid]
 ---
 Track: Bec Noir
+Bandcamp Track ID: 3547501684
 Artists:
 - Will Kommor
 Duration: 3:17
 URLs:
 - https://homestuck.bandcamp.com/track/bec-noir-2
-- https://youtu.be/5V-RpYzKfx8
+- https://www.youtube.com/watch?v=5V-RpYzKfx8
 Cover Artists:
 - Rem
 Art Tags:
 - Jack Noir
 - 'cw: blood'
-Referenced Tracks:
-- Amen, Brother
+# Sampled Tracks:
+# - Amen, Brother
 ---
 Track: The Vast Glub
+Bandcamp Track ID: 1698756187
 Artists:
 - Kris Flacke
 Duration: 4:23
 URLs:
 - https://homestuck.bandcamp.com/track/the-vast-glub-2
-- https://youtu.be/wq3tRD7hBH0
+- https://www.youtube.com/watch?v=wq3tRD7hBH0
 Cover Artists:
 - M. Schmahl
 Art Tags:
 - Feferi
-- Horrorterrors
+- Feferi's lusus
+- Ψdon's Entente
 MIDI Project Files:
-- Title: MIDI by adamus (piano)
-  Files:
-  - 'The Vast Glub - adamus (piano).mid'
+- Title: MIDI (piano)
+  Artists: [adamus]
+  Files: [The Vast Glub - adamus (piano).mid]
 ---
 Track: 'WV: Become the Mayor of Cans'
+Bandcamp Track ID: 3643329807
 Artists:
 - Twirlin' Curtis
 Duration: 4:00
 URLs:
 - https://homestuck.bandcamp.com/track/wv-become-the-mayor-of-cans-2
-- https://youtu.be/uQ-OLuD6WAM
+- https://www.youtube.com/watch?v=uQ-OLuD6WAM
 Cover Artists:
 - Derples
 Art Tags:
 - WV
 - Serenity
+- Rag of Souls
 - Can Town
 - Skyship Base
 Commentary: |-
-    <i>Twirlin' Curtis:</i> (composer, [Twitter](https://x.com/TwirlinCurtis/status/1779209373887103050), 4/13/2024)
+    <i>Twirlin' Curtis:</i> ([Twitter](https://x.com/TwirlinCurtis/status/1779209373887103050), 4/13/2024)
     Happy Homestuck Day.
 
     One of the Homestuck albums I wrote music for is apparently Music of Asia. Geography is very mysterious indeed.
@@ -801,19 +1003,20 @@ Commentary: |-
 
     YEA! I wrote a tune under the name Solarbear for that album!
 
-    <i>Derples:</i> (track artist, [Tumblr](https://melongifts.tumblr.com/post/21013986036/hey-guys), 4/13/2012)
+    <i>Derples:</i> ([Tumblr](https://melongifts.tumblr.com/post/21013986036/hey-guys), 4/13/2012)
 
     <img src="media/misc/wv-become-the-mayor-of-cans-bonus.jpg" width="171" height="103" pixelate inline alt="Fuck you radiation.png">
 
     Hey guys!!!!!!!!!!
 ---
 Track: March of the Batterwitch
+Bandcamp Track ID: 2103511988
 Artists:
 - Marcy Nabors
 Duration: 3:35
 URLs:
 - https://homestuck.bandcamp.com/track/march-of-the-batterwitch-2
-- https://youtu.be/1YyY6v87qsA
+- https://www.youtube.com/watch?v=1YyY6v87qsA
 Cover Artists:
 - Dawn Davis
 Cover Art File Extension: png
@@ -822,47 +1025,67 @@ Art Tags:
 - 2x3dentkind
 - Imperial Drones
 Referenced Tracks:
+- March of the Batterwitch (2/14/2012)
 - Chorale for Jaspers
+Commentary: |-
+    <i>Marcy Nabors:</i> ([Tumblr](https://mossspores.tumblr.com/post/17596996909/march-of-the-batterwitch-this-is-one-of-my) re: [[track:march-of-the-batterwitch-2-14-2012|WIP]], 2/14/2012)
+
+    <b>March of the Batterwitch</b>
+
+    This is one of my submissions to [[album:coloUrs-and-mayhem-universe-a|the Homestuck album contest]].
+
+    As a theme for Betty Crocker, the piano intro is meant to evoke an image of the batterwitch scheming in her kitchen. As the song evolves, I tried to conjure the image of her walking outside to look upon her army of drones, marching into battle.
+
+    I ran out of time, but I was planning to add an ambient wash of kitchen sounds that I recorded to complement the piano solo. I’ve been informed that I’ll be allowed to make such changes before the final album version if this song is accepted.
 ---
 Track: Coolkid
+Bandcamp Track ID: 3657062263
 Artists:
 - Haunter
 Duration: 4:03
 URLs:
 - https://homestuck.bandcamp.com/track/coolkid-2
-- https://youtu.be/2el6ZUkK6YE
+- https://www.youtube.com/watch?v=2el6ZUkK6YE
 Cover Artists:
 - Raizor
 Cover Art File Extension: png
 Art Tags:
 - Dave
-- Turntables
+- Timetables
 ---
 Track: Clockstopper
+Bandcamp Track ID: 1006418954
 Artists:
 - pixelseph
 - paradiddlesjosh
 Duration: 5:42
 URLs:
 - https://homestuck.bandcamp.com/track/clockstopper-2
-- https://youtu.be/CO5IN60Nt9E
-Cover Artists:
-- Kurimja
-- len-yan (technical help)
-Art Tags:
-- Dave
-- Turntables
-- LoHaC
+- https://www.youtube.com/watch?v=CO5IN60Nt9E
+Track Artwork:
+- Artists:
+  - Kurimja
+  - len-yan (technical help)
+  Tags:
+  - Dave
+  - Timetables
+  - LoHaC
+- Label: Artist's cut
+  Directory: deviantart
+  Attach Above: true
+  Date: November 26, 2011
+  Source: >-
+    [DeviantArt](https://www.deviantart.com/kurimja/art/HS-Land-of-Heat-and-Clockwork-270993514)
 Referenced Tracks:
 - Beatdown (Strider Style)
 - Atomyk Ebonpyre
 - Upward Movement (Dave Owns)
 MIDI Project Files:
-- Title: MIDI by pixelseph (original composer)
-  Files:
-  - 'Clockstopper - pixelseph.mid'
+- Title: MIDI
+  Artists: [pixelseph]
+  Files: [Clockstopper - pixelseph.mid]
 Commentary: |-
-    <i>paradiddlesjosh:</i> (co-composer, [Newgrounds description](https://www.newgrounds.com/audio/listen/466582), excerpt, 1/17/2012)
+    <i>paradiddlesjosh:</i> ([Newgrounds description](https://www.newgrounds.com/audio/listen/466582), 1/17/2012)
 
     Here we are, NG. This is the twenty-sixth and final entry of Project 26. A combined 40 hours between me and [[artist:pixelseph]] went into this ending track, between the writing, recording, mixing, remixing and mastering processes (not to mention the software crashes, OH SHIT UNDO actions and other time wasters), but it's finally done.
 
@@ -877,7 +1100,7 @@ Commentary: |-
     <b>TIME/TEMPO:</b> 5'55"/127/135/120/16 0/105 BPM (4/4 and 6/4 time)<br>
     <b>KEY:</b> C Minor
 
-    <b>ORIGINAL THEMES:</b> [[Beatdown (Strider Style)|"Beatdown (Strider Style)"]] and [[Beatdown Round 2|"Beatdown Round 2"]] by [[artist:curt-blakeslee]], [[Atomyk Ebonpyre|"Atomyk Ebonpyre"]] by [[artist:toby-fox]] and [[track:upward-movement-dave-owns|"Upward Movement (Dave Owns)"]] by [[artist:kalibration]]. Some melodic work in the breakdown of "Beatdown" by Joseph Brown (pixelseph/viaSatellite).<br>
+    <b>ORIGINAL THEMES:</b> [["Beatdown (Strider Style)"]] and [["Beatdown Round 2"]] by [[artist:curt-blakeslee]], [["Atomyk Ebonpyre"]] by [[artist:toby-fox]] and [["Upward Movement (Dave Owns)"]] by [[artist:kalibration]]. Some melodic work in the breakdown of "Beatdown" by Joseph Brown (pixelseph/viaSatellite).<br>
 
     <b>MIDI TRANSCRIPTIONS:</b> "Beatdown (Strider Style)" and "Atomyk Ebonpyre" by [[artist:mrcheeze|MrCheese]] on the MSPA forum. "Upward Movement" was transcribed for piano by BRPXQZME on the MSPA forum.
 
@@ -901,7 +1124,7 @@ Commentary: |-
 
     P.S.: There will be more Homestuck works to come. It is a thing that is definitely happening.
 
-    <i>Kurimja:</i> (full-size artwork, [DeviantArt](https://www.deviantart.com/kurimja/art/HS-Land-of-Heat-and-Clockwork-270993514), excerpt, 11/26/2011)
+    <i>Kurimja:</i> ([DeviantArt](https://www.deviantart.com/kurimja/art/HS-Land-of-Heat-and-Clockwork-270993514), 11/26/2011)
 
     Alpha Dave in LoHaC ftw~
 
@@ -909,35 +1132,41 @@ Commentary: |-
 
     Mm, done from scratch in Adobe PS CS4 with intuos3 tablet, scaled to 30% of the original size - some detail shots at 100% available [here](https://www.deviantart.com/kurimja/art/Details-of-Land-of-Heat-and-Clockwork-270994754).
 
-    <img src="media/misc/clockstopper-full.jpg" width="275">
-
-    <i>Kurimja:</i> (full-size artwork crops, [DeviantArt](https://www.deviantart.com/kurimja/art/Details-of-Land-of-Heat-and-Clockwork-270994754), 11/26/2011)
+    <i>Kurimja:</i> ([DeviantArt](https://www.deviantart.com/kurimja/art/Details-of-Land-of-Heat-and-Clockwork-270994754), 11/26/2011)
 
     Just a few sections from this piece, scaled at 100%. I'm quite fond of that eye;
 
     <img src="media/misc/clockstopper-details.jpg" width="300">
 ---
 Track: Dapper Dueling
+Bandcamp Track ID: 1578209551
 Artists:
 - Max Wright
 Duration: 2:45
 URLs:
 - https://homestuck.bandcamp.com/track/dapper-dueling-2
-- https://youtu.be/-bnKY83hEAc
-Cover Artists:
-- Soju
-Art Tags:
-- Jake
-- Riflekind
-- Lord English
+- https://www.youtube.com/watch?v=-bnKY83hEAc
+Track Artwork:
+- Artists:
+  - Soju
+  Tags:
+  - Jake
+  - Riflekind
+  - Lord English
+- Label: Artist's cut
+  Directory: deviantart
+  Attach Above: true
+  Date: November 13, 2011
+  Source: >-
+    [DeviantArt](https://www.deviantart.com/shilloshilloh/art/Homestuck-Jake-English-268874606)
 Sheet Music Files:
 - Title: Rough sheet music
+  Artists: [Max Wright]
   Description: >-
     Shared by the composer on Tumblr, alongside a rough piano recording.
-  Files:
-  - 'Dapper Duelling Piano Rough - Max Wright.pdf'
+  Files: [Dapper Duelling Piano Rough - Max Wright.pdf]
 Commentary: |-
-    <i>Max Wright:</i> (composer, [Tumblr](https://imbrog.tumblr.com/post/21076871581/dapper-dueling-context), 4/14/2012)
+    <i>Max Wright:</i> ([Tumblr](https://imbrog.tumblr.com/post/21076871581/dapper-dueling-context), 4/14/2012)
 
     >So, I was a HUGE fan of Dapper Dueling when you first put up the original version, but I LOVE what you did with it for the Homestuck music contest. I can't wait to see what you came up with next, because holy crap you are talented. What inspired you with this one, since it's telling me to ask you something? It has a very Firefly, Joss Whedon sort of feel to it, which I personally really like about it.
 
@@ -959,41 +1188,47 @@ Commentary: |-
 
     Also, while composing, I imagined Dapper Dueling to fit a fight scene similar to this ([dead link](https://www.youtube.com/watch?v=BGCMfprPJoA)), from Sherlock Holmes (2009).
 
-    <i>Max Wright:</i> ([YouTube description](https://youtu.be/clnLNQkB5O4), excerpt, 12/14/2011)
+    <i>Max Wright:</i> ([YouTube description](https://youtu.be/clnLNQkB5O4), 12/14/2011)
 
     This was my interpretation of a Jake Strife theme. After the intensity of [[Cobalt Corsair]] I wanted to make something fun to listen to, and ended up with this. Imagine Jake English bouncing nimbly from side to side, facing off to wrestle his eager opponent.
 
-    <i>Soju:</i> (track artist, [Tumblr](https://sojubrew.tumblr.com/post/12754503873) / [DeviantArt](https://www.deviantart.com/shilloshilloh/art/Homestuck-Jake-English-268874606), excerpt, 11/13/2011)
+    <i>Soju:</i> ([Tumblr](https://sojubrew.tumblr.com/post/12754503873) / [DeviantArt](https://www.deviantart.com/shilloshilloh/art/Homestuck-Jake-English-268874606), 11/13/2011)
 
     Obligatory Jake art, 30 min doodle that I took too seriously ;7;
-
-    <img src="media/misc/dapper-dueling-full.jpg" width="375">
 ---
 Track: Checkmate
+Bandcamp Track ID: 2460806259
 Artists:
 - David Dycus
 Duration: 2:42
 URLs:
 - https://homestuck.bandcamp.com/track/checkmate-2
-- https://youtu.be/Z6IMxFibTTQ
-Cover Artists:
-- Shad Andrews
-Cover Art File Extension: png
-Art Tags:
-- Jack Noir
-- Derse
+- https://www.youtube.com/watch?v=Z6IMxFibTTQ
+Track Artwork:
+- File Extension: png
+  Artists:
+  - Shad Andrews
+  Tags:
+  - Jack Noir
+  - Derse
+  - Black Queen Emblem
+- Label: Artist's earlier cut
+  Directory: tumblr
+  Attach Above: true
+  Date: August 7, 2011
+  Source: >-
+    [Tumblr](https://whaoanon-old.tumblr.com/post/8585938298)
 Commentary: |-
-    <i>Shad Andrews:</i> ([Tumblr](https://whaoanon-old.tumblr.com/post/8585938298), 8/7/2011)
-
-    <img src="media/misc/checkmate-alt.jpg" width="275">
+    <i>Shad Andrews:</i> ([Tumblr](https://web.archive.org/web/20240204222959/https://whaoanon-old.tumblr.com/post/8585938298), 8/7/2011)
 
     *Long Live the Queen.*
 
-    <i>Shad Andrews:</i> ([Tumblr](https://whaoanon-old.tumblr.com/post/21014212039) re: final artwork, 4/13/2012)
+    <i>Shad Andrews:</i> ([Tumblr](https://web.archive.org/web/20240204222917/https://whaoanon-old.tumblr.com/post/21014212039), 4/13/2012)
 
     (◡‿◡★) this was the album art, with a few edits colorwise and I think I fixed up some bits on Jack i don’t recall. And wow the background a good deal
 ---
 Track: Vodka Mutiny
+Bandcamp Track ID: 967299989
 Artists:
 - Catboss
 Contributors:
@@ -1001,12 +1236,13 @@ Contributors:
 Duration: 3:01
 URLs:
 - https://homestuck.bandcamp.com/track/vodka-mutiny-2
-- https://youtu.be/H1Ry5qhIaOs
+- https://www.youtube.com/watch?v=H1Ry5qhIaOs
 - https://soundcloud.com/catbossstudio/vodka-mutiny
 Cover Artists:
 - Riri
 Art Tags:
 - Roxy
+- Jaspers
 - Vodka Mutini
 - Cats
 - 'cw: alcohol'
@@ -1017,7 +1253,7 @@ Commentary: |-
 
     <hr>
 
-    The second of my three entries to the Homestuck Music Contest, the other two being [[track:guns-blazing|[Guns Blazing\]]] and [[track:daywalker-rise-contest|Daywalker ~Rise~]].
+    The second of my three entries to the Homestuck Music Contest, the other two being [[[Guns Blazing\]]] and [[track:daywalker-rise-contest|Daywalker ~Rise~]].
 
     This one actually got in! It can be found on coloUrs and mayhem: Universe B, the second of two albums released as a result of the contest.
 
@@ -1026,12 +1262,19 @@ Commentary: |-
     Also: this actually isn't the album version. I updated it because the album version was actually over-compressed; I'm still not sure how I let that pass...
 ---
 Track: Dord Waltz
+Additional Names:
+- Name: >-
+    Dord (Density) Waltz (Final)
+  Annotation: >-
+    [SoundCloud](https://soundcloud.com/hesperidia/dord-density-waltz-final)
+Bandcamp Track ID: 2887616865
 Artists:
 - Elaine Wang
 Duration: 2:09
 URLs:
 - https://homestuck.bandcamp.com/track/dord-waltz-2
-- https://youtu.be/e-fb2fUGNIE
+- https://www.youtube.com/watch?v=e-fb2fUGNIE
+- https://soundcloud.com/hesperidia/dord-density-waltz-final
 Cover Artists:
 - Merrigo
 Cover Art File Extension: png
@@ -1039,67 +1282,99 @@ Art Tags:
 - Roxy
 - Dream Bubbles
 Sheet Music Files:
-- Title: Sheet music by adamus
-  Files:
-  - 'Dord Waltz - adamus.pdf'
+- Title: Sheet music
+  Artists: [adamus]
+  Files: [Dord Waltz - adamus.pdf]
 MIDI Project Files:
-- Title: MIDI by adamus
-  Files:
-  - 'Dord Waltz - adamus.mid'
+- Title: MIDI
+  Artists: [adamus]
+  Files: [Dord Waltz - adamus.mid]
 Commentary: |-
-    <i>Elaine Wang:</i> (via [[media:misc/commentary-collection.txt|early commentary collection]])
+    <i>Elaine Wang:</i> ([Tumblr](https://shutthedord.tumblr.com/post/16053204204/something-something-homestuck-music-contest), WIP commentary, 1/18/2012)
 
-    Fun facts:
+    …something something Homestuck music contest.
+
+    [...]
+
+    Given Roxy Lalonde’s penchant for ~drunk typing~ lexicographical creativity, I thought it was appropriate. The accidentals, at least as much so. As for the waltz part of it… well, I have no idea either.
+
+    I don’t know how to end this piece quite yet; that’s why it’s a WIP. But it’s reasonably close.
+
+    <i>Elaine Wang:</i> ([SoundCloud description](https://soundcloud.com/hesperidia/dord-density-waltz-final)/ [Tumblr](https://shutthedord.tumblr.com/post/16556672829/dord-final-version-intended-for-the-homestuck), 1/26/2012)
+
+    Dord, final version, intended for the Homestuck music contest.
 
     "Dord" is a rather amusing typographical error that occured back in 1934 when someone in the Merriam-Webster editing staff misread "D or d", intended as abbreviations for density, as "Dord" and... made up a pronunciation for it. (Whoops.)
 
     Given Roxy Lalonde's penchant for drunk typing^W^W lexicographical creativity, I thought it was appropriate. The accidentals, at least as much so. As for the waltz part of it... well, I have no idea either.
 
-    It was written as a Roxy song. It will now be a Roxy song until the end of the Internet.
+    <i>Elaine Wang:</i> ([Tumblr](https://shutthedord.tumblr.com/post/21037296442/wow-im-happy-that-i-got-onto-the-album-but-the), 4/13/2012)
 
-    I came up with the title first and the music second. The accidentals were there the first time I put down the notes. (They are going to stay there.)
+    > So is this the part where I go
+    > "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+    > eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+    > eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+    > eeeeeeee*breathes\*eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+    > eeeeeeeeeeeeeeeeeeeeeeeeeeee, ect" for you? :D
 
-    The above is not normal for me. I have more recently taken to using random word generators to title my music, because I often struggle with that.
+    > i see your song got onto the album!! congrats!!!
 
-    I am told that the song has some similarities to Endless Climb. That part is most definitely not deliberate. Not going to rule out subconscious influences though.
+    > Congrats on getting into the album, dang!
 
-    The album art is by merrigo. She (?) does cool work. Go look at her tumblr too.
+    > Congrats on making it onto the fan album with Dord Waltz! O:
 
-    "Dord" is a real thing that happened in the Merriam-Webster in the 1934 edition. Read the article for more information.
+    Wow, I’m happy that I got onto the album, but the fact that everyone else is happy is making me grin like a lunatic.
 
-    A dord is also a kind of instrument. There's none of them in the song, just so's you know.
+    …Not that that’s a bad thing, mind you.
 
-    Although if you're willing to play Dord on a dord I can send you sheet music.
+    My song’s Dord Waltz, which I am actually quite surprised got on considering how good all the other songs are too!
 
-    Full disclosure: I'm not actually finished with the Dord sheet music. Remind me in two weeks and I'll probably have something.
+    Fun facts:
 
-    The above two points also apply even if you aren't going to play Dord on a dord. (I have no idea what the range of that instrument is, so whatever.)
+    1. It was written as a Roxy song. It will now be a Roxy song until the end of the Internet.<br>
+    2. I came up with the title first and the music second. The accidentals were there the first time I put down the notes. (They are going to stay there.)<br>
+    3. The above is not normal for me. I have more recently taken to using random word generators to title my music, because I often struggle with that.<br>
+    4. I am told that the song has some similarities to [[Endless Climb]]. That part is most definitely not deliberate. Not going to rule out subconscious influences though.<br>
+    5. The album art is by [[artist:merrigo|merrigo]]. She (?) does cool work. Go look at her tumblr too.<br>
+    6. "Dord" is [a real thing](http://en.wikipedia.org/wiki/Dord) that happened in the Merriam-Webster in the 1934 edition. Read the article for more information.<br>
+    7. A dord is also [a kind of instrument](http://en.wikipedia.org/wiki/Dord_(instrument)). There's none of them in the song, just so's you know.<br>
+    8. Although if you're willing to play Dord on a dord I can send you sheet music.<br>
+    9. Full disclosure: I'm not actually finished with the Dord sheet music. Remind me in two weeks and I'll probably have something.<br>
+    10. The above two points also apply even if you aren't going to play Dord on a dord. (I have no idea what the range of that instrument is, so whatever.)
+
+    If you’re still interested in my stuff you can go look at my [Soundcloud](http://soundcloud.com/hesperidia). I’d point you to my personal website but I haven’t fixed it in forever, so unless you want to help me redesign it?
+
+    (That’s a serious inquiry by the way.)
 ---
 Track: Rustless Fall
+Bandcamp Track ID: 3287942259
 Artists:
 - Gabe Stilez
 Duration: 3:32
 URLs:
 - https://homestuck.bandcamp.com/track/rustless-fall-2
-- https://youtu.be/YDzxho9uztI
+- https://www.youtube.com/watch?v=YDzxho9uztI
 Cover Artists:
 - Kadi Fedoruk
 Cover Art File Extension: png
 Art Tags:
-- Rose
+- Rose (god tier)
+- Rose 
 - Horrorterrors
 - Thorns of Oglogoth
 - Green Sun
+- Light (on outfit)
 Referenced Tracks:
 - Endless Climb
 ---
 Track: Pipeorgankind
+Bandcamp Track ID: 2317863557
 Artists:
 - James Roach
 Duration: 5:04
 URLs:
 - https://homestuck.bandcamp.com/track/pipeorgankind-2
-- https://youtu.be/hTpm_sDz62M
+- https://www.youtube.com/watch?v=hTpm_sDz62M
 Cover Artists:
 - VickyBit
 Cover Art File Extension: png

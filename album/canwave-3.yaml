@@ -15,11 +15,15 @@ Banner Artists:
 - Makin (edits for wiki)
 Banner Dimensions: 1100x216
 Banner File Extension: png
+Banner Style: |-
+    --short-banner-alignment: 57%;
 Wallpaper Artists:
 - yazshu
 - Makin (edits for wiki)
-Wallpaper Style: 'opacity: 0.9;'
+Wallpaper Brightness: 0.75
 Wallpaper File Extension: jpg
+Wallpaper Style: |-
+    opacity: 0.9;
 Color: '#c7b2ff'
 Groups:
 - Cool and New Music Team
@@ -32,6 +36,7 @@ Commentary: |-
 Track: Roundabout
 Directory: roundabout-canwave-3
 Always Reference By Directory: true
+Bandcamp Track ID: 645017605
 Artists:
 - yazshu
 Cover Artists:
@@ -41,7 +46,7 @@ Art Tags:
 Duration: 00:55
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/roundabout
-- https://youtu.be/s6G5p7TOLPk
+- https://www.youtube.com/watch?v=s6G5p7TOLPk
 Referenced Tracks:
 - Roundabout
 - Made in Heaven
@@ -51,6 +56,7 @@ Sampled Tracks:
 ---
 Track: Vapor BLΛNKocity
 Directory: vapor-blankocity
+Bandcamp Track ID: 2571972243
 Artists:
 - WarxTron
 Cover Artists:
@@ -59,7 +65,7 @@ Cover Artists:
 Duration: 02:32
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/vapor-bl-nkocity
-- https://youtu.be/4rsk-i-i4uc
+- https://www.youtube.com/watch?v=4rsk-i-i4uc
 Referenced Tracks:
 - Sburban Jungle
 - Liquid Negrocity
@@ -106,10 +112,11 @@ Lyrics: |-
 Commentary: |-
     <i>Makin:</i> (Wiki editor, 11/20/2024)
     This track's art references the cover for Blank Banshee's album "Blank Banshee 0".
-    <img src="media/misc/blank-banshee.jpg" width="150">
+    <img src="media/misc/references/blank-banshee.jpg" width="150">
 ---
 Track: ~~ GARBAGE ~~ 「 総たわごと 」~~ ultimate fakeout~~
 Directory: garbage-ultimate-fakeout
+Bandcamp Track ID: 4182935044
 Artists:
 - ft-rj
 Cover Artists:
@@ -121,7 +128,7 @@ Art Tags:
 Duration: 04:02
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/garbage-ultimate-fakeout
-- https://youtu.be/ukpWjrVsG4U
+- https://www.youtube.com/watch?v=ukpWjrVsG4U
 Referenced Tracks:
 - Unintentional Touhou
 - can you give me a HAND
@@ -159,6 +166,7 @@ Lyrics: |-
 ---
 Track: S E C R E T - V A P O R - R O M ]
 Directory: secret-vapor-rom
+Bandcamp Track ID: 527946171
 Artists:
 - Minish
 Cover Artists:
@@ -166,13 +174,14 @@ Cover Artists:
 Duration: 00:55
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/s-e-c-r-e-t-v-a-p-o-r-r-o-m
-- https://youtu.be/ie8K3Fy24WU
+- https://www.youtube.com/watch?v=ie8K3Fy24WU
 Referenced Tracks:
 - Secret ROM
 Sampled Tracks:
 - Secret ROM
 ---
 Track: (INTRACTIVE™) VIRTUAL AVATAR SELECTION SCREEN
+Bandcamp Track ID: 2581799144
 Artists:
 - William Leonard
 Cover Artists:
@@ -185,7 +194,7 @@ Art Tags:
 Duration: 01:56
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/intractive-virtual-avatar-selection-screen
-- https://youtu.be/P36jLicXmuU
+- https://www.youtube.com/watch?v=P36jLicXmuU
 Referenced Tracks:
 - (intractive?) Character Selection Screen
 Sampled Tracks:
@@ -200,7 +209,7 @@ Cover Artists:
 Duration: 7:45
 URLs:
 - https://soundcloud.com/splitsuns/light-in-the-darkness
-- https://youtu.be/749Di8pT9B0
+- https://www.youtube.com/watch?v=749Di8pT9B0
 Referenced Tracks:
 - Voidlight
 Commentary: |-
@@ -211,6 +220,7 @@ Commentary: |-
 ---
 Track: ~ * ＳｅＣＲｅＴ ~ ＦｅｅＬｉＮＧｓ * ~
 Directory: secret-feelings
+Bandcamp Track ID: 3800483950
 Artists:
 - Pipko Fanfare
 Cover Artists:
@@ -222,7 +232,7 @@ Art Tags:
 Duration: 01:29
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/--17
-- https://youtu.be/k5w0Vt9bZWk
+- https://www.youtube.com/watch?v=k5w0Vt9bZWk
 Referenced Tracks:
 - track:old-secret
 - Feeling Good
@@ -240,6 +250,7 @@ Lyrics: |-
 ---
 Track: カジュアルな金曜日//CASUALFRIDAYS
 Directory: casualfridays
+Bandcamp Track ID: 2418504131
 Artists:
 - olkiswerve
 Cover Artists:
@@ -247,7 +258,7 @@ Cover Artists:
 Duration: 03:23
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/casualfridays
-- https://youtu.be/2H52hYJLIjA
+- https://www.youtube.com/watch?v=2H52hYJLIjA
 Referenced Tracks:
 - Strung Out Deeper Than The Night
 - track:killers-cboyardee
@@ -267,6 +278,7 @@ Lyrics: |-
 ---
 Track: ᚨ ᛖ ᚻ ᛁ ~ 時楽 ~ ᛚ ᛟ ᚷ ᚾ
 Directory: time-music
+Bandcamp Track ID: 3289397513
 Artists:
 - Akalabeth
 Cover Artists:
@@ -274,9 +286,10 @@ Cover Artists:
 Duration: 01:55
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/--18
-- https://youtu.be/twtQWGE8r0Q
+- https://www.youtube.com/watch?v=twtQWGE8r0Q
 ---
 Track: Warmth
+Bandcamp Track ID: 4253680555
 Artists:
 - ostrichlittledungeon
 Cover Artists:
@@ -284,7 +297,7 @@ Cover Artists:
 Duration: 02:35
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/warmth
-- https://youtu.be/QL3ABo9qa2o
+- https://www.youtube.com/watch?v=QL3ABo9qa2o
 Referenced Tracks:
 - Uwa!! So Temperate♫
 # Sampled Tracks:
@@ -314,10 +327,11 @@ Lyrics: |-
 Commentary: |-
     <i>Makin:</i> (Wiki editor, 11/20/2024)
     This track's art references the album art for "Twin Fantasy" by Car Seat Headrest.
-    <img src="media/misc/twin-fantasy.jpg" width="150">
+    <img src="media/misc/references/twin-fantasy.jpg" width="150">
 ---
 Track: Ton'neru o Sanpo Suru (インストルメンタル)
 Directory: tonneru-o-sanpo-suru
+Bandcamp Track ID: 949455752
 Artists:
 - artist:kobacat
 Cover Artists:
@@ -328,7 +342,7 @@ Art Tags:
 Duration: 02:06
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/tonneru-o-sanpo-suru
-- https://youtu.be/EQMmV19F-_w
+- https://www.youtube.com/watch?v=EQMmV19F-_w
 Referenced Tracks:
 - Light at the End of the Tunnel
 Sampled Tracks:
@@ -344,6 +358,7 @@ Lyrics: |-
       [Some of Michael Bowman's "Adventures Three" plays unintelligibly]
 ---
 Track: ARPEGGIATOR SUNSET
+Bandcamp Track ID: 3271694706
 Artists:
 - Interrobang
 Cover Artists:
@@ -353,13 +368,14 @@ Art Tags:
 Duration: 01:39
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/arpeggiator-sunset
-- https://youtu.be/tp0xV2HQsLk
+- https://www.youtube.com/watch?v=tp0xV2HQsLk
 Commentary: |-
     <i>Makin:</i> (Wiki person)
     This references "Sunrise over Zebes" by Interrobang, an as-of-yet unreleased song.
 ---
 Track: F E L T (フェルト)
 Directory: felt-canwave-3
+Bandcamp Track ID: 4281817804
 Artists:
 - WarxTron
 Cover Artists:
@@ -367,7 +383,7 @@ Cover Artists:
 Duration: 02:44
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/f-e-l-t
-- https://youtu.be/ZKfpei0xuYs
+- https://www.youtube.com/watch?v=ZKfpei0xuYs
 Referenced Tracks:
 - Jade Dragon
 - Rhapsody in Green
@@ -378,6 +394,7 @@ Sampled Tracks:
 - English
 ---
 Track: ruind shop
+Bandcamp Track ID: 2788657973
 Artists:
 - Difarem
 Cover Artists:
@@ -387,7 +404,7 @@ Art Tags:
 Duration: 06:08
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/ruind-shop
-- https://youtu.be/IJQWuu05-nw
+- https://www.youtube.com/watch?v=IJQWuu05-nw
 Referenced Tracks:
 - Ruins (With Strings)
 - Main Theme (Wii Shop Channel)
@@ -409,6 +426,7 @@ Sampled Tracks:
 ---
 Track: F∞ クライミング『CLIMBING』
 Directory: f-climbing
+Bandcamp Track ID: 1720667727
 Artists:
 - SplitSuns
 Cover Artists:
@@ -418,12 +436,13 @@ Art Tags:
 Duration: 02:48
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/f-climbing
-- https://youtu.be/_B9M2DB5PiI
+- https://www.youtube.com/watch?v=_B9M2DB5PiI
 Referenced Tracks:
 - track:climbing-to-infinity
 - Endless Climb
 ---
 Track: Subtropical Urbanization
+Bandcamp Track ID: 2910494204
 Artists:
 - olkiswerve
 Cover Artists:
@@ -435,7 +454,7 @@ Art Tags:
 Duration: 04:08
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/subtropical-urbanization
-- https://youtu.be/7PYAu-hH_1I
+- https://www.youtube.com/watch?v=7PYAu-hH_1I
 Referenced Tracks:
 - Sburban Jungle
 - Like Herod
@@ -445,14 +464,15 @@ Sampled Tracks:
 ---
 Track: Λ Ғ ߠ Є Ԗ Ը ا िƎ
 Directory: afterlife
+Bandcamp Track ID: 502596578
 Artists:
 - Kal-la-kal-la
 Cover Artists:
-- Cosmere64
+- TheCosmere64
 Duration: 05:33
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/--20
-- https://youtu.be/7qtH2fD5G_M
+- https://www.youtube.com/watch?v=7qtH2fD5G_M
 Referenced Tracks:
 - Back to Life
 - Dreamers and The Dead
@@ -470,6 +490,7 @@ Lyrics: |-
 ---
 Track: hey___~
 Directory: hey-canwave-3
+Bandcamp Track ID: 3956262858
 Artists:
 - Interrobang
 Cover Artists:
@@ -477,7 +498,7 @@ Cover Artists:
 Duration: 03:27
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/hey
-- https://youtu.be/V_9m7qX7bkc
+- https://www.youtube.com/watch?v=V_9m7qX7bkc
 Referenced Tracks:
 - It's Never Over (Hey Orpheus)
 Sampled Tracks:
@@ -485,6 +506,7 @@ Sampled Tracks:
 ---
 Track: マイケルボーマンリミックスリミックスリミックス
 Directory: how-do-i-live-wub-machine-remix-remix-remix
+Bandcamp Track ID: 3189210317
 Artists:
 - Difarem
 Cover Artists:
@@ -498,17 +520,18 @@ Cover Art File Extension: jpg
 Duration: 02:03
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/--21
-- https://youtu.be/LMjsEk9aN_4
+- https://www.youtube.com/watch?v=LMjsEk9aN_4
 Referenced Tracks:
 - track:how-do-i-live-wub-machine-remix
 Sampled Tracks:
 - track:how-do-i-live-wub-machine-remix
 ---
 Track: thisissynthwaveright.mp3.wav
+Bandcamp Track ID: 1798645932
 Artists:
 - Wheals
 Cover Artists:
-- Cosmere64
+- TheCosmere64
 Art Tags:
 - Snowman
 Referenced Artworks:
@@ -516,23 +539,24 @@ Referenced Artworks:
 Duration: 03:23
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/thisissynthwaveright-mp3-wav
-- https://youtu.be/NnzIK84z804
+- https://www.youtube.com/watch?v=NnzIK84z804
 Referenced Tracks:
 - Temporal Piano
 - Temporary Secretary
 ---
 Track: Flickwave !! 私はちょうど何が重要か
 Directory: flickwave
+Bandcamp Track ID: 3928462857
 Artists:
 - Ragzilla
 Cover Artists:
-- Cosmere64
+- TheCosmere64
 Art Tags:
 - Jade
 Duration: 02:30
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/flickwave
-- https://youtu.be/vZKYxBKbxO0
+- https://www.youtube.com/watch?v=vZKYxBKbxO0
 Sampled Tracks:
 - track:flicker-porter-robinson
 Lyrics: |-
@@ -566,6 +590,7 @@ Lyrics: |-
 Track: Made in Heaven
 Directory: made-in-heaven-canwave-3
 Always Reference By Directory: true
+Bandcamp Track ID: 2579293709
 Artists:
 - SplitSuns
 Cover Artists:
@@ -577,7 +602,7 @@ Referenced Artworks:
 Duration: 01:58
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/made-in-heaven
-- https://youtu.be/3lpYbmbve-k
+- https://www.youtube.com/watch?v=3lpYbmbve-k
 Referenced Tracks:
 - The Prophets Song
 - track:the-show-must-go-on-queen

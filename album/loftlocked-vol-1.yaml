@@ -1,7 +1,7 @@
 Album: Loftlocked Vol. 1
 Directory Suffix: loftlocked
 Date: July 1, 2014
-Date Added: January 29, 2025
+Date Added: January 30, 2025
 URLs:
 - https://loftlocked.bandcamp.com/album/loftlocked-vol-1
 Cover Artists:
@@ -16,7 +16,7 @@ Commentary: |-
    This album is a collaboration of people I've managed to fool into thinking that this comic was worth any of their time.
 
    I'm greatly pleased to present to you 15 great songs (and 2 equally sweet bonus ones). Don't forget to take a gander at the cool track art we've made!
-
+Crediting Sources: |-
    <i>PatManDX:</i> ([Bandcamp credits blurb](https://loftlocked.bandcamp.com/album/loftlocked-vol-1))
 
    Music by the talents of [[artist:rnd|Rnd (Kurt)]], [[artist:veritas-unae|Veritas Unae (Scott)]], [[artist:tiresiasarchivist|tiresiasArchivist (Matt)]].
@@ -27,6 +27,8 @@ Banner Artists:
 - Niklink (edits for wiki)
 Banner Dimensions: 1100x180
 Banner File Extension: png
+Banner Style: |-
+    --short-banner-alignment: 36%;
 Additional Files:
 - Title: Loftlocked School Bus
   Files:
@@ -35,11 +37,10 @@ Additional Files:
   Files:
   - banner.png
 ---
-Section: Main album
----
 Track: Prelude
 Suffix Directory: true
 Always Reference By Directory: true
+Bandcamp Track ID: 2702289393
 Artists:
 - Veritas Unae
 Duration: 0:12
@@ -50,6 +51,7 @@ Referenced Tracks:
 - Ride on the Magic School Bus
 ---
 Track: Written Page
+Bandcamp Track ID: 2456712111
 Artists:
 - Rnd
 Duration: 2:07
@@ -66,6 +68,7 @@ Suffix Directory: true
 Additional Names:
 - Concentration ([Bandcamp about blurb](https://loftlocked.bandcamp.com/track/concession))
 Always Reference By Directory: true
+Bandcamp Track ID: 3152996098
 Artists:
 - Rnd
 Duration: 1:49
@@ -80,6 +83,7 @@ Referenced Tracks:
 - Unforgiving Terrain
 ---
 Track: Agnostic Prognostic
+Bandcamp Track ID: 4129465622
 Artists:
 - Rnd
 Duration: 3:07
@@ -92,6 +96,7 @@ URLs:
 - https://loftlocked.bandcamp.com/track/agnostic-prognostic-3
 ---
 Track: Hellbrosprite
+Bandcamp Track ID: 3326126550
 Artists:
 - Rnd
 Duration: 3:20
@@ -104,6 +109,7 @@ URLs:
 - https://loftlocked.bandcamp.com/track/hellbrosprite-2
 ---
 Track: Made of Void
+Bandcamp Track ID: 914774329
 Artists:
 - Rnd
 Duration: 2:28
@@ -116,6 +122,7 @@ URLs:
 - https://loftlocked.bandcamp.com/track/made-of-void-2
 ---
 Track: Empty One
+Bandcamp Track ID: 3127030488
 Artists:
 - Rnd
 Duration: 2:58
@@ -131,6 +138,7 @@ Referenced Tracks:
 - Made of Void
 ---
 Track: Heart Container
+Bandcamp Track ID: 793211966
 Artists:
 - Rnd
 Duration: 2:45
@@ -142,11 +150,12 @@ Art Tags:
 URLs:
 - https://loftlocked.bandcamp.com/track/heart-container
 Referenced Tracks:
-- track:select-screen-the-legend-of-zelda-a-link-to-the-past
+- 'Player Select (The Legend of Zelda: A Link to the Past)'
 ---
 Track: Resolve
 Suffix Directory: true
 Always Reference By Directory: true
+Bandcamp Track ID: 1518336520
 Artists:
 - tiresiasArchivist
 Duration: 1:10
@@ -159,10 +168,11 @@ Art Tags:
 URLs:
 - https://loftlocked.bandcamp.com/track/resolve
 Referenced Tracks:
-- track:dark-world-the-legend-of-zelda-a-link-to-the-past
-- track:dark-mountain-forest
+- 'Dark World (The Legend of Zelda: A Link to the Past)'
+- Mountains and Forests of the Dark World
 ---
 Track: Rouge Rogue
+Bandcamp Track ID: 697749616
 Artists:
 - tiresiasArchivist
 Duration: 1:13
@@ -179,6 +189,7 @@ Referenced Tracks:
 - track:MeGaLoVania
 ---
 Track: Crystalmaniacal Countdown
+Bandcamp Track ID: 1074465438
 Artists:
 - Rnd
 Duration: 2:39
@@ -196,6 +207,7 @@ Referenced Tracks:
 - Crystalanthemums
 ---
 Track: Flower Child
+Bandcamp Track ID: 2799722294
 Artists:
 - Rnd
 Duration: 2:36
@@ -229,6 +241,7 @@ Commentary: |-
 Track: Thunderhead
 Suffix Directory: true
 Always Reference By Directory: true
+Bandcamp Track ID: 694448250
 Artists:
 - Veritas Unae
 Duration: 3:21
@@ -239,9 +252,10 @@ URLs:
 - https://loftlocked.bandcamp.com/track/thunderhead
 Commentary: |-
     <i>Veritas Unae:</i> ([Bandcamp about blurb](https://loftlocked.bandcamp.com/track/thunderhead))
+
     The song is very chaotic, representing a world dominated by an [REDACTED] thunderstorm. I tried to bring a balance between tranquility and complete rage, counterbalancing the world of the player with the player [REDACTED].
 
-    <i>Veritas Unae:</i> ([SoundCloud description](https://soundcloud.com/veritasunae/thunderhead), excerpt, 3/3/2014)
+    <i>Veritas Unae:</i> ([SoundCloud description](https://soundcloud.com/veritasunae/thunderhead), 3/3/2014)
 
     I made a song at the request of [[artist:patmandx|Pat]] for his fan adventure, Loftlocked. <i>(Succeeding paragraph same as Bandcamp description, up 'til...)</i>
 
@@ -258,6 +272,7 @@ Commentary: |-
 Track: Obsidian
 Suffix Directory: true
 Always Reference By Directory: true
+Bandcamp Track ID: 359037188
 Artists:
 - Rnd
 Duration: 2:51
@@ -268,6 +283,7 @@ URLs:
 - https://loftlocked.bandcamp.com/track/obsidian-3
 ---
 Track: Loftlocked
+Bandcamp Track ID: 2840324284
 Artists:
 - Veritas Unae
 Duration: 3:20
@@ -282,7 +298,7 @@ Commentary: |-
    This song was tricky to nail, but when I got it, I ran with it, leaving its children and significant other behind in a flurry of musical excitement.<br>
    Do you hear those suspended cymbal rolls? DO YOU HEAR THEM???
 ---
-Section: Bonus tracks
+Aside Section: Bonus tracks
 ---
 Track: Clockwork Physician
 Artists:

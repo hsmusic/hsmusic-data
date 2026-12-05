@@ -1,20 +1,25 @@
 Album: Black
 Directory: black-raid-remix
 Always Reference By Directory: true
+Style: single
 Artists:
 - Raid
 Date: October 25, 2021
-Date Added: January 29, 2025
+Date Added: January 30, 2025
 URLs:
 - https://rudecustard.bandcamp.com/track/black
 - https://www.youtube.com/watch?v=MVxGkCVClQE
 - https://open.spotify.com/album/3LTY4yIzSiC9WaRjKP7MWt
-Cover Artists:
-- Raid
-- Homestuck
+Cover Artwork:
+- File Extension: png
+  Artists:
+  - Raid
+  - Homestuck
+  Origin Details: >-
+    Crop from [??????](https://homestuck.com/blood-spade/1)
 Color: '#ff3b3b'
-Cover Art File Extension: png
 Groups:
+- Raid
 - Fandom
 Wallpaper Artists:
 - Lilithtreasure (edits for wiki)
@@ -23,6 +28,15 @@ Wallpaper Parts:
   Style: |-
     opacity: 0.6;
     background-image: linear-gradient(#000000 0%,#000000 36.6%, #FFFDD0 36.6%, #FFFDD0 37.33%, #270000 37.33%, #270000 62%);
+---
+Track: Black
+Directory: black-raid-remix
+Always Reference By Directory: true
+Duration: 3:42
+Referenced Tracks:
+- track:black
+- My Curse
+- Unite Synchronization
 Commentary: |-
    <i>Raid:</i> ([Bandcamp about blurb](https://rudecustard.bandcamp.com/track/black))
 
@@ -33,7 +47,7 @@ Commentary: |-
    Arrangement, performance, recording, and mixing by me<br>
    Original tune by [[artist:toby-fox]]
 
-   <i>Raid:</i> ([YouTube description](https://www.youtube.com/watch?v=MVxGkCVClQE), excerpt)
+   <i>Raid:</i> ([YouTube description](https://www.youtube.com/watch?v=MVxGkCVClQE))
 
    It's 10/25 in the year 2021. As has been tradition on this channel for the past half-decade, here is a video of me playing some Homestuck music. I had very limited time to practice and record all of this stuff because of school, but I did my best!
 
@@ -52,16 +66,3 @@ Commentary: |-
    Before doing this arrangement, I'd always made sure to avoid using the virtual instrument voice presets that came with my keyboard, like the tenor sax voice I used here. I thought they sounded tacky and strange. But I made an exception for this track because Toby Fox's original version uses a virtual sax and it still sounds great. So I thought I'd imitate him here. And maybe stop being so dismissive of virtual instruments, even if they sound hella fake. The fakeness of the sound does imbue the music with a certain distinctive character, however. I suppose that's something some people might desire and intentionally aim for. This video-gamey, low-fidelity, scrappy kind of character. It does sound good at times.
 
    I was pretty ambitious with this track. Throwing together a ton of parts, altering the track structure to add my own percussion break and solo section, doing a one-man drumline thing with the percussion break, playing a damn virtual guitar on my keyboard. Well. If you thought this was a lot of experimentation for a single video, brace yourself. I got something else coming soon. Get ready.
----
-Track: Black
-Directory: black-raid-remix
-Always Reference By Directory: true
-Duration: 3:42
-URLs:
-- https://rudecustard.bandcamp.com/track/black
-- https://www.youtube.com/watch?v=MVxGkCVClQE
-- https://open.spotify.com/track/5EbYKZVq78NWoPb5H3OPu0
-Referenced Tracks:
-- track:black
-- My Curse
-- Unite Synchronization

@@ -2,16 +2,17 @@ Album: Homestuck Vol. 9
 Date: June 12, 2012
 Date Added: November 15, 2019
 URLs:
-- https://homestuck.bandcamp.com/album/homestuck-vol-9-10-with-s-collide-and-act-7
+- https://homestuck.bandcamp.com/album/homestuck-vol-9
 - https://www.youtube.com/watch?v=n1BVIEipjwk
 - https://www.youtube.com/playlist?list=PLy5UGIMKOXpOfcXVfECYjb09aHc2uSEUv
 Cover Artists:
-- Lazylaz
+- Laz
 Cover Art File Extension: png
 Track Art File Extension: png
 Color: '#f2a400'
 Groups:
 - group:official
+# https://lazili.tumblr.com/post/24966913605/hey-guys-i-had-the-awesome-opportunity-to-do-the
 Art Tags:
 - Jane
 - Roxy
@@ -19,17 +20,20 @@ Art Tags:
 - Jake
 - Lil Cal
 - Rabbit
-- Tavros' lusus
+- Tavros's lusus
 - Vodka Mutini
-- Gamzee
+- Gamzee (god tier)
 - What Pumpkin?
 - Bladekind
 Banner Artists:
-- Lazylaz
+- Laz
 Banner Dimensions: 1100x203
 Banner File Extension: png
+Banner Style: |-
+    --short-banner-alignment: 28%;
 Wallpaper Artists:
 - Homestuck
+Wallpaper Brightness: 0.75
 Wallpaper Style: |-
     opacity: 0.8;
     background-repeat: repeat;
@@ -53,19 +57,19 @@ Commentary: |-
 
     There are plans for more albums [[album:symphony-impossible-to-play|later]] [[album:one-year-older|this]] [[album:genesis-frog|summer]]. You may begin anticipating them starting exactly now.
 
-    <i>Homestuck:</i> ([Bandcamp download blurb](https://web.archive.org/web/20120615174232/https://homestuck.bandcamp.com/album/homestuck-vol-9))
+    @@ [Bandcamp download blurb](https://homestuck.bandcamp.com/album/homestuck-vol-9)
 
     Also contains large-sized track art images for the tracks with art larger than 350x350.
 
-    <i>Homestuck:</i> ([Bandcamp credits blurb](https://web.archive.org/web/20120615174232/https://homestuck.bandcamp.com/album/homestuck-vol-9))
+    @@ [Bandcamp credits blurb](https://homestuck.bandcamp.com/album/homestuck-vol-9)
 
     Contains material by:
 
     [[artist:clark-powell|Clark "Plazmataz" Powell]]<br>
-    [[artist:riki-tsuji]]<br>
+    [[artist:riki-tsuji|Astro Kid]]<br>
     [[artist:svix]]<br>
     [[artist:buzinkai|George Buzinkai]]<br>
-    [[artist:robert-j-lake]]<br>
+    [[artist:rj-lake|Robert J! Lake]]<br>
     [[artist:toby-fox|Toby "Radiation" Fox]]<br>
     [[artist:malcolm-brown]]<br>
     [[artist:mark-j-hadley|Mark Hadley]]<br>
@@ -81,7 +85,7 @@ Commentary: |-
     [[artist:david-dycus|David "Dirtiest" Dycus]]<br>
     [[artist:willow-ascenzo]]<br>
     [[artist:catboss|Mai "konec0" Yishan]]<br>
-    [[artist:dj|DJ Sai Tae]]<br>
+    [[artist:dj-sai-tae|DJ Sai Tae]]<br>
     [[artist:pixelseph|viaSatellite]]<br>
     [[artist:ian-white|Ian "myusernamesmud" White]]<br>
     [[artist:seth-peelle|Seth "Beatfox" Peelle]]<br>
@@ -89,36 +93,35 @@ Commentary: |-
 
     Album assembled by [[artist:toby-fox]]
 
-    Cover art by [[artist:lazylaz]]
+    Cover art by [[artist:laz]]
 
     Track art by lots of lovely people! Click on the tracks to see art and individual track credits.
 
     Homestuck and all associated characters (C) [[artist:andrew-hussie]]
 ---
-Section: Main album
----
 Track: Crystalmethequins
+Bandcamp Track ID: 651661234
 Artists:
 - Clark Powell
-- Riki Tsuji
+- Riki Tsuji (as Astro Kid)
 Duration: 5:13
 URLs:
-- https://homestuck.bandcamp.com/track/crystalmethequins-2
-- https://youtu.be/r8rWfPPrKJ0
+- https://homestuck.bandcamp.com/track/crystalmethequins
+- https://www.youtube.com/watch?v=r8rWfPPrKJ0
 Cover Artists:
 - Richard Gung
 Art Tags:
-- Aradia
 - Vriska
+- Aradia's Soulbot
 Referenced Tracks:
 - Crystamanthequins
 - Crystalanthemums
 Sheet Music Files:
-- Title: Piano score by Do The Musicy Thing
-  Files:
-  - 'Crystalmethequins - Do The Musicy Thing (piano score).pdf'
+- Title: Piano score
+  Artists: [Sean William Calhoun]
+  Files: [Crystalmethequins - Do The Musicy Thing (piano score).pdf]
 Commentary: |-
-    <i>Clark Powell:</i> (composer, [Tumblr](https://plazmataz.tumblr.com/post/25042898937/the-ancients-have-called-it-crystalmethequins), 6/13/2012)
+    <i>Clark Powell:</i> ([Tumblr](https://plazmataz.tumblr.com/post/25042898937/the-ancients-have-called-it-crystalmethequins), 6/13/2012)
 
     The ancients have called it... <b>Crystalmethequins</b>.
 
@@ -134,12 +137,13 @@ Commentary: |-
 ---
 Track: Anbroids V2.0
 Directory: anbroids-v2
+Bandcamp Track ID: 519743757
 Artists:
 - Malcolm Brown
 Duration: 2:19
 URLs:
-- https://homestuck.bandcamp.com/track/anbroids-v20-2
-- https://youtu.be/AVPmUpN_W3o
+- https://homestuck.bandcamp.com/track/anbroids-v20
+- https://www.youtube.com/watch?v=AVPmUpN_W3o
 Cover Artists:
 - Jonathan Griffiths
 Art Tags:
@@ -153,14 +157,15 @@ Referenced Tracks:
 # Sampled Tracks:
 # - Game Boy Startup
 MIDI Project Files:
-- Title: MIDI by IronInvoker47 (piano)
+- Title: MIDI (piano)
+  Artists: [IronInvoker47]
   Files:
   - 'Anbroids V2.0 - IronInvoker47 (piano).mid'
-- Title: MIDI by Unknown
-  Files:
-  - 'Anbroids V2.0 - Unknown.mid'
+- Title: MIDI
+  Artists: [Unknown Artist]
+  Files: [Anbroids V2.0 - Unknown.mid]
 Commentary: |-
-    <i>Malcolm Brown:</i> (composer, [Tumblr](https://dragonxvi.tumblr.com/post/25169840906/anbroids-20-a-commentary-with-bonus), 06/15/2012)
+    <i>Malcolm Brown:</i> ([Tumblr](https://dragonxvi.tumblr.com/post/25169840906/anbroids-20-a-commentary-with-bonus), 06/15/2012)
 
     <code style="color: #e00707">DAVE: we are in the shit now<br>DAVE: we are motherfuckin entrenched in this bitch</code>
 
@@ -219,21 +224,28 @@ Commentary: |-
     The track reminded me a lot of Toejam & Earl, so I wanted to have some kind of ridiculous 90s background, and you can’t get more 90s than complementary colors, triangles, and color halftones. ;) Then I gave Squarewave a Genesis controller necklace for good measure. THE SHUTTER SHADES WERE A SPECIAL BONUS FOR ALL OF YOU <3
 ---
 Track: Trepidation
+Bandcamp Track ID: 2120114645
 Artists:
 - Svix
 Duration: 3:52
 URLs:
-- https://homestuck.bandcamp.com/track/trepidation-2
-- https://youtu.be/WxLtO42_AJQ
-Cover Artists:
-- Kiko B.
-Cover Art File Extension: jpg
-Art Tags:
-- Squarewave
+- https://homestuck.bandcamp.com/track/trepidation
+- https://www.youtube.com/watch?v=WxLtO42_AJQ
+Track Artwork:
+- File Extension: jpg
+  Artists:
+  - Kiko B.
+  Tags:
+  - Squarewave
+- Label: Artist's cut
+  Directory: tumblr
+  Attach Above: true
+  Source: >-
+    [Tumblr](https://kingcheddarxvii.tumblr.com/post/24963011080)
 Referenced Tracks:
 - track:fin-induction
 Commentary: |-
-    <i>Kiko B.:</i> (track artist, [Tumblr](https://kingcheddarxvii.tumblr.com/post/24963011080/since-the-album-is-out-now-i-guess-its-okay-to), 6/12/2012)
+    <i>Kiko B.:</i> ([Tumblr](https://kingcheddarxvii.tumblr.com/post/24963011080/since-the-album-is-out-now-i-guess-its-okay-to), 6/12/2012)
 
     Since the album is out now I guess it’s okay to post this!
 
@@ -242,56 +254,66 @@ Commentary: |-
     It’s not very good but it’s pretty neat to be involved. Now please excuse me as I listen to the whole album in one sitting. Multiple times.
 ---
 Track: Firefly
+Bandcamp Track ID: 1932685783
 Artists:
 - Buzinkai
 Duration: 1:08
 URLs:
-- https://homestuck.bandcamp.com/track/firefly-2
-- https://youtu.be/KC9v0nOnDK8
-Cover Artists:
-- Homestuck
-Cover Art File Extension: gif
-Art Tags:
-- John
-- LoWaS
+- https://homestuck.bandcamp.com/track/firefly
+- https://www.youtube.com/watch?v=KC9v0nOnDK8
+Track Artwork:
+- File Extension: gif
+  Artists:
+  - Homestuck
+  Origin Details: >-
+    From [page 3078](https://homestuck.com/story/3078)
+  Tags:
+  - John
+  - Firefly Cloud
+  - LoWaS
 Commentary: |-
     <i>Buzinkai:</i> (via [[media:misc/commentary-collection.txt|early commentary collection]])
 
     Firefly is a special song. I was walking through a small lot to my apartment in the summertime, and fireflies were all around me. And I just thought of the -perfect- theme for it, and I rushed in to my apartment as fast as I could to get it down. It's the only song that's come to me like that.
 ---
 Track: Whistling Jackhammer
+Bandcamp Track ID: 347799923
 Artists:
-- Robert J! Lake
+- rj lake
 Duration: 3:59
 URLs:
-- https://homestuck.bandcamp.com/track/whistling-jackhammer-2
-- https://youtu.be/a9ExRM4xlw8
-Cover Artists:
-- Homestuck
-Cover Art File Extension: gif
-Art Tags:
-- Dirk
-- Sawtooth
-- Imperial Drones
-- Unbreakable Katana
-- Flooded Earth
-- 'Houston, TX'
+- https://homestuck.bandcamp.com/track/whistling-jackhammer
+- https://www.youtube.com/watch?v=a9ExRM4xlw8
+Track Artwork:
+- File Extension: gif
+  Artists:
+  - Homestuck
+  Origin Details: >-
+    From [page 4970](https://homestuck.com/story/4970)
+  Tags:
+  - Dirk
+  - Sawtooth
+  - Imperial Drones
+  - Unbreakable Katana
+  - Flooded Earth
+  - 'Houston, TX'
 Sheet Music Files:
-- Title: Sheet music by dcheng334
-  Files:
-  - 'Whistling Jackhammer - dcheng334.pdf'
+- Title: Sheet music
+  Artists: [dcheng334]
+  Files: [Whistling Jackhammer - dcheng334.pdf]
 MIDI Project Files:
-- Title: MIDI by dcheng334
-  Files:
-  - 'Whistling Jackhammer - dcheng334.mid'
+- Title: MIDI
+  Artists: [dcheng334]
+  Files: [Whistling Jackhammer - dcheng334.mid]
 ---
 Track: Ugly Betty
+Bandcamp Track ID: 1491968801
 Artists:
-- Robert J! Lake
+- rj lake
 Duration: 3:22
 URLs:
-- https://homestuck.bandcamp.com/track/ugly-betty-2
-- https://youtu.be/EdCZ1kKzb8A
+- https://homestuck.bandcamp.com/track/ugly-betty
+- https://www.youtube.com/watch?v=EdCZ1kKzb8A
 Cover Artists:
 - Tavia Morra
 Cover Art File Extension: jpg
@@ -300,23 +322,39 @@ Art Tags:
 Referenced Tracks:
 - Aggrieve (Violin Refrain)
 Commentary: |-
-    <i>Tavia Morra:</i> (track artist, [Tumblr](https://www.tumblr.com/seeyoutmorra/24975873399/my-homestuck-volume-9-contributions), excerpt, 6/12/2012)
+    <i>Tavia Morra:</i> ([Tumblr](https://www.tumblr.com/seeyoutmorra/24975873399/my-homestuck-volume-9-contributions), 6/12/2012)
 
     RJ gave me the reins on this one. At first I was drawing it in the same style as a later track ([[Before the Beginning and After the End]]) I did art for, but then it quickly turned in to a painting. This palette in particular was fun and challenging to work with. I'm happy with the end result, since it looks like the Batterwitch is cackling as the world burns down around her.
+
+    <i>Tavia Morra:</i> ([Tumblr ask](https://www.tumblr.com/seeyoutmorra/27279482413/i-love-ugly-betty-your-song-for-homestuck-volume), 7/15/2012)
+
+    > i love ugly betty, your song for homestuck volume 9! were you inspired by crystal castles?
+
+    If you're referring to the song for Ugly Betty I didn't write it. [[artist:rj-lake|RJ did.]]
+
+    However, if you're referring to the picture then thank you! I had a ton of fun doing it. I wasn't inspired by anything specific other than a very strong color palette of purples and oranges and pinks that I had picked out well before starting the drawing process.
 ---
 Track: Hate You
+Bandcamp Track ID: 3844337153
 Artists:
 - Toby Fox
 Contributors:
 - Azami (laughter)
 Duration: 2:53
 URLs:
-- https://homestuck.bandcamp.com/track/hate-you-2
-- https://youtu.be/2gU_54ibyKM
-Cover Artists:
-- OhThatNK
-Art Tags:
-- Meenah
+- https://homestuck.bandcamp.com/track/hate-you
+- https://www.youtube.com/watch?v=2gU_54ibyKM
+Track Artwork:
+- Artists:
+  - OhThatNK
+  Tags:
+  - Meenah (ghost)
+- Label: Artist's cut
+  Directory: tumblr
+  Attach Above: true
+  Date: February 29, 2012
+  Source: >-
+    [Tumblr](https://ohthatnk.tumblr.com/post/18481788086/i-wasnt-gonna-draw-her-but-then-i-saw-arguments)
 Referenced Tracks:
 - Condescescion
 - Love You (Feferi's Theme)
@@ -329,9 +367,7 @@ Commentary: |-
 
     based off of the old condesce theme I did [[track:condescescion|last time she debuted]]
 
-    <i>OhThatNK:</i> (full-size artwork, [Tumblr](https://ohthatnk.tumblr.com/post/18481788086/i-wasnt-gonna-draw-her-but-then-i-saw-arguments), 2/29/2012)
-
-    <img src="media/misc/hate-you-full.png" width="250">
+    <i>OhThatNK:</i> ([Tumblr](https://ohthatnk.tumblr.com/post/18481788086/i-wasnt-gonna-draw-her-but-then-i-saw-arguments), 2/29/2012)
 
     I wasn’t gonna draw her, but then I saw arguments about the hairstyle of a teenage fish alien.
 
@@ -349,12 +385,13 @@ Additional Names:
     Pumpkin Party in Colony 13
   Annotation: >-
     [Tumblr](https://dragonxvi.tumblr.com/post/21730096226/pumpkin-party-at-colony-13-it-just-keeps), early file name
+Bandcamp Track ID: 1276136077
 Artists:
 - Malcolm Brown
 Duration: 3:54
 URLs:
-- https://homestuck.bandcamp.com/track/pumpkin-party-in-sea-hitlers-water-apocalypse-2
-- https://youtu.be/LgG8lAVh-EA
+- https://homestuck.bandcamp.com/track/pumpkin-party-in-sea-hitlers-water-apocalypse
+- https://www.youtube.com/watch?v=LgG8lAVh-EA
 Cover Artists:
 - Sylladexter
 Art Tags:
@@ -364,15 +401,15 @@ Art Tags:
 - What Pumpkin?
 - 'cw: alcohol'
 Sheet Music Files:
-- Title: Sheet music by Caustic
-  Files:
-  - "Pumpkin Party in Sea Hitler's Water Apocalypse - Caustic.pdf"
+- Title: Sheet music
+  Artists: [Caustic]
+  Files: [Pumpkin Party in Sea Hitler's Water Apocalypse - Caustic.pdf]
 MIDI Project Files:
-- Title: MIDI by Caustic
-  Files:
-  - "Pumpkin Party in Sea Hitler's Water Apocalypse - Caustic.mid"
+- Title: MIDI
+  Artists: [Caustic]
+  Files: [Pumpkin Party in Sea Hitler's Water Apocalypse - Caustic.mid]
 Commentary: |-
-    <i>Malcolm Brown:</i> (composer, [Tumblr](https://dragonxvi.tumblr.com/post/25099654505/pumpkin-party-in-sea-hitlers-water-apocalypse-a), 06/14/2012)
+    <i>Malcolm Brown:</i> ([Tumblr](https://dragonxvi.tumblr.com/post/25099654505/pumpkin-party-in-sea-hitlers-water-apocalypse-a), 06/14/2012)
 
     Aaah Pumpkin Party in Sea Hitler's Water Apocalypse. Or Pumpkin Party in Colony 413 or whatever I was calling it before I decided to go nuts.  The original working title was just "Pumpkin Party", so at the very least we started somewhere sensible.
 
@@ -419,63 +456,67 @@ Commentary: |-
     Need to really stop listening to Skyrim so much as well... I want to put Dragon Shouts into everything now.
 ---
 Track: Skaianet
+Bandcamp Track ID: 4172875369
 Artists:
 - Mark J. Hadley
 Duration: 2:33
 URLs:
-- https://homestuck.bandcamp.com/track/skaianet-2
-- https://youtu.be/QLdoDAn290A
+- https://homestuck.bandcamp.com/track/skaianet
+- https://www.youtube.com/watch?v=QLdoDAn290A
 Cover Artists:
 - Linnet
 Cover Art File Extension: jpg
 Art Tags:
 - Skaianet Laboratory
 Sheet Music Files:
-- Title: Sheet music by EuniverseCat
-  Files:
-  - 'Skaianet - EuniverseCat.pdf'
+- Title: Sheet music
+  Artists: [EuniverseCat]
+  Files: [Skaianet - EuniverseCat.pdf]
 MIDI Project Files:
-- Title: MIDI by Twix Stix (from Sburbmon)
-  Files:
-  - 'Skaianet - Twix Stix.mid'
+- Title: MIDI (from Sburbmon)
+  Artists: [Twix Stix]
+  Files: [Skaianet - Twix Stix.mid]
 Commentary: |-
     <i>Mark J. Hadley:</i> (via [[media:misc/commentary-collection.txt|early commentary collection]])
 
     I don't have a lot to say about this one, other than that it resembles my earlier pre-Homestuck work more than anything else (i.e., faced-paced and a little repetitive). I still kind of like it though
 ---
 Track: Another Jungle
+Bandcamp Track ID: 1246094969
 Artists:
 - Michael Guy Bowman
 Duration: 4:39
 URLs:
-- https://homestuck.bandcamp.com/track/another-jungle-2
-- https://youtu.be/upRmDHMcREg
+- https://homestuck.bandcamp.com/track/another-jungle
+- https://www.youtube.com/watch?v=upRmDHMcREg
 Cover Artists:
 - Richard Gung
 Art Tags:
 - Roxy
 - Dirk
+- Unbreakable Katana
+- Imperial Battleship
 - Flooded Earth
 Referenced Tracks:
 - Sburban Jungle
 - Showtime (Original Mix)
 Sheet Music Files:
-- Title: Sheet music by Purple1222119 (flash version)
-  Files:
-  - 'Another Jungle - Purple1222119 (flash version).pdf'
+- Title: Sheet music (flash version)
+  Artists: [Purple1222119]
+  Files: [Another Jungle - Purple1222119 (flash version).pdf]
 MIDI Project Files:
-- Title: MIDI by cookiefonster
-  Files:
-  - 'Another Jungle - cookiefonster.mid'
-- Title: MIDI by Purple1222119 (flash version)
-  Files:
-  - 'Another Jungle - Purple1222119 (flash version).mid'
+- Title: MIDI
+  Artists: [cookiefonster]
+  Files: [Another Jungle - cookiefonster.mid]
+- Title: MIDI (flash version)
+  Artists: [Purple1222119]
+  Files: [Another Jungle - Purple1222119 (flash version).mid]
 Commentary: |-
-    <i>Michael Guy Bowman:</i> (composer, [Tumblr](https://web.archive.org/web/20181217221129/http://iambowman.tumblr.com/post/25249439835/everything-you-ever-wanted-to-know-about-another), excerpt, 6/16/2012)
+    <i>Michael Guy Bowman:</i> ([Tumblr](https://web.archive.org/web/20181217221129/http://iambowman.tumblr.com/post/25249439835/everything-you-ever-wanted-to-know-about-another), 6/16/2012)
 
-    Before this track was [[flash:4665|used]] in Homestuck along with Beatfox's [[track:a-taste-for-adventure|"A Taste for Adventure"]], it was actually made for a nearly 3-year-old defunct fan project. Housetrapped was a story about an alternate Sburb session and "Another Jungle" was a the-same-but-different theme for the loading screen of that universe's Sburb client. Sound familiar?
+    Before this track was [[flash:4665|used]] in Homestuck along with Beatfox's [["A Taste for Adventure"]], it was actually made for a nearly 3-year-old defunct fan project. Housetrapped was a story about an alternate Sburb session and "Another Jungle" was a the-same-but-different theme for the loading screen of that universe's Sburb client. Sound familiar?
 
-    When we shifted into gear to create new Homestuck music following the start of Act 6, I was asked to refurbish the forgotten 40-second theme I'd written as the theme to Sburb Alpha. "Another Jungle" is thus the alpha equivalent of [[track:sburban-jungle|"Sburban Jungle"]] which I had written back when Homestuck began - structurally both songs are very similar, but each with their own melodies and sound choices.
+    When we shifted into gear to create new Homestuck music following the start of Act 6, I was asked to refurbish the forgotten 40-second theme I'd written as the theme to Sburb Alpha. "Another Jungle" is thus the alpha equivalent of [["Sburban Jungle"]] which I had written back when Homestuck began - structurally both songs are very similar, but each with their own melodies and sound choices.
 
     "Another Jungle" has the benefit of years of experience with production I did not have when Homestuck began, and to me the fidelity difference really shows. Since writing "Sburban Jungle" I'd become far more familiar with automation, recording, eq, mixing, mastering, and all the techniques that polish a music project. "Another Jungle" is far more dynamic than its predecessor, with each subsequent section of the song having its own unique way of using the instruments and sounds in the project.
 
@@ -486,6 +527,7 @@ Commentary: |-
     And then Homestuck Volume 9 - oh my god, I can't believe I busted my ass so hard back then... I have Another Jungle, which was more stuff in the style of [[Sburban Jungle]]. I think it's more evolved as a piece, I really love the way it progresses, and it's less copycat from section to section. Just a moment of great composition, if I dare say so myself.
 ---
 Track: GameGrl (Original 1993 Mix)
+Bandcamp Track ID: 539260074
 Artists:
 - Michael Guy Bowman
 Contributors:
@@ -493,8 +535,8 @@ Contributors:
 - Tavia Morra (vocals)
 Duration: 3:29
 URLs:
-- https://homestuck.bandcamp.com/track/gamegrl-original-1993-mix-2
-- https://youtu.be/4kdVpq3bnuY
+- https://homestuck.bandcamp.com/track/gamegrl-original-1993-mix
+- https://www.youtube.com/watch?v=4kdVpq3bnuY
 Cover Artists:
 - Tavia Morra
 Cover Art File Extension: jpg
@@ -586,9 +628,9 @@ Lyrics: |-
 
     (Awesome! That was totally rad to the max! I could just keep doing this all day... NOT! I've got games to play, and if you think I'm gonna slow down just to talk to a bunch of amateurs, then you need to seriously blow the dust out of your cartridges. But hey, girls, whenever you need to show those creepy boys who's boss, just remember that GameGrl's got your back. Look for me on specially-marked boxes of Betty Crocker brand snacks and have an adult call the toll-free number to subscribe to the exclusive girls-only GameGrl Magazine. Alright, check you later girlfriends!)
 Commentary: |-
-    <i>Michael Guy Bowman:</i> (composer, [Tumblr](https://web.archive.org/web/20181217213819/http://iambowman.tumblr.com/post/25256423852/everything-you-ever-wanted-to-know-about-gamegrl), 6/16/2012)
+    <i>Michael Guy Bowman:</i> ([Tumblr](https://web.archive.org/web/20181217213819/http://iambowman.tumblr.com/post/25256423852/everything-you-ever-wanted-to-know-about-gamegrl), 6/16/2012)
 
-    Originally we'd planned on doing a Homestuck album that was devoted entirely to the Sburb Alpha kids and their session, all of us doing tracks that would parallel earlier tracks in a same-but-different fashion. While this album became Homestuck Vol. 9, a lot of analogous tracks remained from the original concept, including this track as an alternative to [[track:gamebro-original-1990-mix|"GameBro (Original 1990 Mix)"]] from Homestuck Vol. 6: Heir Transparent.
+    Originally we'd planned on doing a Homestuck album that was devoted entirely to the Sburb Alpha kids and their session, all of us doing tracks that would parallel earlier tracks in a same-but-different fashion. While this album became Homestuck Vol. 9, a lot of analogous tracks remained from the original concept, including this track as an alternative to [["GameBro (Original 1990 Mix)"]] from Homestuck Vol. 6: Heir Transparent.
 
     While we can only imagine what the set-decorating GameGrl magazine from Jane Crocker's bedroom might actually be like, it's pretty easy for me as a child of the 90's to imagine how the magazine might have looked in the era of the Burger King Kid's Club and Lisa Frank. With GameGrl I attempted to capture a lot of the basic messages perpetuated to girls by children's advertising in the 90's:
 
@@ -604,7 +646,7 @@ Commentary: |-
 
     We took our pictures at the Japanese-style game center Arcade UFO. Outtakes can be found [here](https://seeyoutmorra.tumblr.com/post/24983253249/some-of-the-other-photos-from-the-gamegrl).
 
-    <i>Tavia Morra:</i> (vocalist, track artist, [Tumblr](https://www.tumblr.com/seeyoutmorra/24975873399/my-homestuck-volume-9-contributions), excerpt, 6/12/2012)
+    <i>Tavia Morra:</i> ([Tumblr](https://www.tumblr.com/seeyoutmorra/24975873399/my-homestuck-volume-9-contributions), 6/12/2012)
 
     I don't even know where to start.
 
@@ -633,12 +675,13 @@ Commentary: |-
     The GameGrl rap - I loved Erik's [[track:gamebro-original-1990-mix|GameBro rap]], and I thought that - when the idea of there being a GameGrl magazine was introduced - that it would be funny to write a rap and have Tavia perform it. That was based around the idea of there being a gamer girl, as it was, in the 1990s. I think we did a really good job imitating all the, like, nuances of how this girl in overalls with a backwards hat represented the ideals that were being marketed (laughs) through toy commercials, and otherwise, to girls back then. If you think it's cringy, that was the intended effect.
 ---
 Track: ASSAULT
+Bandcamp Track ID: 1705480934
 Artists:
 - Toby Fox
 Duration: 2:21
 URLs:
-- https://homestuck.bandcamp.com/track/assault-2
-- https://youtu.be/4u_Gk9bH5_4
+- https://homestuck.bandcamp.com/track/assault
+- https://www.youtube.com/watch?v=4u_Gk9bH5_4
 Cover Artists:
 - Maf
 Art Tags:
@@ -647,38 +690,47 @@ Art Tags:
 - 'cw: alcohol'
 ---
 Track: A Little Fight Mewsic
+Bandcamp Track ID: 2417285973
 Artists:
 - Thomas Ferkol
 Duration: 2:19
 Cover Art File Extension: jpg
 URLs:
-- https://homestuck.bandcamp.com/track/a-little-fight-mewsic-2
-- https://youtu.be/O-EtZR02vGA
+- https://homestuck.bandcamp.com/track/a-little-fight-mewsic
+- https://www.youtube.com/watch?v=O-EtZR02vGA
 Cover Artists:
 - Amethyst Barron
 Art Tags:
 - God Cat
 Sheet Music Files:
-- Title: Sheet music by silverseer
-  Files:
-  - 'A Little Fight Mewsic - silverseer (piano score).pdf'
+- Title: Sheet music
+  Artists: [silverseer]
+  Files: [A Little Fight Mewsic - silverseer (piano score).pdf]
 MIDI Project Files:
-- Title: MIDI by silverseer
-  Files:
-  - 'A Little Fight Mewsic - silverseer (piano).mid'
+- Title: MIDI
+  Artists: [silverseer]
+  Files: [A Little Fight Mewsic - silverseer (piano).mid]
 ---
 Track: Austin, Atlantis
+Bandcamp Track ID: 3265563755
 Artists:
 - Clark Powell
 Duration: 3:43
 URLs:
-- https://homestuck.bandcamp.com/track/austin-atlantis-2
-- https://youtu.be/wPfUy4j9V7c
-Cover Artists:
-- Nic Carey
-Art Tags:
-- Flooded Earth
-Cover Art File Extension: jpg
+- https://homestuck.bandcamp.com/track/austin-atlantis
+- https://www.youtube.com/watch?v=wPfUy4j9V7c
+Track Artwork:
+- File Extension: jpg
+  Artists:
+  - Nic Carey
+  Tags:
+  - Flooded Earth
+- Label: Artist's cut
+  Directory: tumblr
+  File Extension: jpg
+  Attach Above: true
+  Source: >-
+    [Tumblr](https://tynic.tumblr.com/post/24964072895/full-version-of-the-track-art-i-did-for-clark)
 Referenced Tracks:
 - Beatdown (Strider Style)
 - Atomyk Ebonpyre
@@ -692,11 +744,11 @@ Lyrics: |-
     Magnificat anima mea Dominum (<i>My soul doth magnify the Lord</i>)
     Et exultavit spiritus meus in Deo salutari meo (<i>And my spirit hath rejoiced in God my Saviour</i>)
 MIDI Project Files:
-- Title: MIDI by silverseer (piano)
-  Files:
-  - 'Austin, Atlantis - silverseer (piano).mid'
+- Title: MIDI (piano)
+  Artists: [silverseer]
+  Files: [Austin, Atlantis - silverseer (piano).mid]
 Commentary: |-
-    <i>Clark Powell:</i> (composer, [Tumblr](https://plazmataz.tumblr.com/post/25106444118/austin-atlantis-nothing-inspires-me-more-than), 6/14/2012)
+    <i>Clark Powell:</i> ([Tumblr](https://plazmataz.tumblr.com/post/25106444118/austin-atlantis-nothing-inspires-me-more-than), 6/14/2012)
 
     <b>Austin, Atlantis</b>
 
@@ -710,11 +762,9 @@ Commentary: |-
 
     Additional fun fact: the entire song is played off key, detuned into the spaces between quartertones. The piano itself is significantly flat. This surprised me in how far it went toward making the song sound "sunken."
 
-    Just in case one or two of you might not know, this song and fifty other great Homestuck tunes are all released together on [Volume 9](https://homestuck.bandcamp.com/album/homestuck-vol-9-10-with-s-collide-and-act-7)!
+    Just in case one or two of you might not know, this song and fifty other great Homestuck tunes are all released together on [Volume 9](https://homestuck.bandcamp.com/album/homestuck-vol-9)!
 
-    <i>Nic Carey:</i> (full-size artwork, [Tumblr](https://tynic.tumblr.com/post/24964072895/full-version-of-the-track-art-i-did-for-clark), 6/12/2012)
-
-    <img src="media/misc/austin-atlantis-full.jpg" width="375">
+    <i>Nic Carey:</i> ([Tumblr](https://tynic.tumblr.com/post/24964072895/full-version-of-the-track-art-i-did-for-clark), 6/12/2012)
 
     Full version of the track art I did for Clark Powell’s track Austin, Atlantis, as seen on Homestuck Volume 9 (get it now go go go music music music)
 Review Points:
@@ -728,12 +778,13 @@ Review Points:
     URL: https://discord.com/channels/749042497610842152/779895315750715422/1197653312795856939
 ---
 Track: Despot
+Bandcamp Track ID: 2424170642
 Artists:
 - Erik Scheele
 Duration: 3:36
 URLs:
-- https://homestuck.bandcamp.com/track/despot-2
-- https://youtu.be/O7CI8okTWSg
+- https://homestuck.bandcamp.com/track/despot
+- https://www.youtube.com/watch?v=O7CI8okTWSg
 Cover Artists:
 - Tavia Morra
 Cover Art File Extension: jpg
@@ -744,32 +795,33 @@ Art Tags:
 - Unbreakable Katana
 - SBaHJ
 Sheet Music Files:
-- Title: Piano score by adamus
-  Files:
-  - 'Despot - adamus (piano score).pdf'
+- Title: Piano score
+  Artists: [adamus]
+  Files: [Despot - adamus (piano score).pdf]
 MIDI Project Files:
-- Title: MIDI by cookiefonster
-  Files:
-  - 'Despot - cookiefonster.mid'
-- Title: MIDI by adamus (piano)
-  Files:
-  - 'Despot - adamus (piano).mid'
+- Title: MIDI
+  Artists: [cookiefonster]
+  Files: [Despot - cookiefonster.mid]
+- Title: MIDI (piano)
+  Artists: [adamus]
+  Files: [Despot - adamus (piano).mid]
 Commentary: |-
-    <i>Erik Scheele:</i> (composer, [Tumblr](https://erikscheele.tumblr.com/post/24963696053/volume-9), excerpt, 6/12/2012)
+    <i>Erik Scheele:</i> ([Tumblr](https://erikscheele.tumblr.com/post/24963696053/volume-9), 6/12/2012)
 
     Started as a sequel to [[track:upward-movement-dave-owns|Upward Movement]], before [[artist:andrew-hussie|Hussie]] skipped over that entire sequence, which made me try to build it into a general Dirk theme. Sort of like a rise to power, from princehood to kinghood, or sommat. Maybe even a character theme, though I can't really make those calls.
 
-    <i>Tavia Morra:</i> (track artist, [Tumblr](https://www.tumblr.com/seeyoutmorra/24975873399/my-homestuck-volume-9-contributions), excerpt, 6/12/2012)
+    <i>Tavia Morra:</i> ([Tumblr](https://www.tumblr.com/seeyoutmorra/24975873399/my-homestuck-volume-9-contributions), 6/12/2012)
 
-    This picture started with an innocent suggestion from [[artist:robert-j-lake|RJ]] who imagined Dirk riding a [super hang on motorcycle](https://en.wikipedia.org/wiki/Super_Hang-On) to this song. I took the idea over to [[artist:erik-scheele|Jit]] who then helped me develop the picture to what it became, suggesting the [FF7 motorcycle chase](https://www.youtube.com/watch?v=LUUbp-4kKMA) as inspiration and to turn the motorcycle in to Sawtooth.
+    This picture started with an innocent suggestion from [[artist:rj-lake|RJ]] who imagined Dirk riding a [super hang on motorcycle](https://en.wikipedia.org/wiki/Super_Hang-On) to this song. I took the idea over to [[artist:erik-scheele|Jit]] who then helped me develop the picture to what it became, suggesting the [FF7 motorcycle chase](https://www.youtube.com/watch?v=LUUbp-4kKMA) as inspiration and to turn the motorcycle in to Sawtooth.
 ---
 Track: Stress
+Bandcamp Track ID: 1237216364
 Artists:
 - Toby Fox
 Duration: 2:02
 URLs:
-- https://homestuck.bandcamp.com/track/stress-2
-- https://youtu.be/RZGdkT96JDs
+- https://homestuck.bandcamp.com/track/stress
+- https://www.youtube.com/watch?v=RZGdkT96JDs
 Cover Artists:
 - P-RO
 Art Tags:
@@ -808,14 +860,15 @@ Commentary: |-
     ** Bonus challenge: See if you can count out how I divided the measures in this song! If you can do this, you can easily understand how to compose in time signatures like this. It's actually VERY simple and derived directly from the other breakdowns I did.
 ---
 Track: Minihoof's Adventure
+Bandcamp Track ID: 2770991492
 Artists:
 - Michael Guy Bowman
 Contributors:
 - Tavia Morra (vocals)
 Duration: 2:47
 URLs:
-- https://homestuck.bandcamp.com/track/minihoofs-adventure-2
-- https://youtu.be/KMyh7F9cyrE
+- https://homestuck.bandcamp.com/track/minihoofs-adventure
+- https://www.youtube.com/watch?v=KMyh7F9cyrE
 Cover Artists:
 - Tavia Morra
 Cover Art File Extension: jpg
@@ -823,7 +876,7 @@ Art Tags:
 - Maplehoof
 - GameBro
 Commentary: |-
-    <i>Michael Guy Bowman:</i> (composer, [Tumblr](https://web.archive.org/web/20181217215239/http://iambowman.tumblr.com/post/25318296794/everything-you-ever-wanted-to-know-about), excerpt, 6/17/2012)
+    <i>Michael Guy Bowman:</i> ([Tumblr](https://web.archive.org/web/20181217215239/http://iambowman.tumblr.com/post/25318296794/everything-you-ever-wanted-to-know-about), 6/17/2012)
 
     I get the feeling that down the line there will be an explanation for why exactly there's a tiny Maplehoof on Dirk Strider's desk and it will be one of the biggest plot revelations in all of Homestuck. For me it was a cue that there needed to be a Sburb Alpha universe parallel for the song [[track:maplehoofs-adventure]], which in itself was a spiritual sequel to [[Pony Chorale]]. It's sort of a reality check to realize that I have written not one, not two, but three songs for cartoon ponies now - I guess that's part of this disease we call the Internet.
 
@@ -833,7 +886,7 @@ Commentary: |-
 
     Out of all the tracks for Volume 9 I worked on, this one was a real breeze. I was on such a roll that I considered making it ten minutes long just to piss off everyone, but I knew that I'd most likely be asked to cut it down if I'd gone to that kind of excess, and I had other tracks to work on.
 
-    <i>Tavia Morra:</i> (vocalist, track artist, [Tumblr](https://www.tumblr.com/seeyoutmorra/24975873399/my-homestuck-volume-9-contributions), excerpt, 6/12/2012)
+    <i>Tavia Morra:</i> ([Tumblr](https://www.tumblr.com/seeyoutmorra/24975873399/my-homestuck-volume-9-contributions), 6/12/2012)
 
     Bowman and I quickly settled on the idea of a picture emphasizing the size of Minihoof, but couldn't decide on a specific way to show it. Maybe put a magnifying glass over the little pony? Having her next to Dirk's hand while he typed on the computer? The energy of the track made us think of little Minihoof running through an obstacle course Dirk set up for her on his desk, thus the stapler, the tacks, the brads, the pencils, and the GameBro Magazines. This was a super fun one for me since I had such a personal investment in it.
 
@@ -846,18 +899,18 @@ Commentary: |-
     "What song on the Homestuck soundtrack did you have the most fun making?" I'm gonna say Minihoof's Adventure. I hate to say it, but like, every second I was working on that, there was a smile on my face.
 ---
 Track: Encore
+Bandcamp Track ID: 2768483561
 Artists:
 - Malcolm Brown
 Duration: 3:09
 URLs:
-- https://homestuck.bandcamp.com/track/encore-2
-- https://youtu.be/d8R1N5h3Mzc
+- https://homestuck.bandcamp.com/track/encore
+- https://www.youtube.com/watch?v=d8R1N5h3Mzc
 Cover Artists:
 - Bea
 Art Tags:
 - Jake
 - Twin M9 Berettas
-- Forge
 - Pacific Island
 - 'cw: blood'
 Referenced Tracks:
@@ -865,7 +918,7 @@ Referenced Tracks:
 - Lifdoff
 - Unite Synchronization
 Commentary: |-
-    <i>Malcolm Brown:</i> (composer, [Tumblr](https://dragonxvi.tumblr.com/post/25013635613/encore-a-commentary), 06/13/2012)
+    <i>Malcolm Brown:</i> ([Tumblr](https://dragonxvi.tumblr.com/post/25013635613/encore-a-commentary), 06/13/2012)
 
     Let's talk about Encore! Or "Showtime 2: Encore".
 
@@ -897,7 +950,7 @@ Commentary: |-
 
     And that's Encore! Hope ya'll enjoyed that little trip back down memory lane!
 
-    <i>Bea:</i> (track artist, [Tumblr](https://beesmygod.tumblr.com/post/24962863472/oh-ok-i-can-post-this-now), 6/12/2012)
+    <i>Bea:</i> ([Tumblr](https://beesmygod.tumblr.com/post/24962863472/oh-ok-i-can-post-this-now), 6/12/2012)
 
     oh ok i can post this now
 
@@ -906,12 +959,13 @@ Commentary: |-
     ♥ʕ◡ᴥ◕`ʔ┏┏
 ---
 Track: Expedition
+Bandcamp Track ID: 91589919
 Artists:
 - Mark J. Hadley
 Duration: 2:29
 URLs:
-- https://homestuck.bandcamp.com/track/expedition-2
-- https://youtu.be/UjUpiHOtjWs
+- https://homestuck.bandcamp.com/track/expedition
+- https://www.youtube.com/watch?v=UjUpiHOtjWs
 Cover Artists:
 - EsfiArt
 Art Tags:
@@ -922,11 +976,11 @@ Referenced Tracks:
 - English
 - Explore
 Commentary: |-
-    <i>Mark J. Hadley:</i> (composer, via [[media:misc/commentary-collection.txt|early commentary collection]])
+    <i>Mark J. Hadley:</i> (via [[media:misc/commentary-collection.txt|early commentary collection]])
 
     As I've mentioned before, I really like finding ways to combine themes. In this case, I combined 'Explore' and 'English' in a style inspired by the sailing theme from 'Legend of Zelda: The Wind Waker'. (It's easy to miss the theme from 'English', since it's a lot more upbeat and in a major key.) I don't use brass a lot when I write, but I think it came out well here.
 
-    <i>EsfiArt:</i> (track artist, [Tumblr](https://web.archive.org/web/20180407051347/http://kiddybro.tumblr.com/post/24963870530), 6/12/2012)
+    <i>EsfiArt:</i> ([Tumblr](https://web.archive.org/web/20180407051347/http://kiddybro.tumblr.com/post/24963870530), 6/12/2012)
 
     WELP GUESS IT’S TIME TO POST THIS NOW
 
@@ -935,20 +989,26 @@ Commentary: |-
     GOLLY THIS WAS FUN TO DO
 ---
 Track: Elephant Gun
+Bandcamp Track ID: 4139026211
 Artists:
 - Michael Guy Bowman
 Duration: 2:39
 URLs:
-- https://homestuck.bandcamp.com/track/elephant-gun-2
-- https://youtu.be/60Qjl1iyZ4U
-Cover Artists:
-- 8bitkitten
-Art Tags:
-- Jake
-- Tavros' lusus
-- Blunderbuss
+- https://homestuck.bandcamp.com/track/elephant-gun
+- https://www.youtube.com/watch?v=60Qjl1iyZ4U
+Track Artwork:
+- Artists:
+  - 8bitkitten
+  Tags:
+  - Jake
+  - Tavros's lusus
+  - Blunderbuss
+- Label: Alternate artwork
+  Directory: alternate
+  Attach Above: true
+  Source: album download
 Commentary: |-
-    <i>Michael Guy Bowman:</i> (composer, [Tumblr](https://web.archive.org/web/20181217214959/http://iambowman.tumblr.com/post/25321675570/everything-you-ever-wanted-to-know-about-elephant), excerpt, 6/17/2012)
+    <i>Michael Guy Bowman:</i> ([Tumblr](https://web.archive.org/web/20181217214959/http://iambowman.tumblr.com/post/25321675570/everything-you-ever-wanted-to-know-about-elephant), 6/17/2012)
 
     This is pure Jake strife music - I started this project with the definite goal in mind to make something that sounded purely like video game music for a battle. Jake English is sort of the archetypal Roosevelt-type swashbuckler with all the bravado of a turn-of-the-century primitivist. For him, the palette of sounds is instantaneous: heavy percussion rumbling at a breakneck pace. I threw in chimes, timpani, xylophone, glockenspiel, cymbal crashes, and an uncompromising drum machine to get the atmosphere I wanted.
 
@@ -956,7 +1016,7 @@ Commentary: |-
 
     What was excellent about working on this track is it's one of the first instances in a while where I had really freed myself from any preconceived goals for the song's form and just decided to write a track from start to finish and see what felt right. I ended up at sort of the golden length - the song begins to loop at 2:15, making it still functional as video game music, and fades out by 2:39. [[artist:tavia-morra|Tavia]] pointed out to me that pop songs that run a bit short of 3 minutes tend to be incredibly satisfying, especially for a first time listener, as they ask for your attention for an amount of time that doesn't wear you down. Out of all my tracks for Vol. 9, this is the one I find the easiest to listen to on a loop.
 
-    <i>8bitkitten:</i> (track artist, [Tumblr](https://kitten-burrito.tumblr.com/post/25391031646), 6/18/2012)
+    <i>8bitkitten:</i> ([Tumblr](https://kitten-burrito.tumblr.com/post/25391031646), 6/18/2012)
 
     I was thrilled to get the opportunity of illustrating your music. It’s always so gosh darn fun. =3
 
@@ -964,13 +1024,11 @@ Commentary: |-
 
     Elephant Gun, I think that one was a bit Frank Zappa influenced. I like the weird breakdown on it that's jumping around. I think if I were playing a game and I had to do a little battle, and (gesturing) press my buttons and pick my attacks while that was playing, I would be pretty hype, and not get, like, bored and driven crazy, the way that sometimes you can be in an RPG.
 
-    <i>8bitkitten:</i> (alternate artwork, [Tumblr](https://kitten-burrito.tumblr.com/post/24979824333), 6/12/2012)
-
-    <img src="media/misc/elephant-gun-bonus.png" width="300">
+    <i>8bitkitten:</i> ([Tumblr](https://kitten-burrito.tumblr.com/post/24979824333), 6/12/2012)
 
     After listening to this energetic strife theme, I imagined Jake English is hunting down a pesky Tinkerbull. &gt;:3
 
-    <i>8bitkitten:</i> (alternate artwork, [Tumblr](https://kitten-burrito.tumblr.com/post/24982629793), 6/12/2012)
+    <i>8bitkitten:</i> ([Tumblr](https://kitten-burrito.tumblr.com/post/24982629793), 6/12/2012)
 
     <b>Elephant Gun post edit</b>
 
@@ -979,31 +1037,33 @@ Commentary: |-
     Sorry to those of you who have already reblogged the first version, although I appreciate it either way!  ^__^’
 ---
 Track: Miasmajesty
+Bandcamp Track ID: 633677134
 Artists:
 - Solatrus
 - Nick Smalley
 Duration: 3:20
 URLs:
-- https://homestuck.bandcamp.com/track/miasmajesty-2
-- https://youtu.be/cfzEta7PCkk
+- https://homestuck.bandcamp.com/track/miasmajesty
+- https://www.youtube.com/watch?v=cfzEta7PCkk
 Cover Artists:
 - Tavia Morra
 Art Tags:
 - Dirk
 - Derse
 Commentary: |-
-    <i>Tavia Morra:</i> (track artist, [Tumblr](https://www.tumblr.com/seeyoutmorra/24975873399/my-homestuck-volume-9-contributions), excerpt, 6/12/2012)
+    <i>Tavia Morra:</i> ([Tumblr](https://www.tumblr.com/seeyoutmorra/24975873399/my-homestuck-volume-9-contributions), 6/12/2012)
 
     You ever have one of those days where the pen and photoshop just seem to be behaving? I was having one of those days and as a result this picture of Dirk happened. He's holding a Derse flag with the pointy end coming at the viewer. This man means business.
 ---
 Track: Jane Dargason
+Bandcamp Track ID: 2026872460
 Artists:
 - Clark Powell
-- Robert J! Lake
+- rj lake
 Duration: 3:43
 URLs:
-- https://homestuck.bandcamp.com/track/jane-dargason-2
-- https://youtu.be/jSczYjYAaUY
+- https://homestuck.bandcamp.com/track/jane-dargason
+- https://www.youtube.com/watch?v=jSczYjYAaUY
 Cover Artists:
 - Dawn Davis
 Art Tags:
@@ -1011,30 +1071,31 @@ Art Tags:
 - LoCaH
 - Rabbit
 Referenced Tracks:
-- track:jane-dargason-may-11
+- Jane Dargason (5/11/2012)
 Sampled Tracks:
 - Life in Technicolor
 Commentary: |-
-    <i>Clark Powell:</i> (co-composer, [Tumblr](https://plazmataz.tumblr.com/post/25536699941/jane-dargason-it-may-be-a-little-late-by-now-but), 6/20/2012)
+    <i>Clark Powell:</i> ([Tumblr](https://plazmataz.tumblr.com/post/25536699941/jane-dargason-it-may-be-a-little-late-by-now-but), 6/20/2012)
 
     <b>Jane Dargason</b>
 
     It may be a little late by now, but I wanted to give one more of my songs from Volume 9 a post of its own.
 
-    First let me say that [[artist:robert-j-lake|RJ Lake]] is a joy to work with. We sent Jane Dargason back and forth between us, remixing each other's remixes until the track was in its final state. For reference:
+    First let me say that [[artist:rj-lake|RJ Lake]] is a joy to work with. We sent Jane Dargason back and forth between us, remixing each other's remixes until the track was in its final state. For reference:
 
     - The original sketch put together by RJ [[track:jane-dragon|sounded like this]].
-    - By the end of the process, things had [evolved quite a bit](https://homestuck.bandcamp.com/track/jane-dargason-2).
+    - By the end of the process, things had [evolved quite a bit](https://homestuck.bandcamp.com/track/jane-dargason).
 
     I also want to take a moment to say that my good friend [[artist:dawn-davis|Dawn]] did a spectacular job on the track art! She has a wondrous way with colors, and her drawings of the Homestuck kids have a childlike optimism about them. Nothing could have been a more perfect match for a track like this one!
 ---
 Track: Before the Beginning and After the End
+Bandcamp Track ID: 2614716863
 Artists:
-- Robert J! Lake
+- rj lake
 Duration: 4:27
 URLs:
-- https://homestuck.bandcamp.com/track/before-the-beginning-and-after-the-end-2
-- https://youtu.be/Nab_SoEy8rk
+- https://homestuck.bandcamp.com/track/before-the-beginning-and-after-the-end
+- https://www.youtube.com/watch?v=Nab_SoEy8rk
 Cover Artists:
 - Tavia Morra
 Cover Art File Extension: jpg
@@ -1046,38 +1107,42 @@ Art Tags:
 Referenced Tracks:
 - Before Before the Beginning
 Commentary: |-
-    <i>Tavia Morra:</i> (track artist, [Tumblr](https://www.tumblr.com/seeyoutmorra/24975873399/my-homestuck-volume-9-contributions), excerpt, 6/12/2012)
+    <i>Tavia Morra:</i> ([Tumblr](https://www.tumblr.com/seeyoutmorra/24975873399/my-homestuck-volume-9-contributions), 6/12/2012)
 
     This was one of the last track art pieces I did that I had a lot of fun with. I didn't really know what I was doing when I went in, but as soon as I had laid out what Alpha Kid went where, the colors instantly stood out in my mind. I really like the way this one came out.
 ---
 Track: Bridge of Stars
+Bandcamp Track ID: 2476388807
 Artists:
 - Thomas Ferkol
 Duration: 3:35
 URLs:
-- https://homestuck.bandcamp.com/track/bridge-of-stars-2
-- https://youtu.be/yQSb3LMPk0Q
+- https://homestuck.bandcamp.com/track/bridge-of-stars
+- https://www.youtube.com/watch?v=yQSb3LMPk0Q
 Cover Artists:
 - 8bitkitten
 Art Tags:
-- John
-- Jade
+- John (god tier)
+- Jade (dog tier)
 - Davesprite
-- Fenestrology
+- Fourth Wall
+Referenced Tracks:
+- Bridge of Stars Preview 3
 Commentary: |-
-    <i>8bitkitten:</i> (track artist, [Tumblr](https://kitten-burrito.tumblr.com/post/24980972616), 6/12/2012)
+    <i>8bitkitten:</i> ([Tumblr](https://kitten-burrito.tumblr.com/post/24980972616), 6/12/2012)
 
     This soothing track sets the atmosphere for Davesprite, Jade Harley, and John Egbert as they cross the Yellow Yard.  UuU
 ---
 Track: Cumulating Dreams
+Bandcamp Track ID: 1012959620
 Artists:
 - Solatrus
 Contributors:
 - Clark Powell (cello)
 Duration: 3:11
 URLs:
-- https://homestuck.bandcamp.com/track/cumulating-dreams-2
-- https://youtu.be/80ZicKue9yM
+- https://homestuck.bandcamp.com/track/cumulating-dreams
+- https://www.youtube.com/watch?v=80ZicKue9yM
 Cover Artists:
 - Nyanface
 Art Tags:
@@ -1086,19 +1151,23 @@ Art Tags:
 - Prospit
 ---
 Track: Busting Makes Me Feel Good
+Bandcamp Track ID: 3290152926
 Artists:
 - Michael Guy Bowman
 Duration: 3:25
 URLs:
-- https://homestuck.bandcamp.com/track/busting-makes-me-feel-good-2
-- https://youtu.be/ObxMP2v6ke8
+- https://homestuck.bandcamp.com/track/busting-makes-me-feel-good
+- https://www.youtube.com/watch?v=ObxMP2v6ke8
 Cover Artists:
 - Victoria Grace Elliott
 Cover Art File Extension: jpg
 Art Tags:
-- John
+- John (god tier)
 - Jade
 - Davesprite
+- Breath
+- Space
+- Time
 Referenced Tracks:
 - Ghostbusters
 Lyrics: |-
@@ -1115,7 +1184,7 @@ Lyrics: |-
     FEEL FEEL FEEL FEEL GOOD GOOD GOOD GOOD<br>FEEL FEEL FEEL FEEL GOOD GOOD GOOD GOOD<br>(Bustin' makes me feel good!)<br>FEEL FEEL FEEL FEEL GOOD GOOD GOOD GOOD<br>FEEL FEEL FEEL FEEL GOOD GOOD GOOD GOOD<br>(Bustin' makes me feel good!)
     Bu-bu-bu-bustin' makes me feel good!<br>Bu-bu-bu-bustin'!<br>Bu-bu-bu-bu-bustin'!<br>Bu-bu-bu-bustin' makes me feel good!
 Commentary: |-
-    <i>Michael Guy Bowman:</i> (composer, [Tumblr](https://web.archive.org/web/20181217221127/http://iambowman.tumblr.com/post/25336980539/everything-you-ever-wanted-to-know-about-busting), excerpt, 6/17/2012)
+    <i>Michael Guy Bowman:</i> ([Tumblr](https://web.archive.org/web/20181217221127/http://iambowman.tumblr.com/post/25336980539/everything-you-ever-wanted-to-know-about-busting), 6/17/2012)
 
     This track was an attempt to try something in the same vain as the soundtrack to Jet Set Radio Future which was recommended to me by friends [[artist:erik-scheele|Erik Scheele]] and [[artist:richard-gung|Richard Gung]]. Composer Hideki Naganuma has created some of the most intricate and engaging pieces of dance music I've ever heard - his signature approach is his construction of entire songs around only a handful of samples (check out ["Funky Dealer"](https://www.youtube.com/watch?v=XpAF8bGm-MM) for a good example).
 
@@ -1123,11 +1192,11 @@ Commentary: |-
 
     The majority of the track is driven by drum and crowd samples with some very funky but intentionally primitive synths on top. I liked the idea of building up to some big climactic house beat, and the climax of the song is sort of an homage to [[artist:kalibration|Kalibration]] and his EDM project Screamcatcher (albeit missing all the cool).
 
-    <i>Michael Guy Bowman:</i> (Bowmantown Discord, excerpts, 9/11/2017)
+    <i>Michael Guy Bowman:</i> (Bowmantown Discords, 9/11/2017)
 
     Busting makes me feel [ahead of the game](https://www.youtube.com/watch?v=0tdyU_gW6WE)
 
-    [[artist:robert-j-lake|RJ]] once called me a Neil Wannabe I think on Twitter<br>
+    [[artist:rj-lake|RJ]] once called me a Neil Wannabe I think on Twitter<br>
     [[artist:richard-gung|Richard]] called me "budget Lemon Demon" in college<br>
     It is the thing that appears on my related artists on Spotify<br>
     Neil is fantastic though, if this is great minds thinking alike I'm honored
@@ -1139,12 +1208,13 @@ Commentary: |-
     (gasp) Busting Makes Me Feel Good! Now that's a piece where I have to say... I beat Neil Cicierega to the punch on that! I'm just saying! He did that [Bustin'](https://www.youtube.com/watch?v=0tdyU_gW6WE) thing years later. I beat him to the punch. I'm not - no, I'm not sore about that, you know. Parallel thinking. Everybody wanted to make fun of Ghostbusters. It's a weird line. I mean, "busting makes me feel good"... you know, there's entendre built in there, you know.
 ---
 Track: Everything is Something to Somebody
+Bandcamp Track ID: 3698966015
 Artists:
-- Robert J! Lake
+- rj lake
 Duration: 3:06
 URLs:
-- https://homestuck.bandcamp.com/track/everything-is-something-to-somebody-2
-- https://youtu.be/reSPRXEtVmg
+- https://homestuck.bandcamp.com/track/everything-is-something-to-somebody
+- https://www.youtube.com/watch?v=reSPRXEtVmg
 Cover Artists:
 - Tavia Morra
 Cover Art File Extension: jpg
@@ -1154,7 +1224,7 @@ Art Tags:
 - Roxy's home
 - What Pumpkin?
 Commentary: |-
-    <i>Tavia Morra:</i> (track artist, [Tumblr](https://www.tumblr.com/seeyoutmorra/24975873399/my-homestuck-volume-9-contributions), excerpt, 6/12/2012)
+    <i>Tavia Morra:</i> ([Tumblr](https://www.tumblr.com/seeyoutmorra/24975873399/my-homestuck-volume-9-contributions), 6/12/2012)
 
     This is another one that RJ let me do whatever I wanted on. After thinking about the title of the track, I remembered the moment in Homestuck when we all finally found out the answer to the infamous question ["What Pumpkin?"](https://www.homestuck.com/story/4853) And what a heartwarming answer it was! To me, this was one of the most gentle tear-jerking moments in the comic to date. It just made sense to draw.
 ---
@@ -1162,20 +1232,23 @@ Track: iRRRRRRRRECONCILA8LE
 Directory: iRRRRRRRRECONCILA8LE
 Additional Names:
 - Irreconcilable (quirk-free)
+Bandcamp Track ID: 641117770
 Artists:
 - Michael Guy Bowman
 Contributors:
 - Thomas Ferkol (electric guitar)
+- Andrew Huo (violin)
 Duration: 1:41
 URLs:
-- https://homestuck.bandcamp.com/track/irrrrrrrreconcila8le-2
-- https://youtu.be/IyVUutdaP8E
+- https://homestuck.bandcamp.com/track/irrrrrrrreconcila8le
+- https://www.youtube.com/watch?v=IyVUutdaP8E
 Cover Artists:
 - 8bitkitten
 Art Tags:
 - Tavrisprite
+- Light
 Commentary: |-
-    <i>Michael Guy Bowman:</i> (composer, [Tumblr](https://web.archive.org/web/20181217214957/http://iambowman.tumblr.com/post/25387008672/everything-you-ever-wanted-to-know-about), excerpt, 6/18/2012)
+    <i>Michael Guy Bowman:</i> ([Tumblr](https://web.archive.org/web/20181217214957/http://iambowman.tumblr.com/post/25387008672/everything-you-ever-wanted-to-know-about), 6/18/2012)
 
     Before there was 20+ hours of music in the Homestuck catalog, the music team's task was to create new themes at a moment's notice for new elements of the story. When Tavrisprite appeared in the comic, I challenged myself to make a suitable theme at the same pace I might once have cobbled something together back in 2009. I posted the resulting demo track on my Soundcloud the same day as the character made its debut.
 
@@ -1185,11 +1258,19 @@ Commentary: |-
 
     Oh, iRRRRRRRRECONCILA8LE, I was so happy with that one. I would have liked to have seen the, uh, the [attempted merge](https://www.homestuck.com/story/4829) between Tavros and Vriska go on longer, and wrote it as soon as I saw it happen - wrote, like, the first chunk of it before the additional guitar with Thomas Ferkol on it. And then when they updated the comic and the two of them [immediately blew apart](https://www.homestuck.com/story/4837), I had no choice but to cap it off with the sound of, you know, the whole thing (pfwhoosh) popping apart, and a random honk in, just for the sake of keeping you all on your toes. (dramatic honkscare)
 
-    <i>8bitkitten:</i> (track artist, [Tumblr](https://kitten-burrito.tumblr.com/post/24981766963), 6/12/2012)
+    <i>8bitkitten:</i> ([Tumblr](https://kitten-burrito.tumblr.com/post/24981766963), 6/12/2012)
 
     I wanted to compliment Bowman’s rockin’ Tavrisprite theme. }::::)
+Crediting Sources: |-
+    <i>Michael Guy Bowman:</i> ([Bandcamp credits blurb](https://bowman.bandcamp.com/track/irrrrrrrreconcila8le) on [[track:irrrrrrrreconcila8le-bowmanstuck|Bowmanstuck]], 1/20/2025)
+
+    [[artist:michael-guy-bowman]]<br>
+    Guitar solo by [[artist:thomas-ferkol]]<br>
+    Violin by [[artist:andrew-huo]]<br>
+    [[album:homestuck-vol-9|Homestuck Vol. 9]] (What Pumpkin, 2012)
 ---
 Track: I'm a Member of the Midnight Crew (Post-Punk Version)
+Bandcamp Track ID: 2160915007
 Artists:
 - Michael Guy Bowman
 Contributors:
@@ -1197,16 +1278,18 @@ Contributors:
 - Marcy Nabors (theremin & accordion)
 Duration: 3:50
 URLs:
-- https://homestuck.bandcamp.com/track/im-a-member-of-the-midnight-crew-post-punk-version-2
-- https://youtu.be/nU9YXh_0L4Y
+- https://homestuck.bandcamp.com/track/im-a-member-of-the-midnight-crew-post-punk-version
+- https://www.youtube.com/watch?v=nU9YXh_0L4Y
 Cover Artists:
 - Cari Garafalo
 Cover Art File Extension: jpg
 Art Tags:
-- Jack Noir
+- Spades Slick
 - DD
 - CD
 - HB
+- Bull Penis Cane
+- Ultra-Violence Cuestick
 Referenced Tracks:
 - track:im-a-member-of-the-midnight-crew
 Lyrics: |-
@@ -1254,7 +1337,7 @@ Lyrics: |-
     Bring your wife and trouble, it can never trouble you
     Make her a member of the Midnight Crew!
 Commentary: |-
-    <i>Michael Guy Bowman:</i> (composer, [Tumblr](https://web.archive.org/web/20181217215206/http://iambowman.tumblr.com/post/25388396201/everything-you-ever-wanted-to-know-about-im-a), excerpt, 6/18/2012)
+    <i>Michael Guy Bowman:</i> ([Tumblr](https://web.archive.org/web/20181217215206/http://iambowman.tumblr.com/post/25388396201/everything-you-ever-wanted-to-know-about-im-a), 6/18/2012)
 
     One of the things I'd always felt was curious about our re-appropriation of the [[track:im-a-member-of-the-midnight-crew|hundred-year-old vaudeville track]] by Eddie Morton was the complete contrast between its cheerful mood and the sinister nature of the characters it represents. The Midnight Crew, while fashion-savvy, are cold-blooded murderers, and I'd been curious as to what a darker version of their signature song might sound like.
 
@@ -1271,12 +1354,14 @@ Commentary: |-
     I was really satisfied with that one. And that was a great collaboration, Erik on that once again... *(Caption in post: "Erik Scheele - piano, Marcy Nabors - theremin / accordion")*
 ---
 Track: Three in the Morning (Aftermath)
+Bandcamp Track ID: 4289272912
 Artists:
 - Erik Scheele
 Duration: 3:28
 URLs:
-- https://homestuck.bandcamp.com/track/three-in-the-morning-aftermath-2
-- https://youtu.be/nkRwwNcIkEw
+- https://homestuck.bandcamp.com/track/three-in-the-morning-aftermath
+- https://www.youtube.com/watch?v=nkRwwNcIkEw
+- https://jitmakesstuff.tumblr.com/post/5871555192/so-i-did-a-bunch-of-recording-recently-and-now-i
 Cover Artists:
 - Dawn Davis
 Art Tags:
@@ -1287,55 +1372,100 @@ Art Tags:
 Referenced Tracks:
 - Three in the Morning
 Sheet Music Files:
-- Title: Sheet music by audiostoryShort
-  Files:
-  - 'Three in the Morning (Aftermath) - audiostoryShort.pdf'
-- Title: Sheet music by Kraethi
-  Files:
-  - 'Three in the Morning (Aftermath) - Kraethi.pdf'
+- Title: Sheet music
+  Artists: [audiostoryShort]
+  Files: [Three in the Morning (Aftermath) - audiostoryShort.pdf]
+- Title: Sheet music
+  Artists: [Kraethi]
+  Files: [Three in the Morning (Aftermath) - Kraethi.pdf]
 MIDI Project Files:
-- Title: MIDI by Unknown
-  Files:
-  - 'Three in the Morning (Aftermath) - Unknown.mid'
+- Title: MIDI
+  Artists: [Unknown Artist]
+  Files: [Three in the Morning (Aftermath) - Unknown.mid]
 Commentary: |-
-    <i>Erik Scheele:</i> (composer, [Tumblr](https://erikscheele.tumblr.com/post/24963696053/volume-9), excerpt, 6/12/2012)
+    <i>Erik Scheele:</i> ([Tumblr](https://erikscheele.tumblr.com/post/24963696053/volume-9), 6/12/2012)
 
-    I don't remember how long ago it was that [[artist:clark-powell|Plaz]] asked me to do an improvisation around her [[track:three-in-the-morning|Three In The Morning]], but I did it, and here it is!
+    I don't remember how long ago it was that [[artist:clark-powell|Plaz]] asked me to do an improvisation around her [[Three In The Morning]], but I did it, and here it is!
+
+    <i>Erik Scheele:</i> ([Tumblr](https://jitmakesstuff.tumblr.com/post/5871555192/so-i-did-a-bunch-of-recording-recently-and-now-i), 5/26/2011)
+
+    So I did a bunch of recording recently. And now I figure, oh hey let's do this queue thing, and start it off with some music and stuff.
+
+    So here you go, this is when [[artist:clark-powell|Plazmataz]] told me to improvise over top of the 3 in the morning. Or, at least, the chord changes in the beginning.
+
+    Hope you enjoy!
+
+    <small>#piano #3 in the morning #improvisation #not sure if should be sharing #oh well</small>
 ---
 Track: Lancer
+Bandcamp Track ID: 1483594516
 Artists:
 - Clark Powell
 Duration: 3:51
 URLs:
-- https://homestuck.bandcamp.com/track/lancer-2
-- https://youtu.be/C1L6GAcqAVE
-Cover Artists:
-- clorinspats
-Art Tags:
-- DD
-- Cello
+- https://homestuck.bandcamp.com/track/lancer
+- https://www.youtube.com/watch?v=C1L6GAcqAVE
+Track Artwork:
+- Artists:
+  - clorinspats
+  Tags:
+  - DD
+  - Cello
+- Label: Alternate artwork
+  Directory: alternate1
+  Attach Above: true
+  Source: >-
+    wiki communications over email
+  Origin Details: >-
+    <code class="filename">droogtrackartfiltersgrayscale.png</code>
+- Label: Alternate artwork
+  Directory: alternate2
+  File Extension: jpg
+  Attach Above: true
+  Source: >-
+    wiki communications over email
+  Origin Details: >-
+    <code class="filename">droogsolotrackartorig.jpg</code>
 Sheet Music Files:
-- Title: Sheet music by asmolfirefly
-  Files:
-  - 'Lancer - asmolfirefly.pdf'
+- Title: Sheet music
+  Artists: [asmolfirefly]
+  Files: [Lancer - asmolfirefly.pdf]
 MIDI Project Files:
-- Title: MIDI by asmolfirefly
-  Files:
-  - 'Lancer - asmolfirefly.mid'
+- Title: MIDI
+  Artists: [asmolfirefly]
+  Files: [Lancer - asmolfirefly.mid]
 Commentary: |-
+    <i>Clark Powell:</i> ([Tumblr](https://eidolonorpheus.tumblr.com/post/15634725971/plazmataz-i-will-be-submitting-to-the-homestuck), 1/10/2012)
+
+    I will be submitting to [[album:coloUrs-and-mayhem-universe-a|the Homestuck music contest]].
+
+    One thing I’ve seen while browsing submissions is that [[group:fandom|the Homestuck fanbase]] has revealed in itself some really talented people. Some of the material that’s shown up for this project is truly creative and wonderful. The contest album is, at its core, about finding fresh new musical vistas for Homestuck, and bringing out-of-the-box thinking and creativity to the comic’s soundtrack. What the fanbase has produced just over the last couple of weeks is truly inspiring to me, and frankly it’s a beautiful thing to see so many people exploring music for themselves, in some cases for the first time.
+
+    I couldn’t help but do some exploring for myself, just to be a part of something so magnificent. The audio track attached up there is my submission, the result of forcing myself to try something new and fresh.
+
+    To anyone else in the creative process or anyone contemplating trying out music for the first time, I want to encourage you. There is no better time to dip your toe into the musical waters, and no better opportunity to dive into the waves and see what you might find as an artist.
+
+    And let me remind you that, as always, the water’s fine!
+
+    <i>Thomas Ferkol:</i> ([Tumblr](https://eidolonorpheus.tumblr.com/post/15634725971/plazmataz-i-will-be-submitting-to-the-homestuck), 1/10/2012)
+
+    *Well cello, what do we have here?*
+
+    <i>Marcy Nabors:</i> ([Tumblr](https://mossspores.tumblr.com/post/15634918165/plazmataz-i-will-be-submitting-to-the-homestuck), 1/10/2012)
+
+    Clark you are the coolest
+
+    Edit: I also would like to mention that I am really happy to see this contest inspiring so many girls to explore music production; the community of Homestuck fan music has been severely lacking in members of the female persuasion.
+
     <i>clorinspats:</i> ([Tumblr](https://clorinart.tumblr.com/post/24966295286/track-art-for-lancer-by-plazmataz-i-actually), 6/12/2012)
 
     Track art for Lancer by [[artist:clark-powell|Plazmataz]]~
 
     I actually have two other versions of this pic. :V I’m very happy that I was given the opportunity to do more track art for the Homestuck albums! :3
 
-    <i>clorinspats:</i> (wiki communications over email, excerpt, 1/18/2024)
+    <i>clorinspats:</i> (wiki communications over email, 1/18/2024)
 
     Honestly I'm super stoked that someone still remembers I did the art for these two tracks! You're very lucky, I do actually have the alternates around still, and I've attached them here. One is a high contrast black and white option I gave to Clark and the other is a softer version, so she'd have the choice of the lot.
-
-    <img src="media/misc/droogtrackartfiltersgrayscale.png" width="300">
-
-    <img src="media/misc/droogsolotrackartorig.jpg" width="300">
 
     I'm really happy you enjoyed my art from back then, it really does make me smile. I did dig around to double check to see if I had the alternates for [[Serenade]] as well still, but unfortunately those ones were lost. All of these are actually at original size of 1000x1000px (bad form back then, I know!), so these are about as high-res as they get.
 
@@ -1344,65 +1474,72 @@ Commentary: |-
     Thanks again for reaching out! I'm glad I still had these hanging around.
 ---
 Track: Three's a Crowd
+Bandcamp Track ID: 3595571735
 Artists:
-- Robert J! Lake
+- rj lake
 - Thomas Ferkol
 Duration: 3:27
 URLs:
-- https://homestuck.bandcamp.com/track/threes-a-crowd-2
-- https://youtu.be/hBnCIpVQTls
+- https://homestuck.bandcamp.com/track/threes-a-crowd
+- https://www.youtube.com/watch?v=hBnCIpVQTls
 Cover Artists:
 - ari
 Art Tags:
 - DD
 - The Condesce
-- Fenestrology
+- Fourth Wall
 Referenced Tracks:
+- Three's A Crowd Preview
 - Three in the Morning
 MIDI Project Files:
-- Title: MIDI by MrSkullium (partial)
-  Files:
-  - "Three's a Crowd - MrSkullium (partial).mid"
-- Title: MIDI by Unknown
-  Files:
-  - "Three's a Crowd - Unknown.mid"
+- Title: MIDI (partial)
+  Artists: [MrSkullium]
+  Files: [Three's a Crowd - MrSkullium (partial).mid]
+- Title: MIDI
+  Artists: [Unknown Artist]
+  Files: [Three's a Crowd - Unknown.mid]
 Commentary: |-
     <i>ari:</i> ([Tumblr](https://arijandro.tumblr.com/post/24967175748), 6/12/2012)
 
-    Track art for [[artist:robert-j-lake|RJ's]] Three’s A Crowd on the new MSPA album.
+    Track art for [[artist:rj-lake|RJ's]] Three’s A Crowd on the new MSPA album.
 
     It’s such a good song, dang.
 ---
 Track: Break Shot
+Bandcamp Track ID: 144483630
 Artists:
 - Kalibration
 Duration: 3:05
 URLs:
-- https://homestuck.bandcamp.com/track/break-shot-2
-- https://youtu.be/E07s837gHWE
-Cover Artists:
-- Homestuck
-Cover Art File Extension: jpg
-Art Tags:
-- Lord English
-- AH
-- Green Sun
+- https://homestuck.bandcamp.com/track/break-shot
+- https://www.youtube.com/watch?v=E07s837gHWE
+Track Artwork:
+- File Extension: jpg
+  Artists:
+  - Homestuck
+  Origin Details: >-
+    From [page 4683](https://homestuck.com/story/4683)
+  Tags:
+  - Lord English
+  - Hussiebot
+  - Green Sun Scepter
 ---
 Track: Portrait
+Bandcamp Track ID: 1356190884
 Artists:
 - Solatrus
 Duration: 4:13
 URLs:
-- https://homestuck.bandcamp.com/track/portrait-2
-- https://youtu.be/qkF5HxMd1LA
+- https://homestuck.bandcamp.com/track/portrait
+- https://www.youtube.com/watch?v=qkF5HxMd1LA
 Cover Artists:
 - Kate Holden
 Cover Art File Extension: jpg
 Art Tags:
 - Roxy
-- Fenestrology
+- Fenestrated Plane
 Commentary: |-
-    <i>Solatrus:</i> (composer, via [[media:misc/commentary-collection.txt|early commentary collection]])
+    <i>Solatrus:</i> (via [[media:misc/commentary-collection.txt|early commentary collection]])
 
     Honestly, on all three, it was a lot of going with my gut because I hadn't quite gained the understanding of writing percussion that I now have. Though, having a good instinct for interesting rhythms definitely is why I seem to be so notorious for percussion/drum beats.
 
@@ -1422,66 +1559,84 @@ Commentary: |-
 
     In the [[media:misc/commentary-collection.txt|commentary collection]], the above entry is annotated "semi commentary, ask for more".
 
-    <i>Kate Holden:</i> (track artist, [Tumblr](https://faisdm.tumblr.com/post/24961982520/well-homestuck-vol-9-is-out), excerpt, 6/12/2012)
+    <i>Kate Holden:</i> ([Tumblr](https://faisdm.tumblr.com/post/24961982520/well-homestuck-vol-9-is-out), 6/12/2012)
 
     Well, Homestuck Vol 9 is out!
 
     Which means I can post this. This is the art I did for Solatrus' fab piece, 'Portrait'. He didn't actually specify what or who the song was about, and basically said I could draw anything for the track art. I decided sort of...portraits-frames-fenestrated panes-roxy-thinking with portals and then this image just materialized in my head while I listened to the tune. Enjoy!
 ---
 Track: Negative Aperture
+Bandcamp Track ID: 166587356
 Artists:
 - Svix
 Duration: 2:36
 URLs:
-- https://homestuck.bandcamp.com/track/negative-aperture-2
-- https://youtu.be/x15fE5XGk1g
-Cover Artists:
-- Homestuck
-Cover Art File Extension: gif
-Art Tags:
-- Sawtooth
-- Flooded Earth
+- https://homestuck.bandcamp.com/track/negative-aperture
+- https://www.youtube.com/watch?v=x15fE5XGk1g
+Track Artwork:
+- File Extension: gif
+  Artists:
+  - Homestuck
+  Origin Details: >-
+    From [page 4968](https://homestuck.com/story/4968)
+  Tags:
+  - Sawtooth
+  - Flooded Earth
 ---
 Track: Sweet Dreams, Timaeus
+Additional Names:
+- Name: >-
+    Sweet Dreams, Timaeus (Split Conscious)
+  Annotation:
+    original name, see [[track:previews-1-22-2012]]
+Bandcamp Track ID: 3083468736
 Artists:
 - Thomas Ferkol
 Duration: 3:19
 URLs:
-- https://homestuck.bandcamp.com/track/sweet-dreams-timaeus-2
-- https://youtu.be/GhVCvz1sRdw
+- https://homestuck.bandcamp.com/track/sweet-dreams-timaeus
+- https://www.youtube.com/watch?v=GhVCvz1sRdw
 Cover Artists:
 - Killian Ng
 Art Tags:
+- Dave's bro
 - Dirk
+- Lil Hal
+Referenced Tracks:
+- Previews (1/22/2012)
 Sheet Music Files:
-- Title: Piano score by silverseer
-  Files:
-  - 'Sweet Dreams, Timaeus - silverseer (piano score).pdf'
+- Title: Piano score
+  Artists: [silverseer]
+  Files: [Sweet Dreams, Timaeus - silverseer (piano score).pdf]
 MIDI Project Files:
-- Title: MIDI by silverseer
-  Files:
-  - 'Sweet Dreams, Timaeus - silverseer (piano).mid'
+- Title: MIDI
+  Artists: [silverseer]
+  Files: [Sweet Dreams, Timaeus - silverseer (piano).mid]
 ---
 Track: Red Miles
+Bandcamp Track ID: 198056262
 Artists:
 - James Dever
 - Samm Neiland (composing assistance)
 Duration: 3:10
 URLs:
-- https://homestuck.bandcamp.com/track/red-miles-2
-- https://youtu.be/_7ulwTrNnTE
-Cover Artists:
-- Homestuck
-Art Tags:
-- Red Miles
-- Roxy's home
-- 'Rainbow Falls, NY'
+- https://homestuck.bandcamp.com/track/red-miles
+- https://www.youtube.com/watch?v=_7ulwTrNnTE
+Track Artwork:
+- Artists:
+  - Homestuck
+  Origin Details: >-
+    From [page 5039](https://homestuck.com/story/5039)
+  Tags:
+  - Red Miles
+  - Roxy's home
+  - 'Rainbow Falls, NY'
 Sheet Music Files:
-- Title: Piano score by Purple1222119
-  Files:
-  - 'Red Miles - Purple1222119 (piano score).pdf'
+- Title: Piano score
+  Artists: [Purple1222119]
+  Files: [Red Miles - Purple1222119 (piano score).pdf]
 Commentary: |-
-    <i>James Dever:</i> ([Tumblr](https://web.archive.org/web/20120726133000/http://funkeecephalopod.tumblr.com/tagged/music), excerpt, 7/11/2012)
+    <i>James Dever:</i> ([Tumblr](https://web.archive.org/web/20120726133000/http://funkeecephalopod.tumblr.com/tagged/music), 7/11/2012)
 
     <b>History</b><br>
     Igor Stravinsky has been a gigantic inspiration for me for a long time. My favorite piece of all time is his Firebird Suite, and not far behind is his other ballet the Rite of Spring. The latter is the main inspiration behind this track!
@@ -1509,29 +1664,39 @@ Commentary: |-
     The last section that I described as sounding almost like a chase is purposeful. The concept is that Diamond Droog is releasing the miles upon the universe and the different musical sections are the different scenes of destruction. The final scene where everything becomes hectic is suppose to be Dirk flying through crumbling towers and crazy red death tentacles trying to escape a painful death. The sudden cut off was suppose to be kind of a cliffhanger like "where did he go???" but then the final resolution was supposed to sound similar to a big sigh of relief as he narrowly avoids doom.
 
     <b>Art!</b>
-    Originally, the art was to be done by [[artist:robert-j-lake|everyone's favorite person]]. Because of silly reasons (really silly, the silliest) it didn't end up happening though. I freaking loved the art too. Instead though, we have a panel from the comic. It just so happens to be the panel where the miles are about to wreck shit at the abode of my favorite Alpha character. I didn't know this at the time otherwise I'd never make a reference to such a horrible event :P
+    Originally, the art was to be done by [[artist:rj-lake|everyone's favorite person]]. Because of silly reasons (really silly, the silliest) it didn't end up happening though. I freaking loved the art too. Instead though, we have a panel from the comic. It just so happens to be the panel where the miles are about to wreck shit at the abode of my favorite Alpha character. I didn't know this at the time otherwise I'd never make a reference to such a horrible event :P
 ---
 Track: The Changing Game
+Bandcamp Track ID: 876758283
 Artists:
 - Thomas Ferkol
 Duration: 4:12
 URLs:
-- https://homestuck.bandcamp.com/track/the-changing-game-2
-- https://youtu.be/a7UeOYYKrxg
-Cover Artists:
-- Homestuck
-Art Tags:
-- Battleship Condescension
-- Jane's home
-- 'Maple Valley, WA'
+- https://homestuck.bandcamp.com/track/the-changing-game
+- https://www.youtube.com/watch?v=a7UeOYYKrxg
+Track Artwork:
+- Artists:
+  - Homestuck
+  Origin Details: >-
+    From [page 4665](https://homestuck.com/story/4665)
+  Tags:
+  - Battleship Condescension
+  - 'Maple Valley, WA'
+Referenced Tracks:
+- The Changing Game Preview
+Commentary: |-
+    <i>Thomas Ferkol:</i> ([Tumblr](https://eidolonorpheus.tumblr.com/post/76486657353/man-this-was-a-beautiful-track-but-everyone), 2/12/2014)
+
+    Man, this was a beautiful track, but everyone always seemed to over look it. I always thought it was because of the last minute track art choice, but I don’t really know. Makes me sad.
 ---
 Track: Requited
+Bandcamp Track ID: 2430713097
 Artists:
 - Clark Powell
 Duration: 4:32
 URLs:
-- https://homestuck.bandcamp.com/track/requited-2
-- https://youtu.be/k3QzERACr-Q
+- https://homestuck.bandcamp.com/track/requited
+- https://www.youtube.com/watch?v=k3QzERACr-Q
 Cover Artists:
 - dodostad
 Cover Art File Extension: jpg
@@ -1541,11 +1706,11 @@ Art Tags:
 Referenced Tracks:
 - Serenade
 MIDI Project Files:
-- Title: MIDI by IronInvoker47
-  Files:
-  - 'Requited - IronInvoker47.mid'
+- Title: MIDI
+  Artists: [IronInvoker47]
+  Files: [Requited - IronInvoker47.mid]
 Commentary: |-
-    <i>Clark Powell:</i> (composer, [Tumblr](https://plazmataz.tumblr.com/post/25169140282/requited-back-on-volume-8-i-wrote-a-song-called), 6/15/2012)
+    <i>Clark Powell:</i> ([Tumblr](https://plazmataz.tumblr.com/post/25169140282/requited-back-on-volume-8-i-wrote-a-song-called), 6/15/2012)
 
     <b>Requited</b>
 
@@ -1557,42 +1722,44 @@ Commentary: |-
 
     For the artwork on this track I asked my chum [[artist:dodostad|Dodostad]] to draw something up. Her style of whimsical, faded character art seemed the perfect match for the song, and she did a magnificent job.
 
-    And of course, you can find Requited published on [Homestuck Volume 9](https://homestuck.bandcamp.com/album/homestuck-vol-9-10-with-s-collide-and-act-7).
+    And of course, you can find Requited published on [Homestuck Volume 9](https://homestuck.bandcamp.com/album/homestuck-vol-9).
 
-    <i>dodostad:</i> (track artist, [Tumblr](https://dodostad.tumblr.com/post/24961331999/track-art-for-requited-by-clark-plazmataz-on), 6/13/2012)
+    <i>dodostad:</i> ([Tumblr](https://dodostad.tumblr.com/post/24961331999/track-art-for-requited-by-clark-plazmataz-on), 6/13/2012)
 
     Track art for Requited by Clark "Plazmataz" on Homestuck volume 9! I was told to draw whatever I wanted so the piece is a nod towards the track art on [[Serenade]]. I'm not very good at romantic pictures but I did my best! :3
 ---
 Track: Princess of Helium
+Bandcamp Track ID: 2628593324
 Artists:
 - Clark Powell
 Duration: 2:12
 URLs:
-- https://homestuck.bandcamp.com/track/princess-of-helium-2
-- https://youtu.be/mAgr3UH7ywo
+- https://homestuck.bandcamp.com/track/princess-of-helium
+- https://www.youtube.com/watch?v=mAgr3UH7ywo
 Cover Artists:
 - Tavia Morra
 Art Tags:
 - Jane
 - LoCaH
 Sheet Music Files:
-- Title: Sheet music by audiostoryShort
-  Files:
-  - 'Princess of Helium - audiostoryShort.pdf'
+- Title: Sheet music
+  Artists: [audiostoryShort]
+  Files: [Princess of Helium - audiostoryShort.pdf]
 MIDI Project Files:
-- Title: MIDI by Zadira
-  Files:
-  - 'Princess of Helium - Zadira.mid'
+- Title: MIDI
+  Artists: [Zadira]
+  Files: [Princess of Helium - Zadira.mid]
 Commentary: |-
-    <i>Tavia Morra:</i> (track artist, [Tumblr](https://www.tumblr.com/seeyoutmorra/24975873399/my-homestuck-volume-9-contributions), excerpt, 6/12/2012)
+    <i>Tavia Morra:</i> ([Tumblr](https://www.tumblr.com/seeyoutmorra/24975873399/my-homestuck-volume-9-contributions), 6/12/2012)
 
     This was the first track art I had done for Volume 9, but at the time I drew it I didn't know it was going to be on the upcoming album. [[artist:clark-powell|Plazmataz]] played [[track:jane-dargason|a track]] she'd been working on outloud for me and asked if I wanted to do art. I jumped on the opportunity and got a lot of painting practice in with this one. I'm super proud of this one, since it was the first picture in a while that had a strong palette.
 
     <i>Quasar Nebula:</i> (wiki editor, 1/19/2024)
 
-    This artwork was originally created for [[track:jane-dargason]], also by Clark Powell, off the same album; it was featured on Tumblr [[track:jane-dargason-may-11|prior to Vol. 9's release]].
+    This artwork was originally created for [[track:jane-dargason]], also by Clark Powell, off the same album; it was featured on Tumblr [[track:jane-dargason-5-11-2012|prior to Vol. 9's release]].
 ---
 Track: Moonsetter
+Bandcamp Track ID: 4036702431
 Artists:
 - Toby Fox
 Contributors:
@@ -1600,8 +1767,8 @@ Contributors:
 - Clark Powell (cello)
 Duration: 2:21
 URLs:
-- https://homestuck.bandcamp.com/track/moonsetter-2
-- https://youtu.be/75kJb_aAvKY
+- https://homestuck.bandcamp.com/track/moonsetter
+- https://www.youtube.com/watch?v=75kJb_aAvKY
 Cover Artists:
 - Hanni Brosh
 Art Tags:
@@ -1609,66 +1776,81 @@ Art Tags:
 - Unbreakable Katana
 - Dirk's home
 - 'Houston, TX'
+Referenced Tracks:
+- Moonsetter (5/14/2012)
 Sheet Music Files:
-- Title: Sheet music by infinityMechanism
-  Files:
-  - 'Moonsetter - infinityMechanism.pdf'
-- Title: Sheet music by Veritas Unae
-  Files:
-  - 'Moonsetter - Veritas Unae.pdf'
-- Title: Piano score by Do The Musicy Thing
-  Files:
-  - 'Moonsetter - Do The Musicy Thing (piano score).pdf'
-- Title: Piano score by Kurama101
-  Files:
-  - 'Moonsetter - Kurama101 (piano score).pdf'
-- Title: MIDI by Twix Stix (from Sburbmon)
-  Files:
-  - 'Moonsetter - Twix Stix.mid'
+- Title: Sheet music
+  Artists: [infinityMechanism]
+  Files: [Moonsetter - infinityMechanism.pdf]
+- Title: Sheet music
+  Artists: [Veritas Unae]
+  Files: [Moonsetter - Veritas Unae.pdf]
+- Title: Piano score
+  Artists: [Sean William Calhoun]
+  Files: [Moonsetter - Do The Musicy Thing (piano score).pdf]
+- Title: Piano score
+  Artists: [Kurama101]
+  Files: [Moonsetter - Kurama101 (piano score).pdf]
+- Title: MIDI (from Sburbmon)
+  Artists: [Twix Stix]
+  Files: [Moonsetter - Twix Stix.mid]
 MIDI Project Files:
-- Title: MIDI by IronInvoker47
-  Files:
-  - 'Moonsetter - IronInvoker47.mid'
-- Title: MIDI by Zadira
-  Files:
-  - 'Moonsetter - Zadira.mid'
+- Title: MIDI
+  Artists: [IronInvoker47]
+  Files: [Moonsetter - IronInvoker47.mid]
+- Title: MIDI
+  Artists: [Zadira]
+  Files: [Moonsetter - Zadira.mid]
 Commentary: |-
-    <i>Hanni Brosh:</i> (track artist, [DeviantArt](https://www.deviantart.com/saffronscarf/art/Moonsetter-308076636), 06/13/2012)
+    <i>Hanni Brosh:</i> ([DeviantArt](https://www.deviantart.com/saffronscarf/art/Moonsetter-308076636), 06/13/2012)
 
     Track art for Moonsetter on Album 9! Moonsetter is one of my favorite songs that Radiation's ever done so I was PRETTY GLAD he asked me to draw art for it.
 
     The song reminds me of [the Land of Chocolate daydream from the Simpsons](https://www.youtube.com/watch?v=e3NoAq5hIZ4), and I originally envisioned a couple of dreamselves floating through idyll little alleyways and chocolate shops with carapaces on Prospit or something. Something I would very much like to draw in the future anyway!
 ---
 Track: Candles and Clockwork (Alpha Version)
+Bandcamp Track ID: 3455876340
 Artists:
 - James Dever
 Contributors:
 - Alex Rosetti (mixing)
 Duration: 2:28
 URLs:
-- https://homestuck.bandcamp.com/track/candles-and-clockwork-alpha-version-2
-- https://youtu.be/0aPJVZMW4xI
-Cover Artists:
-- Worthikids
-Cover Art File Extension: jpg
-Art Tags:
-- Dave
-- LoHaC
+- https://homestuck.bandcamp.com/track/candles-and-clockwork-alpha-version
+- https://www.youtube.com/watch?v=0aPJVZMW4xI
+Track Artwork:
+- Artists:
+  - Worthikids
+  Tags:
+  - Dave
+  - LoHaC
+- Label: Artist's cut
+  Directory: tumblr
+  File Extension: jpg
+  Attach Above: true
+  Source: >-
+    [Tumblr](https://worthikids.tumblr.com/post/22111816772/i-wanted-to-make-something-for-candles-and)
+- Label: Alternate artwork
+  Directory: alternate
+  File Extension: gif
+  Attach Above: true
+  Source: >-
+    [Tumblr](https://worthikids.tumblr.com/post/22141399172/messy-gif-version-the-texture-doesnt-loop)
 Referenced Tracks:
 - Candles and Clockwork
 Sheet Music Files:
-- Title: Sheet music by candidcondescension
-  Files:
-  - 'Candles and Clockwork (Alpha Version) - candidcondescension.pdf'
+- Title: Sheet music
+  Artists: [the-heir-of-light]
+  Files: [Candles and Clockwork (Alpha Version) - candidcondescension.pdf]
 MIDI Project Files:
-- Title: MIDI by Unknown
-  Files:
-  - 'Candles and Clockwork (Alpha Version) - Unknown.mid'
-- Title: MIDI by Twix Stix (from Sburbmon)
-  Files:
-  - 'Candles and Clockwork (Alpha Version) - Twix Stix.mid'
+- Title: MIDI
+  Artists: [Unknown Artist]
+  Files: [Candles and Clockwork (Alpha Version) - Unknown.mid]
+- Title: MIDI (from Sburbmon)
+  Artists: [Twix Stix]
+  Files: [Candles and Clockwork (Alpha Version) - Twix Stix.mid]
 Commentary: |-
-    <i>James Dever:</i> (composer, via [[media:misc/commentary-collection.txt|early commentary collection]])
+    <i>James Dever:</i> (via [[media:misc/commentary-collection.txt|early commentary collection]])
 
     <b>History</b>
 
@@ -1694,7 +1876,7 @@ Commentary: |-
 
     The art was done by the fantastic Worthikids who I only just recently discovered! They actually made it a while ago for the original Volume 5 version. I messaged them about using it for this version. Go check them out!
 
-    <i>Worthikids:</i> (track artist, [Tumblr](https://worthikids.tumblr.com/post/22111816772/i-wanted-to-make-something-for-candles-and), 4/30/2012)
+    <i>Worthikids:</i> ([Tumblr](https://worthikids.tumblr.com/post/22111816772/i-wanted-to-make-something-for-candles-and), 4/30/2012)
 
     I wanted to make something for [[Candles and Clockwork]],
 
@@ -1712,9 +1894,7 @@ Commentary: |-
 
     <small>#HEAVY BURN FILTER</small>
 
-    <i>Worthikids:</i> (alternate artwork, [Tumblr](https://worthikids.tumblr.com/post/22141399172/messy-gif-version-the-texture-doesnt-loop), 4/30/2012)
-
-    <img src="media/misc/candles-and-clockwork-alpha-version-bonus.gif" width="300">
+    <i>Worthikids:</i> ([Tumblr](https://worthikids.tumblr.com/post/22141399172/messy-gif-version-the-texture-doesnt-loop), 4/30/2012)
 
     Messy gif version.
 
@@ -1727,20 +1907,15 @@ Commentary: |-
     Also a bunch of the gears spin in the wrong direction. > n >
 
     <small>#no intention of fixing</small>
-
-    <i>Quasar Nebula:</i> (wiki editor, 3/10/2024)
-
-    There are two "HQ" versions of this track's artwork. The one used as the main cover art is the version posted on Tumblr, which is 800x800 (possibly source resolution), but has JPEG artefacting. Below is the 500x500 artwork used on Bandcamp, which is a clean PNG, but blurs some details (due to downscaling).
-
-    <img src="media/misc/candles-and-clockwork-alpha-version-bandcamp.png" width="300">
 ---
 Track: Coursing
+Bandcamp Track ID: 3550454197
 Artists:
 - Alex Rosetti
 Duration: 4:17
 URLs:
-- https://homestuck.bandcamp.com/track/coursing-2
-- https://youtu.be/yzfiSLL9vOo
+- https://homestuck.bandcamp.com/track/coursing
+- https://www.youtube.com/watch?v=yzfiSLL9vOo
 Cover Artists:
 - Zilleniose
 Cover Art File Extension: jpg
@@ -1751,63 +1926,90 @@ Art Tags:
 Referenced Tracks:
 - Courser
 Commentary: |-
-    <i>Alex Rosetti:</i> (composer, via [[media:misc/commentary-collection.txt|early commentary collection]])
+    <i>Alex Rosetti:</i> (via [[media:misc/commentary-collection.txt|early commentary collection]])
 
     I wrote it to be the "alpha" version of Courser, another piece by myself and Beatfox. Where Courser is a theme for Bec, Coursing can be thought of as a theme for GCat, though in my mind it encompasses the idea of any First Guardian. It is not a "remix" or even an arrangement of Courser, but it is based off Courser's material and of course heavily references it and quotes it. I hope you enjoy! The track art is by the amazing Zilleniose. Thanks Zoey!
 ---
 Track: Cairo Overcoat
+Bandcamp Track ID: 2810721109
 Artists:
 - Thomas Ferkol
 Duration: 3:43
 URLs:
-- https://homestuck.bandcamp.com/track/cairo-overcoat-2
-- https://youtu.be/PLYF-Zlfd2c
+- https://homestuck.bandcamp.com/track/cairo-overcoat
+- https://www.youtube.com/watch?v=PLYF-Zlfd2c
 Cover Artists:
 - Lauren Ross
 Cover Art File Extension: jpg
 Art Tags:
 - Lord English
 Sheet Music Files:
-- Title: Sheet music by asmolfirefly
-  Files:
-  - 'Cairo Overcoat - asmolfirefly.pdf'
+- Title: Sheet music
+  Artists: [asmolfirefly]
+  Files: [Cairo Overcoat - asmolfirefly.pdf]
 MIDI Project Files:
-- Title: MIDI by asmolfirefly
-  Files:
-  - 'Cairo Overcoat - asmolfirefly.mid'
+- Title: MIDI
+  Artists: [asmolfirefly]
+  Files: [Cairo Overcoat - asmolfirefly.mid]
 Commentary: |-
-    <i>Lauren Ross:</i> (track artist, [Tumblr](https://www.tumblr.com/luzerna/24965609113/track-art-for-cairo-overcoat-by-eidolon-orpheus-on), 6/12/2012)
+    <i>Lauren Ross:</i> ([Tumblr](https://www.tumblr.com/luzerna/24965609113/track-art-for-cairo-overcoat-by-eidolon-orpheus-on), 6/12/2012)
 
     Track art for Cairo Overcoat by [[artist:thomas-ferkol|Eidolon Orpheus]] on the new album!!
 
     I was going to do something completely different and cool for this but Photoshop crashed hardcore and corrupted the file ): This one is probably ultimately better for a cover because it is a lot simpler but I miss what could have been... Tried to keep in the spirit of the first version w/ old jazz covers here because a lot of them are gritty black and white photographs of guys playing a saxophone with a simple colour wash. Think it looks ok for a plan B??
 ---
 Track: Battle Against an Unfathomable Enemy
+Bandcamp Track ID: 1889338457
 Artists:
 - Kalibration
 Duration: 3:40
 URLs:
-- https://homestuck.bandcamp.com/track/battle-against-an-unfathomable-enemy-2
-- https://youtu.be/xtCo--GAAnA
+- https://homestuck.bandcamp.com/track/battle-against-an-unfathomable-enemy
+- https://www.youtube.com/watch?v=xtCo--GAAnA
 Cover Artists:
 - Molly Gur
 Cover Art File Extension: jpg
-Cover Art Dimensions: 900x810
 Art Tags:
 - Horrorterrors
 ---
 Track: Noirscape
+Bandcamp Track ID: 2911251102
 Artists:
 - David Ellis
 Duration: 5:08
 URLs:
-- https://homestuck.bandcamp.com/track/noirscape-2
-- https://youtu.be/dG5BjK4194A
-Cover Artists:
-- Kendle Iulus
-Art Tags:
-- Jack Noir
-- 'cw: blood'
+- https://homestuck.bandcamp.com/track/noirscape
+- https://www.youtube.com/watch?v=dG5BjK4194A
+Track Artwork:
+- Artists:
+  - Kendle Iulus
+  Tags:
+  - Jack Noir
+  - 'cw: blood'
+- Label: Reversed artwork
+  Directory: reverse
+  Attach Above: true
+  Source: >-
+    [Tumblr](https://tzepesh.tumblr.com/post/24963148538/album-art-for-noirscape-which-you-can-listen-to)
+- Label: Alternate artwork
+  Directory: alternate
+  Artists:
+  - Nick Tucker
+  Tags:
+  - Jack Noir
+  - Carapacians
+  - Jack's Knife
+  - Prospit
+  - 'cw: blood'
+  Source: >-
+    [LOFAM2 "Art for the Project"](https://hsfanmusic.skaia.net/lofam2.html)
+  Origin Details:
+    Created while this track was slated for [[album:lofam2]]
+- Label: Alternate artwork, artist's cut
+  Directory: alternate-tumblr
+  Attach Above: true
+  Source: >-
+    [Tumblr](https://irespectfrogs.tumblr.com/post/24962223388/this-was-going-to-be-track-art-for-the-lofam2)
 Referenced Tracks:
 - Liquid Negrocity
 - Crystalanthemums
@@ -1819,18 +2021,18 @@ Referenced Tracks:
 - Penumbra Phantasm
 - Descend
 Sheet Music Files:
-- Title: Guitar solo tabs by David Ellis (original composer)
-  Files:
-  - 'noirscapesolo.pdf'
-- Title: Sheet music by asmolfirefly
-  Files:
-  - 'Noirscape - asmolfirefly.pdf'
+- Title: Guitar solo tabs
+  Artists: [David Ellis]
+  Files: [noirscapesolo.pdf]
+- Title: Sheet music
+  Artists: [asmolfirefly]
+  Files: [Noirscape - asmolfirefly.pdf]
 MIDI Project Files:
-- Title: MIDI by asmolfirefly
-  Files:
-  - 'Noirscape - asmolfirefly.mid'
+- Title: MIDI
+  Artists: [asmolfirefly]
+  Files: [Noirscape - asmolfirefly.mid]
 Commentary: |-
-    <i>David Ellis:</i> (composer, [Tumblr](https://ducksual.tumblr.com/post/25874791771/noirscape-homestuck-vol-9-track-commentary), 6/25/2012)
+    <i>David Ellis:</i> ([Tumblr](https://ducksual.tumblr.com/post/25874791771/noirscape-homestuck-vol-9-track-commentary), 6/25/2012)
 
     This tune got some pretty cool art from [[artist:kendle-iulus]]. I don't really know anything other than 'wow, that's really cool'.
 
@@ -1850,21 +2052,22 @@ Commentary: |-
 
     <b>Fun if somewhat nerdy fact:</b> The power down sound that leads into the guitar solo section is actually the sound made when the Hammond organ is switched off while holding down the last chord. The tonewheels inside the organ that generate the pitches start to slow down before the amplifier cuts out so you can hear the pitch lower before the sound stops.
 
-    After I posted Noirscape it got added to the tracklist for [[album:lofam2|LOFAM2]] and [[artist:straightfacedgriff|straightfacedgriff]] had actually started doing art for it before I had the chance to quietly let them know that it wasn't going to be on the album. The art pretty much sums up the scene the music was meant to be describing at the start though (assuming jack has a few more knives up his sleeve for the other guards) so I thought I'd include it here.
-
-    <i>straightfacedgriff:</i> (alternate artwork, for [[album:lofam2]])
-
-    <img src="media/misc/noirscape.png" width="300" warning="blood">
+    After I posted Noirscape it got added to the tracklist for [[album:lofam2|LOFAM2]] and [[artist:nick-tucker|straightfacedgriff]] had actually started doing art for it before I had the chance to quietly let them know that it wasn't going to be on the album. The art pretty much sums up the scene the music was meant to be describing at the start though (assuming jack has a few more knives up his sleeve for the other guards) so I thought I'd include it here.
 
     <i>Kendle Iulus:</i> ([Tumblr](https://tzepesh.tumblr.com/post/24963148538/album-art-for-noirscape-which-you-can-listen-to), 6/12/2012)
 
-    album art for noirscape, which you can listen to [here](https://homestuck.bandcamp.com/track/noirscape-2)
+    album art for noirscape, which you can listen to [here](https://homestuck.bandcamp.com/track/noirscape)
 
     here is the reversed side
 
-    <img src="media/misc/noirscape-reverse.png" width="300" warning="blood">
+    <i>Nick Tucker:</i> (artwork for [[album:lofam2]], [Tumblr reblog](https://irespectfrogs.tumblr.com/post/26266953900/noirscape-homestuck-vol-9-track-commentary), 7/1/2012)
+
+    …And that’s pretty much how it all happened! The other track art looks <b>a lot</b> better than my crappy cellshade.
+
+    I was going to do a proper background, but I decided not to after the track was taken off [[album:lofam2|LOFAM2]].
 ---
 Track: Dogfight
+Bandcamp Track ID: 2309609445
 Artists:
 - Team Dogfight
 Contributors:
@@ -1876,8 +2079,8 @@ Contributors:
 - Ian White (trumpet & bass)
 Duration: 3:40
 URLs:
-- https://homestuck.bandcamp.com/track/dogfight-2
-- https://youtu.be/t7jg87kn5ps
+- https://homestuck.bandcamp.com/track/dogfight
+- https://www.youtube.com/watch?v=t7jg87kn5ps
 Cover Artists:
 - Molly Gur
 Art Tags:
@@ -1892,12 +2095,13 @@ Referenced Tracks:
 - Black Rose / Green Sun
 ---
 Track: A Taste for Adventure
+Bandcamp Track ID: 2824560834
 Artists:
 - Seth Peelle
 Duration: 8:24
 URLs:
-- https://homestuck.bandcamp.com/track/a-taste-for-adventure-2
-- https://youtu.be/S4kIfIUSV6o
+- https://homestuck.bandcamp.com/track/a-taste-for-adventure
+- https://www.youtube.com/watch?v=S4kIfIUSV6o
 Cover Artists:
 - minty
 Art Tags:
@@ -1909,21 +2113,21 @@ Referenced Tracks:
 - track:carefree-action
 - Showtime (Original Mix)
 Sheet Music Files:
-- Title: Piano score by Do The Musicy Thing
-  Files:
-  - 'A Taste for Adventure - Do The Musicy Thing (piano score).pdf'
+- Title: Piano score
+  Artists: [Sean William Calhoun]
+  Files: [A Taste for Adventure - Do The Musicy Thing (piano score).pdf]
 ---
 Track: Stargaze
+Bandcamp Track ID: 352244514
 Artists:
 - Nick Smalley
 Duration: 1:24
 URLs:
-- https://homestuck.bandcamp.com/track/stargaze-2
-- https://youtu.be/ZTkdO7c4MEE
+- https://homestuck.bandcamp.com/track/stargaze
+- https://www.youtube.com/watch?v=ZTkdO7c4MEE
 Cover Artists:
 - Tavia Morra
 Cover Art File Extension: jpg
-Cover Art Dimensions: 1004x1005
 Art Tags:
 - Jane
 - Roxy
@@ -1932,36 +2136,36 @@ Art Tags:
 - Maplehoof
 - Lil Cal
 - Twin M9 Berettas
+- Junior Battermaster's Bowlbuster Poking Solution 50000
 - Earth
 - 'cw: alcohol'
 Sheet Music Files:
-- Title: Sheet music by adamus
-  Files:
-  - 'Stargaze - adamus.pdf'
-- Title: Sheet music by asmolfirefly
-  Files:
-  - 'Stargaze - asmolfirefly.pdf'
+- Title: Sheet music
+  Artists: [adamus]
+  Files: [Stargaze - adamus.pdf]
+- Title: Sheet music
+  Artists: [asmolfirefly]
+  Files: [Stargaze - asmolfirefly.pdf]
 MIDI Project Files:
-- Title: MIDI by adamus
-  Files:
-  - 'Stargaze - adamus.mid'
-- Title: Sheet music by asmolfirefly
-  Files:
-  - 'Stargaze - asmolfirefly.pdf'
+- Title: MIDI
+  Artists: [adamus]
+  Files: [Stargaze - adamus.mid]
+- Title: Sheet music
+  Artists: [asmolfirefly]
+  Files: [Stargaze - asmolfirefly.pdf]
 Commentary: |-
-    <i>Tavia Morra:</i> (track artist, [Tumblr](https://www.tumblr.com/seeyoutmorra/24975873399/my-homestuck-volume-9-contributions), excerpt, 6/12/2012)
+    <i>Tavia Morra:</i> ([Tumblr](https://www.tumblr.com/seeyoutmorra/24975873399/my-homestuck-volume-9-contributions), 6/12/2012)
 
     Nick Smalley approached me about this one with a very specific image for this one. He wanted a night time version of Lexxy's wonderful [[media:misc/together.jpg|Beta Kids image]]. I had a lot of fun sprinkling details in to this image. I think the part that makes me smile most is little Minihoof curled up on Dirk's chest.
 ---
-Section: Bonus tracks
+Aside Section: Bonus tracks
 ---
 Track: Another Countdown
 Artists:
 - Michael Guy Bowman
 Duration: 1:20
 URLs:
-- https://homestuck.bandcamp.com/track/another-countdown-2
-- https://youtu.be/e71naCnOdwo
+- https://www.youtube.com/watch?v=e71naCnOdwo
 Cover Artists:
 - Emery Ferguson
 Cover Art File Extension: jpg
@@ -1973,9 +2177,9 @@ Art Tags:
 Referenced Tracks:
 - Another Jungle
 Commentary: |-
-    <i>Michael Guy Bowman:</i> (composer, [Tumblr](https://web.archive.org/web/20181217213920/http://iambowman.tumblr.com/post/25389363191/everything-you-ever-wanted-to-know-about-another), excerpt, 6/18/2012)
+    <i>Michael Guy Bowman:</i> ([Tumblr](https://web.archive.org/web/20181217213920/http://iambowman.tumblr.com/post/25389363191/everything-you-ever-wanted-to-know-about-another), 6/18/2012)
 
-    I've mentioned a few times that Homestuck Vol. 9, in its early planning stages, was conceived as an album that would be dedicated to the new session of Homestuck, and most of the tracks would mimic older songs re-imagined in the new universe presented in Act 6. "Another Countdown" was thus the sister song of [[track:sburban-countdown|"Sburban Countdown"]] - both are brief arrangements of their parent songs ([[track:another-jungle|"Another Jungle"]] and [[track:sburban-jungle|"Sburban Jungle"]] respectively) meant to crescendo towards a major climax.
+    I've mentioned a few times that Homestuck Vol. 9, in its early planning stages, was conceived as an album that would be dedicated to the new session of Homestuck, and most of the tracks would mimic older songs re-imagined in the new universe presented in Act 6. "Another Countdown" was thus the sister song of [["Sburban Countdown"]] - both are brief arrangements of their parent songs ([["Another Jungle"]] and [["Sburban Jungle"]] respectively) meant to crescendo towards a major climax.
 
     "Another Countdown" was retooled from its parent track to be far mellower at first - the bass and drum comping is a bit latin in flavor, and much of the song's first half is almost completely quiet until the explosion that finishes off the track. When the concept of the record was changed, it was decided that this relatively short song would be included as a bonus when you purchase the full album.
 
@@ -1983,7 +2187,7 @@ Commentary: |-
 
     Oh, Another Countdown, of course I put a little cap on the [[Another Jungle]] thing, with a revisitation of Mark Hadley's [[Sburban Countdown]].
 
-    <i>Emery Ferguson:</i> (track artist, [Tumblr](https://www.tumblr.com/seeyoutmorra/24967352479/cheezfergur-so-the-other-day-my-friend-michael), 6/12/2012)
+    <i>Emery Ferguson:</i> ([Tumblr](https://www.tumblr.com/seeyoutmorra/24967352479/cheezfergur-so-the-other-day-my-friend-michael), 6/12/2012)
 
     So the other day my friend Michael Bowman asked me to put together a piece of artwork for the next volume of Homestuck music, depicting Jane Crocker's last few moments on Earth before the spaceship arrives.
 
@@ -1998,12 +2202,14 @@ Artists:
 Duration: 2:47
 URLs:
 - https://www.youtube.com/watch?v=om3VC6ru4yk
-- https://youtu.be/om3VC6ru4yk
-Cover Artists:
-- Homestuck
-Cover Art File Extension: jpg
-Art Tags:
-- Nicolas Cage
+Track Artwork:
+- File Extension: jpg
+  Artists:
+  - Homestuck
+  Origin Details: >-
+    From [[flash:darkcage]]
+  Tags:
+  - Nicolas Cage
 Referenced Tracks:
 - Crustacean
 - Hardlyquin

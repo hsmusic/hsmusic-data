@@ -1,0 +1,54 @@
+Album: Beneath the Shade
+Style: single
+Date: May 30, 2025
+Date Added: August 26, 2025
+Artists:
+- pomabug
+Cover Artists:
+- pomabug
+Wallpaper Artists:
+- pomabug
+- Quasar Nebula (edits for wiki)
+Art Tags:
+- LoWaS
+- Breath
+Cover Art File Extension: png
+Wallpaper Parts:
+- Asset: none
+  Style: |-
+    background-color: #0b0a14; /* <- fix me */
+- Asset: bg-top.png
+  Style: |-
+    height: min(56px, 20vh);
+    height: min(56px, 20lvh);
+    top: 0; bottom: unset;
+    background-repeat: repeat-x;
+    background-size: auto 100%;
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+    opacity: 0.8;
+- Asset: bg-bottom.png
+  Style: |-
+    height: min(56px, 20vh);
+    height: min(56px, 20lvh);
+    top: unset; bottom: 0;
+    background-repeat: repeat-x;
+    background-size: auto 100%;
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+    opacity: 0.8;
+URLs:
+- https://www.youtube.com/watch?v=bDK11UOnlwU
+Color: '#009dc0'
+Groups:
+- Fandom
+---
+Track: Beneath the Shade
+Duration: 2:30
+Referenced Tracks:
+- track:doctor
+- Penumbra Phantasm
+Referencing Sources: |-
+    @@ [YouTube description](https://www.youtube.com/watch?v=bDK11UOnlwU)
+
+    based on [["Doctor"]] by [[artist:buzinkai]] and [["Penumbra Phantasm"]] by [[artist:toby-fox]]

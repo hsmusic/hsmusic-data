@@ -13,14 +13,14 @@ Color: '#9292e2'
 Groups:
 - group:official
 Art Tags:
-- Aradia
+- Aradia (god tier)
 - Tavros
-- Sollux
+- Sollux (half-ghost)
 - Karkat
 - Nepeta
 - Kanaya
 - Terezi
-- Vriska
+- Vriska (god tier)
 - Equius
 - Gamzee
 - Eridan
@@ -31,21 +31,26 @@ Art Tags:
 - Dragon Cane
 - Ψdon's Entente
 - Matriorb
+- Time (on outfit)
+- Light (on outfit)
 Banner Artists:
 - Shelby Cragg
 - Niklink (edits for wiki)
 Banner Dimensions: 1100x180
 Banner File Extension: png
+Banner Style: |-
+    --short-banner-alignment: 64%;
+Wallpaper Brightness: 0.82
 Wallpaper Parts:
 - Asset: bg-left.png
   Style: |-
-    background-position-x: calc(1.5% + 0.5 * min(0px, 100vw - 1380px / 1206px * 100vh));
+    background-position-x: calc(1.5% + 0.5 * min(0px, 100vw - 1380 / 1206 * 100vh));
     background-size: contain;
     background-repeat: no-repeat;
     opacity: 1;
 - Asset: bg-right.png
   Style: |-
-    background-position-x: calc(98.5% - 0.5 * min(0px, 100vw - 1380px / 1206px * 100vh));
+    background-position-x: calc(98.5% - 0.5 * min(0px, 100vw - 1380 / 1206 * 100vh));
     background-size: contain;
     background-repeat: no-repeat;
     opacity: 1;
@@ -71,13 +76,13 @@ Additional Files:
   - CREDITS_A (pre-removal).txt
   - LYRICS_ETC_A (pre-removal).txt
 Commentary: |-
-    <i>Homestuck:</i> ([Bandcamp about blurb](https://web.archive.org/web/20120405160556/https://homestuck.bandcamp.com/album/colours-and-mayhem-universe-a))
+    @@ [Bandcamp about blurb](https://web.archive.org/web/20120405160556/https://homestuck.bandcamp.com/album/colours-and-mayhem-universe-a)
 
     *What Pumpkin Music proudly presents coloUrs and mayhem: Universe A, the first of [[album:coloUrs-and-mayhem-universe-b|TWO albums]] to feature many incredibly fine musicians who haven't had a chance in the limelight until now.*
 
     *Please don't lick your screen.*
 
-    <i>Andrew Hussie:</i> ([Tumblr](https://web.archive.org/web/20120118111151/https://mspandrew.tumblr.com/post/15222891959/the-next-album-a-contest), excerpt, 1/2/2012)
+    <i>Andrew Hussie:</i> ([Tumblr](https://web.archive.org/web/20120118111151/https://mspandrew.tumblr.com/post/15222891959/the-next-album-a-contest), 1/2/2012)
 
     <b>The Next Album: A Contest</b>
 
@@ -121,37 +126,37 @@ Commentary: |-
 
     Thanks to all who submitted music and track art!
 
-    <i>Homestuck:</i> ([Bandcamp credits blurb](https://web.archive.org/web/20120405160556/https://homestuck.bandcamp.com/album/colours-and-mayhem-universe-a))
+    @@ [Bandcamp credits blurb](https://web.archive.org/web/20120405160556/https://homestuck.bandcamp.com/album/colours-and-mayhem-universe-a)
 
     Includes tracks by:
 
     [[artist:willow-ascenzo]]<br>
-    [[artist:yan-rodriguez|Yan "Nucleose" Rodriguez]]<br>
+    [[artist:yan-rodriguez]]<br>
     [[artist:first-turn-fold]]<br>
     [[artist:samm-neiland]]<br>
     [[artist:bleed-binary]]<br>
-    [[artist:nathan-h|Nathan "EbonHawk7x" H.]]<br>
-    [[artist:max-wright|Max 'Imbrog' Wright]]<br>
+    [[artist:nathan-h]]<br>
+    [[artist:max-wright]]<br>
     [[artist:kezinox]]<br>
     [[artist:plumegeist]]<br>
-    [[artist:ian-white|Ian "MyUsernamesMud" White]]<br>
-    [[artist:eston-schweickart|Eston "silence" Schweickart]]<br>
-    [[artist:decon-theed|repeatedScales]]<br>
-    [[artist:dj|DJ 最テー]]<br>
-    [[artist:waif|Frank Haught]]<br>
-    [[artist:kera-l-jones|Kera L. Jones]]<br>
+    [[artist:ian-white]]<br>
+    [[artist:eston-schweickart]]<br>
+    [[artist:decon-theed]]<br>
+    [[artist:dj-sai-tae]]<br>
+    [[artist:waif]]<br>
+    [[artist:kera-l-jones]]<br>
     [[artist:ray-mcdougall]]<br>
     [[artist:paul-tuttle-starr]]<br>
-    [[artist:eligecos|Gec]]<br>
-    [[artist:david-dycus|David "Dirtiest" Dycus]]<br>
+    [[artist:eligecos]]<br>
+    [[artist:david-dycus]]<br>
     [[artist:marcus-carline]]<br>
-    [[artist:james-roach|James "soselfimportant" Roach]]<br>
+    [[artist:james-roach]]<br>
     [[artist:dallas-ross-hicks]]<br>
     [[artist:rachel-rose-mitchell]]
 
     Cover art - [[artist:shelby-cragg]]
-    Mixing, transitions, and contest management – [[artist:toby-fox|Toby “Radiation” Fox]]
-    Special Thanks – [[artist:sarah-fu|Sarahfu]], Liane Behrens
+    Mixing, transitions, and contest management – [[artist:toby-fox]]
+    Special Thanks – [[artist:sarah-fu]], Liane Behrens
 
     Homestuck and associated characters © [[artist:andrew-hussie]]
 
@@ -161,25 +166,27 @@ Section: Side 1
 ---
 Track: ~~SIDE 1~~
 Suffix Directory: true
+Bandcamp Track ID: 3633033440
 Artists:
 - Toby Fox
 Duration: 0:09
 URLs:
 - https://homestuck.bandcamp.com/track/universe-a-side-1
-- https://youtu.be/l9hqTE7FCu8
+- https://www.youtube.com/watch?v=l9hqTE7FCu8
 Referenced Tracks:
 - Liquid Negrocity
 ---
 Track: Rust Servant
 Additional Names:
 - Handmaid of Death (contest-submitted name)
+Bandcamp Track ID: 62583143
 Artists:
 - Willow Ascenzo
 Duration: 4:48
 Color: '#eb0000'
 URLs:
 - https://homestuck.bandcamp.com/track/rust-servant
-- https://youtu.be/ZbVCaNBeEpA
+- https://www.youtube.com/watch?v=ZbVCaNBeEpA
 Cover Artists:
 - Leslie Hung
 Cover Art File Extension: png
@@ -204,13 +211,14 @@ Commentary: |-
 Track: Bronze Rebel
 Additional Names:
 - If I Were Like Rufio (contest-submitted name)
+Bandcamp Track ID: 3609194273
 Artists:
 - Yan Rodriguez
 Duration: 4:13
 Color: '#c36100'
 URLs:
 - https://homestuck.bandcamp.com/track/bronze-rebel
-- https://youtu.be/5z4ctxDKCVM
+- https://www.youtube.com/watch?v=5z4ctxDKCVM
 Cover Artists:
 - Kitsu
 Cover Art File Extension: png
@@ -230,13 +238,14 @@ Commentary: |-
 Track: Gold Pilot
 Additional Names:
 - The Green Odyssey (contest-submitted name)
+Bandcamp Track ID: 2216192658
 Artists:
 - First Turn Fold
 Duration: 5:23
 Color: '#a1a100'
 URLs:
 - https://homestuck.bandcamp.com/track/gold-pilot
-- https://youtu.be/QZqYLuCH62Q
+- https://www.youtube.com/watch?v=QZqYLuCH62Q
 - https://soundcloud.com/first-turn-fold/the-green-odyssey
 Cover Artists:
 - SuryaAsura
@@ -247,25 +256,25 @@ Art Tags:
 - Battleship Condescension
 - 'cw: body horror'
 Sheet Music Files:
-- Title: Sheet music by EuniverseCat
-  Files:
-  - 'Gold Pilot - EuniverseCat.pdf'
-- Title: Piano score by Do The Musicy Thing
-  Files:
-  - 'Gold Pilot - Do The Musicy Thing (piano score).pdf'
-- Title: Piano score by silverseer
-  Files:
-  - 'Gold Pilot - silverseer (piano score).pdf'
+- Title: Sheet music
+  Artists: [EuniverseCat]
+  Files: [Gold Pilot - EuniverseCat.pdf]
+- Title: Piano score
+  Artists: [Sean William Calhoun]
+  Files: [Gold Pilot - Do The Musicy Thing (piano score).pdf]
+- Title: Piano score
+  Artists: [silverseer]
+  Files: [Gold Pilot - silverseer (piano score).pdf]
 MIDI Project Files:
-- Title: MIDI by Unknown
-  Files:
-  - 'Gold Pilot - Unknown A.mid'
-- Title: MIDI by Unknown (piano)
-  Files:
-  - 'Gold Pilot - Unknown B (piano).mid'
-- Title: MIDI by Unknown (piano)
-  Files:
-  - 'Gold Pilot - Unknown C (piano).mid'
+- Title: MIDI
+  Artists: [Unknown Artist]
+  Files: [Gold Pilot - Unknown A.mid]
+- Title: MIDI (piano)
+  Artists: [Unknown Artist]
+  Files: [Gold Pilot - Unknown B (piano).mid]
+- Title: MIDI (piano)
+  Artists: [Unknown Artist]
+  Files: [Gold Pilot - Unknown C (piano).mid]
 Commentary: |-
     <i>First Turn Fold:</i> ([YouTube description](https://youtu.be/QZqYLuCH62Q), 6/14/2013)
 
@@ -282,6 +291,7 @@ Commentary: |-
 Track: Iron Infidel
 Additional Names:
 - Hymn of the Signless (contest-submitted name)
+Bandcamp Track ID: 3968496107
 Artists:
 - Samm Neiland
 Contributors:
@@ -296,7 +306,7 @@ Duration: 2:43
 Color: '#ff2400'
 URLs:
 - https://homestuck.bandcamp.com/track/iron-infidel
-- https://youtu.be/pIplxQdLgA4
+- https://www.youtube.com/watch?v=pIplxQdLgA4
 Cover Artists:
 - Elanor Pam
 Cover Art File Extension: png
@@ -321,27 +331,28 @@ Lyrics: |-
     <i>We are without without love or virture.</i>
     <i>However, we are forgiven.</i>)
 Sheet Music Files:
-- Title: Sheet music by mayorails
-  Files:
-  - 'Iron Infidel - mayorails.pdf'
+- Title: Sheet music
+  Artists: [mayorails]
+  Files: [Iron Infidel - mayorails.pdf]
 MIDI Project Files:
-- Title: MIDI by IronInvoker47 (piano)
-  Files:
-  - 'Iron Infidel - IronInvoker47 (piano).mid'
-- Title: MIDI by Unknown (partial)
-  Files:
-  - 'Iron Infidel - Unknown (partial).mid'
+- Title: MIDI (piano)
+  Artists: [IronInvoker47]
+  Files: [Iron Infidel - IronInvoker47 (piano).mid]
+- Title: MIDI (partial)
+  Artists: [Unknown Artist]
+  Files: [Iron Infidel - Unknown (partial).mid]
 ---
 Track: Olive Scribe
 Additional Names:
 - Theme of PM With Ring (contest-submitted name)
+Bandcamp Track ID: 4196197432
 Artists:
 - Bleed Binary
 Duration: 2:27
 Color: '#588a00'
 URLs:
 - https://homestuck.bandcamp.com/track/olive-scribe
-- https://youtu.be/FpC98dlKX4s
+- https://www.youtube.com/watch?v=FpC98dlKX4s
 Cover Artists:
 - WP
 Cover Art File Extension: png
@@ -354,29 +365,37 @@ Referenced Tracks:
 Track: Jade Mother
 Additional Names:
 - The Real Heroes (contest-submitted name)
+Bandcamp Track ID: 524154811
 Artists:
 - Nathan H.
 Duration: 2:15
 Color: '#008f48'
 URLs:
 - https://homestuck.bandcamp.com/track/jade-mother
-- https://youtu.be/OKQqQ3152QQ
-Cover Artists:
-- Zilon
-Cover Art File Extension: png
-Art Tags:
-- The Dolorosa
-- The Signless
-- Alternia
-- Green Moon
+- https://www.youtube.com/watch?v=OKQqQ3152QQ
+Track Artwork:
+- File Extension: png
+  Artists:
+  - Zilon
+  Tags:
+  - The Dolorosa
+  - The Signless
+  - Alternia
+  - Green Moon
+  - Pink Moon
+- Label: Alternate art
+  Directory: alternate
+  File Extension: png
+  Attach Above: true
+  Date: March 3, 2012
+  Source: >-
+    [Tumblr](https://ra-khana.tumblr.com/post/18704692253)
 Commentary: |-
     <i>Nathan H.:</i> (via [[media:misc/commentary-collection.txt|early commentary collection]])
 
     Inspiration for this piece came after listening to a segment of Hans Zimmer's "Attack" from the Pearl Harbor Soundtrack. I intended for the song to have a 'majestic' tone, but initially couldn't think of a character to set this theme to, so I chose the four beta kids. However, after being reassigned characters I think the piece fits equally well if not better with the Dolorosa.
 
     <i>Zilon:</i> ([Tumblr](https://notzilon.tumblr.com/post/18704601867), 03/03/2012)
-
-    <img src="media/misc/jade-mother-alt.png" width="350">
 
     My submission for the album art contest!! Finished super-late!! YEAH!!!!
 
@@ -387,25 +406,44 @@ Commentary: |-
 
     it's the Dolorosa.
 
+    <i>Zilon:</i> ([Tumblr edit](https://notzilon.tumblr.com/post/18704601867), around 3/3/2012)
+
     <b>EDIT:</b> LMAO WHOOPS in my relief and panic from finishing barely on time I realized I <i>uploaded the wrong one.</i> And also submitted the wrong one. Guess who has two thumbs and has a good chance of being disqualified!! (this guy.)
 
     At least the brighter version will be on my blog, I think this one looks more like light is actually shining through it.
+
+    <i>Quasar Nebula:</i> (wiki editor, 6/5/2025)
+
+    Zilon was not disqualified!! The artwork which was submitted first (labelled "alternate" here) is sourced from [a reblog](https://ra-khana.tumblr.com/post/18704692253) of the post above, made prior to the post's edit. The corrected artwork, with brighter colors, was used [by the time the album was released](https://web.archive.org/web/20120405161923/homestuck.bandcamp.com/track/jade-mother), about a month after Zilon's post.
 ---
 Track: Teal Hunter
 Additional Names:
 - Bête Blanche (contest-submitted name)
+Bandcamp Track ID: 2920303536
 Artists:
 - Willow Ascenzo
 Duration: 2:31
 Color: '#008b8b'
 URLs:
 - https://homestuck.bandcamp.com/track/teal-hunter
-- https://youtu.be/i_ehVzmj7dM
-Cover Artists:
-- Myotishi
-Art Tags:
-- Redglare
-- 'cw: hanging (abstract)'
+- https://www.youtube.com/watch?v=i_ehVzmj7dM
+Track Artwork:
+- Artists:
+  - Myotishi
+  Tags:
+  - Redglare
+  - 'cw: hanging (abstract)'
+- Label: Artist's cut
+  Directory: deviantart
+  File Extension: png
+  Attach Above: true
+  Date: July 10, 2011
+  Source: >-
+    [DeviantArt](https://www.deviantart.com/myotishi/art/Redglare-217647950)
+  Tags:
+  - Redglare
+  - Redglare's cane
+  - 'cw: hanging (abstract)'
 Commentary: |-
     <i>Willow Ascenzo:</i> ([Tumblr](https://mousegard.tumblr.com/post/26493013679/teal-hunter-commentary), 7/4/2012)
 
@@ -419,39 +457,47 @@ Commentary: |-
 
     Stay tuned for [[Rust Servant]] commentary on Friday!
 
-    <i>Myotishi:</i> (full-size artwork, [DeviantArt](https://www.deviantart.com/myotishi/art/Redglare-217647950), 7/10/2011)
+    <i>Myotishi:</i> ([Tumblr](https://web.archive.org/web/20120805062345/https://myotishi.tumblr.com/post/7451721805/drawn-in-livestream), 7/10/2011)
 
-    <img src="media/misc/teal-hunter-full.png" width="480" warning="hanging (abstract)">
+    drawn in livestream
+
+    <i>Myotishi:</i> ([DeviantArt](https://www.deviantart.com/myotishi/art/Redglare-217647950), 7/10/2011)
 
     my favorite ancestor
 ---
 Track: Cobalt Corsair
 Additional Names:
 - Hussie (contest-submitted name)
+Bandcamp Track ID: 1039871649
 Artists:
 - Max Wright
 Duration: 4:14
 Color: '#3796c6'
 URLs:
 - https://homestuck.bandcamp.com/track/cobalt-corsair
-- https://youtu.be/FhFw9mhGf84
-Cover Artists:
-- Grue
-Cover Art File Extension: png
-Art Tags:
-- Mindfang
-- Dragon Cane
+- https://www.youtube.com/watch?v=FhFw9mhGf84
+Track Artwork:
+- File Extension: png
+  Artists:
+  - Grue
+  Tags:
+  - Mindfang
+  - Redglare's cane
+  - 'cw: blood'
+  Referenced Artworks:
+  - Teal Hunter
 Referenced Tracks:
 - Hallowed Halls
 MIDI Project Files:
 - Title: Instrument stems
+  Artists: [Max Wright]
   Description: >-
     Shared by the composer on Tumblr, alongside track commentary.
   Files:
-  - 'Cobalt Corsair Brass - Max Wright.mp3'
-  - 'Cobalt Corsair Strings - Max Wright.mp3'
-  - 'Cobalt Corsair Woodwind - Max Wright.mp3'
-  - 'Cobalt Corsair Perc and Misc - Max Wright.mp3'
+  - Cobalt Corsair Brass - Max Wright.mp3
+  - Cobalt Corsair Strings - Max Wright.mp3
+  - Cobalt Corsair Woodwind - Max Wright.mp3
+  - Cobalt Corsair Perc and Misc - Max Wright.mp3
 Commentary: |-
     <i>Max Wright:</i> ([Tumblr](https://imbrog.tumblr.com/post/26895006459/cobalt-corsair-commentary), 7/10/2012)
 
@@ -476,6 +522,14 @@ Commentary: |-
     Now, as you can probably tell from listening, Cobalt Corsair is very dense texturally. To give you a visual idea, here's a post from a little while ago showing the layout of the sequencer. [It's big.](https://imbrog.tumblr.com/post/23713453688/did-i-ever-mention-just-how-long-cobalt-corsair)
 
     So, I've decided to chop the piece up in terms of the instrument groups, for anyone who wanted to understand what the hell is going on underneath all that sound.
+
+    <i>Grue:</i> ([Tumblr](https://cactuar.tumblr.com/post/18684747570/mindfang-to-sort-of-match-ishis-redglare), 3/3/2012)
+
+    mindfang to sort of match ishi's [[track:teal-hunter|redglare]]
+
+    <i>Quasar Nebula:</i> (wiki editor, 6/5/2025)
+
+    This track art (for that matter, like [[track:teal-hunter]]) also has a similar composition to the same artist's artwork for [[track:spider8ite]] from five months earlier.
 ---
 Track: Indigo Archer
 Additional Names:
@@ -487,7 +541,7 @@ Date First Released: May 14, 2012
 Duration: 4:42
 Color: '#487aef'
 URLs:
-- https://youtu.be/3F0S20HUuNA
+- https://www.youtube.com/watch?v=3F0S20HUuNA
 Cover Artists:
 - Toguchindraws
 Cover Art File Extension: png
@@ -531,6 +585,7 @@ Commentary: |-
 Track: Purple Tyrant
 Additional Names:
 - VS Gamzee (contest-submitted name)
+Bandcamp Track ID: 3717293474
 Artists:
 - Kevin Grant
 Date First Released: May 14, 2012
@@ -543,28 +598,29 @@ Cover Artists:
 - Asiul
 Art Tags:
 - The Grand Highblood
+- Clubkind
 - 'cw: blood'
 Sheet Music Files:
-- Title: Piano score by Makogeddon
-  Files:
-  - 'Purple Tyrant - Makogeddon (piano score).pdf'
-- Title: Sax quartet score by PiGuy17
-  Files:
-  - 'Purple Tyrant - PiGuy17 (sax quartet).pdf'
+- Title: Piano score
+  Artists: [Makogeddon]
+  Files: [Purple Tyrant - Makogeddon (piano score).pdf]
+- Title: Sax quartet score
+  Artists: [PiGuy17]
+  Files: [Purple Tyrant - PiGuy17 (sax quartet).pdf]
 MIDI Project Files:
-- Title: MIDI by Makogeddon (piano)
-  Files:
-  - 'Purple Tyrant - Makogeddon (piano).mid'
+- Title: MIDI (piano)
+  Artists: [Makogeddon]
+  Files: [Purple Tyrant - Makogeddon (piano).mid]
 Commentary: |-
     <i>Quasar Nebula:</i> (wiki editor, 2/13/2024)
 
-    This track and [[track:indigo-archer]] weren't initially included on coloUrs and mayhem - different tracks were in their place. They were both found to be to be plagiarized from Frozen Synapse's soundtrack, and were removed from the album [the day after it released](https://web.archive.org/web/20150114103237/http://fwugradiation.tumblr.com/post/20394523143/frozen-synapse-and-indigo-archer). ([See also this Penny Arcade thread.](https://forums.penny-arcade.com/discussion/157658/mspa-horse-proposal-week-everyone-post-your-fanyetis/p66))
+    This track and [[track:indigo-archer]] weren't initially included on coloUrs and mayhem - different tracks were in their place. They were both found to be to be plagiarized from Frozen Synapse's soundtrack, and were removed from the album [the day after it released](https://web.archive.org/web/20150114103237/http://fwugradiation.tumblr.com/post/20394523143/frozen-synapse-and-indigo-archer). ([See also this Penny Arcade thread.](https://web.archive.org/web/20240213191311/https://forums.penny-arcade.com/discussion/157658/mspa-horse-proposal-week-everyone-post-your-fanyetis/p66))
 
-    Although the tracks were removed promptly, replacements (by unrelated artists) didn't show on the album til over a month later, on May 14. (The release was certainly between [May 11](https://web.archive.org/web/20120511201244/https://homestuck.bandcamp.com/album/colours-and-mayhem-universe-a) and [May 16](https://web.archive.org/web/20120516233943/http://homestuck.bandcamp.com/track/indigo-archer); May 14 was initially ascertained from the HTTP metadata for [this capture of Indigo Archer's artwork](https://web.archive.org/web/20160412163142im_/http://f4.bcbits.com/img/a1546705741_16.jpg), and ratified by [this Penny Arcade post](https://forums.penny-arcade.com/discussion/159306/mspa-toda-reads-scott-pilgrim/p77#Comment_23094351).)
+    Although the tracks were removed promptly, replacements (by unrelated artists) didn't show on the album til over a month later, on May 14. (The release was certainly between [May 11](https://web.archive.org/web/20120511201244/https://homestuck.bandcamp.com/album/colours-and-mayhem-universe-a) and [May 16](https://web.archive.org/web/20120516233943/http://homestuck.bandcamp.com/track/indigo-archer); May 14 was initially ascertained from the HTTP metadata for [this capture of Indigo Archer's artwork](https://web.archive.org/web/20160412163142im_/http://f4.bcbits.com/img/a1546705741_16.jpg), and ratified by [this Penny Arcade post](https://web.archive.org/web/20240213192722/https://forums.penny-arcade.com/discussion/159306/mspa-toda-reads-scott-pilgrim/p77#Comment_23094351).)
 
     As included in <code>LYRICS_ETC_A.txt</code> before the plagiarized tracks were removed and replaced, for Indigo Archer and Purple Tyrant respectively, the contest-submitted names were "Mechani% of the Void" and "An Invincible Demon". Indigo Archer was "written" for Equius, and Purple Tyrant was "written" for Lord English.
 
-    <i>Toby Fox:</i> (contest management, [Tumblr](https://web.archive.org/web/20150114103237/http://fwugradiation.tumblr.com/post/20394523143/frozen-synapse-and-indigo-archer), 4/3/2012)
+    <i>[[artist:toby-fox]], contest management:</i> ([Tumblr](https://web.archive.org/web/20150114103237/http://fwugradiation.tumblr.com/post/20394523143/frozen-synapse-and-indigo-archer), 4/3/2012)
 
     <b>Frozen Synapse and Indigo Archer</b>
 
@@ -578,13 +634,13 @@ Commentary: |-
 
     For those wondering, the legal holdups we were having <em>weren’t</em> about sampling or song sources.
 
-    <i>phonebox:</i> ([MusicBrainz album annotation](https://musicbrainz.org/edit/54390001), excerpt, 7/12/2018)
+    <i>phonebox:</i> ([MusicBrainz album annotation](https://musicbrainz.org/edit/54390001), 7/12/2018)
 
     The original tracks 10 and 11 were almost identical copies of tracks on Frozen Synapse Original Soundtrack. Indigo Archer sounds like ["Switch"](https://nervoustestpilot.bandcamp.com/track/switch) and Purple Tyrant sounds like ["A Functioning God"](https://nervoustestpilot.bandcamp.com/track/a-functioning-god).
 
     <b>How similar are the tracks exactly?</b> They are the same length and sound identical. Audacity or a similar program can be used to invert one of the Frozen Synapse tracks and to try to find out how a copied track was edited. The parts which are exactly the same will turn into silence. Using this method and adding an amplify effect with a value of -1.363 dB to the original Frozen Synapse tracks (or +1.363 dB to the copies), the end result is as follows: in both Indigo Archer and Purple Tyrant the only sounds which were left are electric cracks and creaks. They appear mostly rhythmically with the bassline of the beats. Probably the only part where the added creaking can be clearly heard without having to do editing is in the Purple Tyrant track at 2:30. Elsewhere the the cracks are lost in the beats.
 
-    <i>Toby Fox:</i> (contest management, [Tumblr](https://web.archive.org/web/20150114103238/http://fwugradiation.tumblr.com/post/20395391831/source-of-what-was-once-purple-tyrant-by-paul), 4/3/2012)
+    <i>[[artist:toby-fox]], contest management:</i> ([Tumblr](https://web.archive.org/web/20150114103238/http://fwugradiation.tumblr.com/post/20395391831/source-of-what-was-once-purple-tyrant-by-paul), 4/3/2012)
 
     Source of what was once “Purple Tyrant” by [Paul Taylor, aka nervous_testpilot](https://nervoustestpilot.bandcamp.com).
 
@@ -597,13 +653,14 @@ Commentary: |-
 Track: Violet Mariner
 Additional Names:
 - Heirstrike (contest-submitted name)
+Bandcamp Track ID: 1886470327
 Artists:
 - Willow Ascenzo
 Duration: 2:45
 Color: '#db00db'
 URLs:
 - https://homestuck.bandcamp.com/track/violet-mariner
-- https://youtu.be/aXpnjMsqC6k
+- https://www.youtube.com/watch?v=aXpnjMsqC6k
 Cover Artists:
 - rumminov
 Cover Art File Extension: png
@@ -630,13 +687,14 @@ Additional Names:
 - Name: Witc)(ing )(our
   Annotation: contest-submitted name
 - Witching Hour (contest-submitted name, normalized)
+Bandcamp Track ID: 661304660
 Artists:
 - Kezinox
 Duration: 4:07
 Color: '#e30072'
 URLs:
 - https://homestuck.bandcamp.com/track/fuchsia-ruler
-- https://youtu.be/AgOGQVszHbY
+- https://www.youtube.com/watch?v=AgOGQVszHbY
 - https://soundcloud.com/kezinox/witching-hour
 Cover Artists:
 - Mel
@@ -649,9 +707,9 @@ Referenced Tracks:
 Commentary: |-
     <i>Kezinox:</i> (via [[media:misc/commentary-collection.txt|early commentary collection]])
 
-    Obviously with a name like Witc)(ing )(our, this song is for the condesce/batterwitch/etc. I always figured a sexy psychotic space empress bent on universal domination needed an over-the-top evil, but also dance-able track. I'd actually been planning to do a song like this for her for quite a while since she's one of—if not my favorite—characters. Every 30 seconds or so represents a time in the Condesce's life as we know it up to now and, while the song is almost wholly original, I did pull a few minor, but very recognizable things from songs like [[track:liquid-negrocity|liquid negrocity]] and [[track:twoward2-the-heaven2|Twoard2 the Heaven2]] to help really nail the connection.
+    Obviously with a name like Witc)(ing )(our, this song is for the condesce/batterwitch/etc. I always figured a sexy psychotic space empress bent on universal domination needed an over-the-top evil, but also dance-able track. I'd actually been planning to do a song like this for her for quite a while since she's one of—if not my favorite—characters. Every 30 seconds or so represents a time in the Condesce's life as we know it up to now and, while the song is almost wholly original, I did pull a few minor, but very recognizable things from songs like [[liquid negrocity]] and [[track:twoward2-the-heaven2|Twoard2 the Heaven2]] to help really nail the connection.
 
-    <i>Kezinox:</i> ([SoundCloud description](https://soundcloud.com/kezinox/witching-hour), excerpt, 2/3/2012)
+    <i>Kezinox:</i> ([SoundCloud description](https://soundcloud.com/kezinox/witching-hour), 2/3/2012)
 
     This is my song entry for the Homestuck Music Contest--essentially a dark electro house song for the Condesce. On a technical level this song more or less represents the culmination of all the practice and knowledge I've gained from working with music up until now.
 ---
@@ -659,25 +717,27 @@ Section: Side 2
 ---
 Track: ~~SIDE 2~~
 Suffix Directory: true
+Bandcamp Track ID: 2666101770
 Artists:
 - Toby Fox
 Duration: 0:10
 URLs:
 - https://homestuck.bandcamp.com/track/universe-a-side-2
-- https://youtu.be/4yYe9Y0zJwE
+- https://www.youtube.com/watch?v=4yYe9Y0zJwE
 Referenced Tracks:
 - track:side-1-universe-a
 ---
 Track: Rust Maid
 Additional Names:
 - Apocalypse Maid (contest-submitted name)
+Bandcamp Track ID: 2409388808
 Artists:
 - Plumegeist
 Duration: 2:54
 Color: '#eb0000'
 URLs:
 - https://homestuck.bandcamp.com/track/rust-maid
-- https://youtu.be/ekWCjAjetZA
+- https://www.youtube.com/watch?v=ekWCjAjetZA
 Cover Artists:
 - Digidigi66
 Cover Art File Extension: png
@@ -703,6 +763,7 @@ Track: Bronze Page
 Additional Names:
 - Name: Fidusspawn (Adventure Lies)
   Annotation: contest-submitted name
+Bandcamp Track ID: 192491489
 Artists:
 - Ian White
 - Eston Schweickart
@@ -712,14 +773,16 @@ Duration: 0:57
 Color: '#c36100'
 URLs:
 - https://homestuck.bandcamp.com/track/bronze-page
-- https://youtu.be/2ZmG8q5z1XE
+- https://www.youtube.com/watch?v=2ZmG8q5z1XE
 Cover Artists:
 - Durandana
 Cover Art File Extension: png
 Art Tags:
 - Tavros
 - Horsaroni
+- Lancekind
 - LoSaZ
+- Breath
 Lyrics: |-
     There is a land that I know, it is real and not just make believe
     One where friends will defend one another to the end, and you never have to leave
@@ -735,15 +798,14 @@ Lyrics: |-
 Track: Gold Mage
 Additional Names:
 - Playtime is Over (contest-submitted name)
+Bandcamp Track ID: 3850312005
 Artists:
-- Decon Theed
-- repeatedScales
+- Decon Theed (as repeatedScales)
 Duration: 3:30
 Color: '#a1a100'
 URLs:
 - https://homestuck.bandcamp.com/track/gold-mage
-- https://youtu.be/IY9mF06ZVFI
-- https://soundcloud.com/103_records/repeatedscales-gold-mage-2011
+- https://www.youtube.com/watch?v=IY9mF06ZVFI
 Cover Artists:
 - Prassio
 Cover Art File Extension: png
@@ -751,7 +813,7 @@ Art Tags:
 - Sollux
 - 'cw: body horror'
 Commentary: |-
-    <i>Decon Theed, repeatedScales|[[artist:repeatedscales]]:</i> ([SoundCloud description](https://soundcloud.com/103_records/repeatedscales-gold-mage-2011), 6/27/2017)
+    <i>[[artist:decon-theed|repeatedScales]]:</i> (SoundCloud description - [dead link](https://soundcloud.com/103_records/repeatedscales-gold-mage-2011), 6/27/2017)
 
     Yes, I'm still amused by the fact that the comments on the most popular YouTube upload of this song essentially consist of nothing but "THIS REMINDS ME OF X GAME".
 
@@ -766,24 +828,27 @@ Commentary: |-
 Track: Iron Knight
 Additional Names:
 - Caw Caw Motherfuckers (contest-submitted name)
+Bandcamp Track ID: 677643357
 Artists:
 - DJ最テー
 Duration: 4:07
 Color: '#7c7e81'
 URLs:
 - https://homestuck.bandcamp.com/track/iron-knight
-- https://youtu.be/Nv6hGW8cou4
+- https://www.youtube.com/watch?v=Nv6hGW8cou4
 Cover Artists:
 - Emma Glaze
 Cover Art File Extension: png
 Art Tags:
-- Karkat
+- Karkat (god tier)
 - Homes Smell Ya Later
+- Blood (on outfit)
 - 'cw: blood (abstract)'
 ---
 Track: Olive Rogue
 Additional Names:
 - Air for Eclectic Bass (contest-submitted name)
+Bandcamp Track ID: 933811583
 Artists:
 - Eston Schweickart
 Contributors:
@@ -792,38 +857,47 @@ Duration: 4:57
 Color: '#588a00'
 URLs:
 - https://homestuck.bandcamp.com/track/olive-rogue
-- https://youtu.be/L2BLUyv7UT0
-Cover Artists:
-- Grim Harlequin
-Cover Art File Extension: png
-Art Tags:
-- Nepeta
-- Karkat
+- https://www.youtube.com/watch?v=L2BLUyv7UT0
+Track Artwork:
+- File Extension: png
+  Artists:
+  - Grim Harlequin
+  Tags:
+  - Nepeta
+  - Karkat
+- Directory: alternate
+  File Extension: png
+  Source: album download
+  Artists:
+  - Astrom
+  Tags:
+  - Nepeta
+  - Nepeta's lusus
 Sheet Music Files:
-- Title: Bass tabs by Dontrush
-  Files:
-  - 'Olive Rogue - Dontrush (bass).pdf'
-- Title: Bass tabs by Nicholas Masso
-  Files:
-  - 'Olive Rogue - Nicholas Masso (tabs).txt'
+- Title: Bass tabs
+  Artists: [Dontrush]
+  Files: [Olive Rogue - Dontrush (bass).pdf]
+- Title: Bass tabs
+  Artists: [Alex Amlie-Wolf]
+  Description: >-
+    Live performance: [YouTube](https://www.youtube.com/watch?v=7UErTKTTYsY)
+  Files: [Olive Rogue - Alex Amlie-Wolf (tabs).txt]
 MIDI Project Files:
-- Title: MIDI by cookiefonster
-  Files:
-  - 'Olive Rogue - cookiefonster.mid'
-Commentary: |-
-    <i>Astrom:</i> (alternate artwork)
-    <img src="media/misc/olive-rogue-bonus.png" width="300">
+- Title: MIDI
+  Artists: [cookiefonster]
+  Files: [Olive Rogue - cookiefonster.mid]
 ---
 Track: Jade Sylph
 Additional Names:
 - Rainbow Drinker (contest-submitted name)
+Bandcamp Track ID: 1340701584
 Artists:
 - Waif
 Duration: 3:50
 Color: '#008f48'
 URLs:
 - https://homestuck.bandcamp.com/track/jade-sylph
-- https://youtu.be/oT-iHcyEjGQ
+- https://www.youtube.com/watch?v=oT-iHcyEjGQ
 Cover Artists:
 - Michelle Czajkowski
 Cover Art File Extension: png
@@ -834,6 +908,7 @@ Art Tags:
 Track: Teal Seer
 Additional Names:
 - Pumpkinsniffle Puree (contest-submitted name)
+Bandcamp Track ID: 2274755123
 Artists:
 - Kera L. Jones
 Duration: 2:32
@@ -844,7 +919,7 @@ Sampled Tracks:
 - Something's Different
 URLs:
 - https://homestuck.bandcamp.com/track/teal-seer
-- https://youtu.be/Dwcn4q4X0OQ
+- https://www.youtube.com/watch?v=Dwcn4q4X0OQ
 Cover Artists:
 - Sangcoon
 Cover Art File Extension: png
@@ -859,9 +934,9 @@ Commentary: |-
 
     This track was almost entirely made out of pre-existing stems of a different stock song. This broke the rules of the contest and (unwittingly) infringed the source's licensing terms, but this was discovered in 2024 and no action has been taken. [[track:somethings-different|See Something's Different for details]].
 
-    <i>Makin, Kera L. Jones|[[artist:kera-l-jones]]:</i> (unpublished Tumblr ask, [via Homestuck Discord](https://discord.com/channels/152981670507577344/184908151185866752/1231122466521481256), excerpt, 4/20/2024)
+    <i>Makin, Kera L. Jones|[[artist:kera-l-jones]]:</i> (unpublished Tumblr ask, [via Homestuck Discord](https://discord.com/channels/152981670507577344/184908151185866752/1231122466521481256), 4/20/2024)
 
-    > *[[artist:makin]]:* I just discovered your (?) track "Teal Seer" is actually the track [[track:somethings-different|"Something's Different"]] by [[artist:paul-lawler|Paul Lawler]], from a 2007 album for APM (a group that makes cheap albums for Hollywood/TV royalties). So the question is, did you plagiarize the track, or are you pretending to be a long gone grifter? I thought I'd give you a heads up before you find out through someone else.
+    > *[[artist:makin]]:* I just discovered your (?) track "Teal Seer" is actually the track [["Something's Different"]] by [[artist:paul-lawler|Paul Lawler]], from a 2007 album for APM (a group that makes cheap albums for Hollywood/TV royalties). So the question is, did you plagiarize the track, or are you pretending to be a long gone grifter? I thought I'd give you a heads up before you find out through someone else.
 
     i am going to be so completely honest with you- I have no clue what you're talking about. hand to god, i've never heard of paul lawler or APM before today.
 
@@ -880,49 +955,52 @@ Commentary: |-
 Track: Cobalt Thief
 Additional Names:
 - Luminous (contest-submitted name)
+Bandcamp Track ID: 4258041691
 Artists:
 - Ray McDougall
 Duration: 3:22
 Color: '#3796c6'
 URLs:
 - https://homestuck.bandcamp.com/track/cobalt-thief
-- https://youtu.be/44un1ADquPA
+- https://www.youtube.com/watch?v=44un1ADquPA
 Cover Artists:
 - Shannon
 Art Tags:
-- Vriska
+- Vriska (god tier)
 - Fluorite Octet
+- Light (on outfit)
 Lyrics: |-
     .--. .-.. . .- ... . / .... . .-.. .--. / .... .. --
     (<i>Please help him</i>)
 Sheet Music Files:
-- Title: Sheet music by EuniverseCat
-  Files:
-  - 'Cobalt Thief - EuniverseCat.pdf'
-- Title: Sheet music by Superpig
-  Files:
-  - 'Cobalt Thief - Superpig.pdf'
+- Title: Sheet music
+  Artists: [EuniverseCat]
+  Files: [Cobalt Thief - EuniverseCat.pdf]
+- Title: Sheet music
+  Artists: [Superpig]
+  Files: [Cobalt Thief - Superpig.pdf]
 MIDI Project Files:
-- Title: MIDI by The Lovable Tramp
-  Files:
-  - 'Cobalt Thief - The Lovable Tramp.mid'
+- Title: MIDI
+  Artists: [Domble]
+  Files: [Cobalt Thief - Domble.mid]
 ---
 Track: Indigo Heir
 Additional Names:
 - Dirk's Dersite Derge (contest-submitted name)
+Bandcamp Track ID: 1389794682
 Artists:
 - Paul Tuttle Starr
 Duration: 5:00
 Color: '#487aef'
 URLs:
 - https://homestuck.bandcamp.com/track/indigo-heir
-- https://youtu.be/tdzG9kkxGt8
+- https://www.youtube.com/watch?v=tdzG9kkxGt8
 Cover Artists:
 - Erupan
 Cover Art File Extension: png
 Art Tags:
 - Equius
-- Equius' bots
+- Equius's bots
 - 'cw: decapitation'
 Lyrics: |-
     ... --- ...
@@ -931,68 +1009,90 @@ Lyrics: |-
 Track: Purple Bard
 Additional Names:
 - Paradox Remnant (contest-submitted name)
+Bandcamp Track ID: 1731777687
 Artists:
 - Eligecos
 Duration: 3:08
 Color: '#a34bff'
 URLs:
 - https://homestuck.bandcamp.com/track/purple-bard
-- https://youtu.be/H9PK2xF_b3I
+- https://www.youtube.com/watch?v=H9PK2xF_b3I
 Cover Artists:
 - Brianne
 Art Tags:
 - Gamzee
+- Tavros
+- Nepeta
+- Equius
 - Dark Carnival
 - 'cw: body horror (abstract)'
 MIDI Project Files:
-- Title: MIDI by Gec (piano)
-  Files:
-  - 'Purple Bard - Gec (piano).mid'
+- Title: MIDI (piano)
+  Artists: [Eligecos]
+  Files: [Purple Bard - Gec (piano).mid]
 ---
 Track: Violet Prince
 Additional Names:
 - The Fallen King (contest-submitted name)
+Bandcamp Track ID: 3318012625
 Artists:
 - DJ最テー
 Duration: 3:02
 Color: '#db00db'
 URLs:
 - https://homestuck.bandcamp.com/track/violet-prince
-- https://youtu.be/o0W_22WQjZ0
-Cover Artists:
-- Whimzu
-Cover Art File Extension: png
-Art Tags:
-- Eridan
-- Angels
-- Ahab's Crosshairs
-- LoWaA
-- 'cw: blood'
+- https://www.youtube.com/watch?v=o0W_22WQjZ0
+Track Artwork:
+- Artists:
+  - splatterfilm
+  File Extension: png
+  Tags:
+  - Eridan
+  - Angels
+  - Ahab's Crosshairs
+  - LoWaA
+  - 'cw: blood'
+- Label: Artist's cut
+  Directory: tumblr
+  File Extension: png
+  Attach Above: true
+  Date: March 1, 2012
+  Source: >-
+    [Tumblr](https://splatterfilm.tumblr.com/post/18555678575/what-would-you-say-if-i-said-a-vengeful-boy-on-a)
 Sheet Music Files:
-- Title: Sheet music by Tsuwami
-  Files:
-  - 'Violet Prince - Tsuwami.pdf'
-- Title: Sheet music by Bob Franklin
-  Files:
-  - 'Violet Prince - Bob Franklin.pdf'
+- Title: Sheet music
+  Artists: [Tsuwami]
+  Files: [Violet Prince - Tsuwami.pdf]
+- Title: Sheet music
+  Artists: [Bob Franklin]
+  Files: [Violet Prince - Bob Franklin.pdf]
 MIDI Project Files:
-- Title: MIDI by cookiefonster
-  Files:
-  - 'Violet Prince - cookiefonster.mid'
-- Title: MIDI by IronInvoker47 (piano)
-  Files:
-  - 'Violet Prince - IronInvoker47 (piano).mid'
+- Title: MIDI
+  Artists: [cookiefonster]
+  Files: [Violet Prince - cookiefonster.mid]
+- Title: MIDI (piano)
+  Artists: [IronInvoker47]
+  Files: [Violet Prince - IronInvoker47 (piano).mid]
+Commentary: |-
+    <i>splatterfilm:</i> ([Tumblr](https://splatterfilm.tumblr.com/post/18555678575/what-would-you-say-if-i-said-a-vengeful-boy-on-a), 3/1/2012)
+
+    > <i>"What would you say if I said a vengeful boy on a path of nihilism was taken under the wings of fearsome angels, and learned to destroy hope with their light?"</i>
+
+    my submission for the track art thingy!! this is the bigger version. lol i hope eridan even has a song to represent u_u;; or at least for LOWAA gdfgdf. and thats supposed to be angel blood on ahab's crosshairs assuming they share the same blood colour as him or even have blood |D oh well
+
+    there are so many good artists in this fandom i dont think i'll get chosen for a spot wweh!!
 ---
 Track: Fuchsia Witch
 Additional Names:
 - Jake's Theme (contest-submitted name)
+Bandcamp Track ID: 3003885239
 Artists:
 - David Dycus
 Duration: 1:36
 Color: '#e30072'
 URLs:
 - https://homestuck.bandcamp.com/track/fuchsia-witch
-- https://youtu.be/FApClQH9MrE
+- https://www.youtube.com/watch?v=FApClQH9MrE
 Cover Artists:
 - Inverts
 Cover Art File Extension: png
@@ -1005,20 +1105,48 @@ Section: Additional Mayhem
 ---
 Track: ~~ADDITIONAL MAYHEM~~
 Suffix Directory: true
+Bandcamp Track ID: 1746692613
 Artists:
 - Toby Fox
 Duration: 0:17
 URLs:
 - https://homestuck.bandcamp.com/track/universe-a-additional-mayhem
-- https://youtu.be/_cVhbp4Z2sI
+- https://www.youtube.com/watch?v=_cVhbp4Z2sI
 Referenced Tracks:
+- Non Compos Mentis
 - Double Midnight
 MIDI Project Files:
-- Title: MIDI by IronInvoker47
-  Files:
-  - 'Additional Mayhem (Universe A) - IronInvoker47.mid'
+- Title: MIDI
+  Artists: [IronInvoker47]
+  Files: [Additional Mayhem (Universe A) - IronInvoker47.mid]
+Referencing Sources: |-
+    @@ [Bandcamp credits blurb](https://homestuck.bandcamp.com/track/universe-a-additional-mayhem)
+
+    [[Double Midnight]]
+
+    <i>Lilithtreasure, Interrobang:</i> ([HSMusic Discord](https://discord.com/channels/749042497610842152/1353743089164095548/1399546765203476490), 7/28/2025)
+
+    <i>Lilith:</i><br>
+    confused, is the [[Double Midnight]] reference in [[Earthsea Borealis]] and \~ADDITIONAL MAYHEM~ (Universe A) beyond the 0:14 snippet? (not that I doubt the references, just wondering if the double midnight citation in these could be found in double midnight itself)
+
+    <i>Interrobang:</i><br>
+    Yeah it’s not actually in the snippet we have<br>
+    We only call the thing in additional mayhem and earthsea that cause it’s listed in the additional mayhem bc page
+
+    <i>Quasar Nebula:</i> (wiki editor, 5/5/2026)
+
+    Re: the listed Double Midnight reference, see also Grace comparing [[Earthsea Borealis]] with this clip in ADDITIONAL MAYHEM.
+
+    > <i>Grace Medley:</i> [...] i pitch shifted earthsea borealis to be in the same key as the double midnight snippet from [[track:additional-mayhem-universe-a|additional mayhem]]
+    >
+    > <audio src="media/misc/Double Midnight in Earthsea Borealis.wav"></audio>
+
+    <i>Erase:</i> ([HSMusic Discord](https://discord.com/channels/749042497610842152/1353743089164095548/1490787874033893446), 4/6/2026)
+
+    off the top of my head theres [[track:skies-of-skaia|skies of skaia in white]], [[track:versus|penumbra/sunsetter in versus]], [[non compos mentis]] in universe a additional mayhem, [[track:english|expiration date in english]] and probably a few more im not able to remember rn 😂
 ---
 Track: Your Universe
+Bandcamp Track ID: 99436326
 Artists:
 - Marcus Carline
 Contributors:
@@ -1029,7 +1157,7 @@ Contributors:
 Duration: 4:50
 URLs:
 - https://homestuck.bandcamp.com/track/your-universe
-- https://youtu.be/iE1s52sqnpI
+- https://www.youtube.com/watch?v=iE1s52sqnpI
 Cover Artists:
 - J.N. Wiedle
 Cover Art File Extension: png
@@ -1083,12 +1211,13 @@ Lyrics: |-
     I was your universe
 ---
 Track: Superego
+Bandcamp Track ID: 3956724275
 Artists:
 - Yan Rodriguez
 Duration: 2:58
 URLs:
 - https://homestuck.bandcamp.com/track/superego
-- https://youtu.be/fjmiQ3wujn4
+- https://www.youtube.com/watch?v=fjmiQ3wujn4
 Cover Artists:
 - Kajoinen
 Art Tags:
@@ -1104,28 +1233,46 @@ Commentary: |-
     The drums were the first thing I had in my mind that I knew I needed to make a certain way, and the way I made the guitar do 9th intervals was initially an accident that worked out for the best. I'm also pretty happy with this one, I only wish I had better samples or actual guitar instead of the weird twangy and low impact stuff I currently do.
 ---
 Track: Made of Time
+Bandcamp Track ID: 283208864
 Artists:
 - James Roach
 Duration: 2:17
 URLs:
 - https://homestuck.bandcamp.com/track/made-of-time
-- https://youtu.be/MMwFJp_e3BQ
-Cover Artists:
-- Alexia Khodanian
-Cover Art File Extension: png
-Art Tags:
-- Aradia
-- Jack Noir
-- Green Sun
-- 'cw: blood'
+- https://www.youtube.com/watch?v=MMwFJp_e3BQ
+Track Artwork:
+- Artists:
+  - Alexia Khodanian
+  File Extension: png
+  Tags:
+  - Aradia (god tier)
+  - Jack Noir
+  - Green Sun
+  - Time
+  - Time (on outfit)
+  - 'cw: blood'
+- Label: Artist's cut
+  Directory: tumblr
+  File Extension: png
+  Attach Above: true
+  Date: February 11, 2012
+  Source: >-
+    [Tumblr](https://web.archive.org/web/20120510173130/http://alexiadraws.tumblr.com/post/17469516234/full-size-this-morning-i-woke-up-and-said-i-am)
+Commentary: |-
+    <i>Alexia Khodanian:</i> ([Tumblr](https://web.archive.org/web/20120510173130/http://alexiadraws.tumblr.com/post/17469516234/full-size-this-morning-i-woke-up-and-said-i-am), 2/11/2012)
+
+    this morning I woke up and said “I am going to draw something I can be proud of today”. I think I did it.
+
+    [[flash:3297|[S\] Wake]] is one of my favorite pages
 ---
 Track: Nine Lives One Love
+Bandcamp Track ID: 2810561622
 Artists:
 - Dallas Ross Hicks
 Duration: 6:33
 URLs:
 - https://homestuck.bandcamp.com/track/nine-lives-one-love
-- https://youtu.be/woprOPxAOAE
+- https://www.youtube.com/watch?v=woprOPxAOAE
 Cover Artists:
 - Lynnai Hicks
 Art Tags:
@@ -1134,19 +1281,19 @@ Art Tags:
 - Nepeta
 - Karkat
 - Alternia
-- Trolls' Meteor
+- Trolls' meteor
 ---
 Track: Temporal Shenanigans
 Artists:
 - Rachel Rose Mitchell
 Duration: 4:13
 URLs:
-- https://youtu.be/gO2SMV0lY3U
+- https://www.youtube.com/watch?v=gO2SMV0lY3U
 Cover Artists:
 - Astrom
 Cover Art File Extension: png
 Art Tags:
-- Aradia
+- Aradia (god tier)
 - Aradia's Soulbot
 - Aradia (ghost)
 Lyrics: |-
@@ -1183,9 +1330,9 @@ Lyrics: |-
     I see in full clarity what was so muddy before (The time will come when you'll see)
     You see I'm far from empty, I'm back to what I live for (All of your predestiny)
 MIDI Project Files:
-- Title: MIDI by Unknown
-  Files:
-  - 'Temporal Shenanigans - Unknown.mid'
+- Title: MIDI
+  Artists: [Unknown Artist]
+  Files: [Temporal Shenanigans - Unknown.mid]
 Commentary: |-
     <i>Quasar Nebula:</i> (wiki editor, 2/13/2024)
 

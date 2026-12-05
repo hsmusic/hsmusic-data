@@ -16,10 +16,14 @@ Banner Artists:
 - Makin (edits for wiki)
 Banner Dimensions: 1100x216
 Banner File Extension: jpg
+Banner Style: |-
+    --short-banner-alignment: 65%;
 Wallpaper Artists:
 - Scarodactyl
 - Makin (edits for wiki)
-Wallpaper Style: 'opacity: 0.75;'
+Wallpaper Brightness: 0.84
+Wallpaper Style: |-
+    opacity: 0.75;
 Color: '#8f99a3'
 Groups:
 - Cool and New Music Team
@@ -52,9 +56,8 @@ Additional Files:
   Files:
   - Cool_and_New_Volume_3_-_Commentary_Booklet.pdf
 ---
-Section: Main Album
----
 Track: Skaian Spirograph
+Bandcamp Track ID: 2649430326
 Artists:
 - WarxTron
 Cover Artists:
@@ -69,7 +72,7 @@ Art Tags:
 Duration: 02:55
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/skaian-spirograph
-- https://youtu.be/0yZRAWm5Z_k
+- https://www.youtube.com/watch?v=0yZRAWm5Z_k
 Referenced Tracks:
 - Skies of Skaia
 Commentary: |-
@@ -83,6 +86,7 @@ Commentary: |-
     It was fun to draw them all having a good time exploring Skaia (and meeting our dear mayor), this song really gives this adventure vibe i love, ready to kick some ass and all those things heroes do!
 ---
 Track: Aggrieve (Knightcore Mix)
+Bandcamp Track ID: 584515587
 Artists:
 - cookiefonster
 Cover Artists:
@@ -92,7 +96,7 @@ Art Tags:
 Duration: 01:52
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/aggrieve-knightcore-mix
-- https://youtu.be/c2WzjeOgjWQ
+- https://www.youtube.com/watch?v=c2WzjeOgjWQ
 Referenced Tracks:
 - Aggrieve
 Commentary: |-
@@ -105,6 +109,7 @@ Commentary: |-
 Track: Endurance
 Directory: endurance-canmt
 Always Reference By Directory: true
+Bandcamp Track ID: 3484139359
 Artists:
 - Pipko Fanfare
 Cover Artists:
@@ -116,7 +121,7 @@ Art Tags:
 Duration: 03:00
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/endurance
-- https://youtu.be/FMKdJD_x-oQ
+- https://www.youtube.com/watch?v=FMKdJD_x-oQ
 Referenced Tracks:
 - track:endure-canmt
 Commentary: |-
@@ -127,6 +132,7 @@ Commentary: |-
     I really liked the song, and it reminded me of something. There I realized it was a remix,so when dC told me he had nothing particular in mind, I decided to draw a scene on Prospit to make a callback to the original. For some reason, I decided to make an odd, blocky style to illustrate this Prospitian chase. Well, I think it turns out fine.
 ---
 Track: snusrettte
+Bandcamp Track ID: 2922623265
 Artists:
 - cctv
 Cover Artists:
@@ -134,7 +140,7 @@ Cover Artists:
 Duration: 01:32
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/snusrettte
-- https://youtu.be/8Ap3IWggoWo
+- https://www.youtube.com/watch?v=8Ap3IWggoWo
 Referenced Tracks:
 - Sunsetter
 Commentary: |-
@@ -145,6 +151,7 @@ Commentary: |-
     ah, this stupid track art. Some efforts put into this to be fair. Sunsetter with sax, a sunset with a sun-sax. Sounds about right.
 ---
 Track: Rescue the Corrupt
+Bandcamp Track ID: 1395974559
 Artists:
 - ft-rj
 Cover Artists:
@@ -156,7 +163,7 @@ Art Tags:
 Duration: 05:55
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/rescue-the-corrupt
-- https://youtu.be/rG8D1TnGpfI
+- https://www.youtube.com/watch?v=rG8D1TnGpfI
 Referenced Tracks:
 - RollerCoaster Tycoon Theme
 - Sburban Jungle
@@ -171,6 +178,7 @@ Commentary: |-
     10 minutes adope photosphop
 ---
 Track: Stuck in a Rut
+Bandcamp Track ID: 2583956964
 Artists:
 - WHATISLOSTINTHEMINES
 Cover Artists:
@@ -183,12 +191,13 @@ Art Tags:
 Duration: 02:33
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/stuck-in-a-rut
-- https://youtu.be/iftry1P0ahE
+- https://www.youtube.com/watch?v=iftry1P0ahE
 Commentary: |-
     <i>WHATISLOSTINTHEMINES:</i> (Composer)
     This was made after a long period of music block, in case you can't tell from the title.
 ---
 Track: Twilight Rhythm
+Bandcamp Track ID: 156753112
 Artists:
 - artist:kobacat
 Cover Artists:
@@ -196,12 +205,13 @@ Cover Artists:
 Art Tags:
 - Jhon
 - John
+- Hanyuu
 Duration: 03:12
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/twilight-rhythm
-- https://youtu.be/WzYOQUAcjcM
+- https://www.youtube.com/watch?v=WzYOQUAcjcM
 Referenced Tracks:
-- track:you-dai
+- track:you-higurashi-when-they-cry
 Commentary: |-
     <i>artist:kobacat:</i> (Composer)
     i've been wanting to make an original composition for a team album for a while and since it's the final album, i figured there's probably no better time than doing it now since it's the final main album
@@ -211,6 +221,7 @@ Commentary: |-
     this might not be the best song i've made for the team for people, but i'm pretty proud of it, and for a song that's in the final album, i think it's fitting for the mood of it, kinda slow and melancholy
 ---
 Track: Cobalt Waltz
+Bandcamp Track ID: 3637192548
 Artists:
 - VoidNull
 Cover Artists:
@@ -221,7 +232,7 @@ Art Tags:
 Duration: 02:47
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/cobalt-waltz
-- https://youtu.be/wAA8QDwztec
+- https://www.youtube.com/watch?v=wAA8QDwztec
 Referenced Tracks:
 - Cobalt Thief
 - Terezi's Theme
@@ -233,6 +244,7 @@ Commentary: |-
     I told VoidNull that I was no artist, then I asked what they had in mind for the song. They answered. I died inside. Let's just say this is my best attempt <3
 ---
 Track: Moshi Travels to the Future
+Bandcamp Track ID: 3255138504
 Artists:
 - bobthetacocat
 Cover Artists:
@@ -242,7 +254,7 @@ Art Tags:
 Duration: 02:29
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/moshi-travels-to-the-future
-- https://youtu.be/WBkC038wSio
+- https://www.youtube.com/watch?v=WBkC038wSio
 Referenced Tracks:
 - Moshi Moshi?
 Commentary: |-
@@ -259,6 +271,7 @@ Commentary: |-
     Even if I wanted to divorce myself from Homestuck and say that I absolutely hate it and never want to touch it again, not that I really believe that, I couldn't. Isn't that kinda funny? I think it is. I bemoan that Homestuck influenced my brain to such a degree, but I don't really mean it.
 ---
 Track: Diminuendo for Six Voices
+Bandcamp Track ID: 2614426406
 Artists:
 - flagellumVagueness
 Cover Artists:
@@ -272,7 +285,7 @@ Art Tags:
 Duration: 02:51
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/diminuendo-for-six-voices
-- https://youtu.be/0WR5-Wi6tHw
+- https://www.youtube.com/watch?v=0WR5-Wi6tHw
 Referenced Tracks:
 - Tick
 - Tock
@@ -287,29 +300,32 @@ Commentary: |-
     Ok so I wanted to have art for my track, but I can't draw, so here's the mockup I made to see if someone else would take up the idea. Hopefully this gives you a good enough idea of what I wanted it to look like that the actual picture appears in your head.
 ---
 Track: 'Rose: Enhance'
+Bandcamp Track ID: 4240746239
 Artists:
 - Pipko Fanfare
 Duration: 02:20
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/rose-enhance
-- https://youtu.be/c06SrS_I-KE
+- https://www.youtube.com/watch?v=c06SrS_I-KE
 Commentary: |-
     <i>Pipko Fanfare:</i> (Composer)
     It's hard to believe I've been with this team since vol 1 and here on our final album is only my second truly original song contribution! ([[track:endure-canmt]] was the first.) While Endure was a pretty typical toby-foxish-action-song, I think this one is a bit more sophisticated. Compositionally it's VERY simple - most of it doesn't even have a real melody! - but the effects work is some of my best to date. There are so many more interesting ways to represent The Corruption and how it seems to distort things we are familiar with than just intentionally using amateurish off-time melodies. Distortion, bitcrushing, reverse, stutter - used in a certain way, these kinds of things can be like the jpeg artifacts of audio in my opinion.
 ---
 Track: I Will Never Forget
+Bandcamp Track ID: 2038852804
 Artists:
 - TirantBacon
 - Hadron
 Duration: 02:13
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/i-will-never-forget
-- https://youtu.be/_nnn5YC6hoY
+- https://www.youtube.com/watch?v=_nnn5YC6hoY
 Commentary: |-
     <i>TirantBacon:</i> (Composer)
     A message from the heart in song form. Without this team I never would have had the same experiences contributing as a fan to community projects. The original melody was something I came up with in about 10 minutes or so LOL. I was originally going to work on this with WarxTron but due to technical issues that couldn't come to fruition. My friend Hadron helped me extend it past the one minute mark and added some more instruments. Really goes all out on this one. Thanks Hadron!
 ---
 Track: Starslammer
+Bandcamp Track ID: 2093527952
 Artists:
 - Ray Mike
 Cover Artists:
@@ -319,7 +335,7 @@ Art Tags:
 Duration: 01:14
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/starslammer
-- https://youtu.be/5inxme-KELs
+- https://www.youtube.com/watch?v=5inxme-KELs
 Commentary: |-
     <i>Ray Mike:</i> (Composer)
     My last contribution for CANMT, just a sega genesis-esque hope vibe song. The history is nothing special actually xd, had this melody in mind while I was walking around and then I run to my house to transcribe it lol. But I think it's a good song for the final album, and it fits well since it has that feeling of "congratulations" and "end" vibe. Sssssoo i'm gonna get a bit cheesy, but I just want to tell you guys thank you for that time in CANMT, thanks to this team I've known so talented artist, and my beginnings as musician will be forever here. So yeah, it was a great time!
@@ -328,12 +344,13 @@ Commentary: |-
     I accidentally downloaded this song a year ago and had no idea where it came from. Eventually I found out it was from the team server, and by then I'd fallen in love with it. When I decided I should probably make a final contribution to a team that has been so vital to my growth and rise as an artist, I was thrilled to see that this space hadn't been filled by an artist yet. I needed to draw something that said "goodbye". Goodbye, Cool and New Music Team. I look forward to whatever we become when this is over. Thank you.
 ---
 Track: Hometime
+Bandcamp Track ID: 1824540683
 Artists:
 - Isabella James
 Duration: 00:50
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/hometime
-- https://youtu.be/B2KLZE9RUAI
+- https://www.youtube.com/watch?v=B2KLZE9RUAI
 Referenced Tracks:
 - Showtime (Piano Refrain)
 Commentary: |-
@@ -350,6 +367,7 @@ Lyrics: |-
     Aaaaaaaaaaah
 ---
 Track: Back in Oak Ridge
+Bandcamp Track ID: 1829397646
 Artists:
 - Cecily Renns
 Cover Artists:
@@ -360,7 +378,7 @@ Art Tags:
 Duration: 08:08
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/back-in-oak-ridge
-- https://youtu.be/XxXVt-XYiiI
+- https://www.youtube.com/watch?v=XxXVt-XYiiI
 Referenced Tracks:
 - Beach Life-in-Death
 - I'm 20 years old and I've already wasted my entire life (Anxie's Theme)
@@ -475,17 +493,18 @@ Commentary: |-
 ---
 Track: Sunset
 Directory: sunset-cool-and-new-volume-3
+Bandcamp Track ID: 921961077
 Cover Art File Extension: jpg
 Artists:
 - Wheals
 Cover Artists:
-- Jonah "Sanctferum" Paley
+- Sanctferum
 Art Tags:
 - Dabe
 Duration: 02:36
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/sunset-2
-- https://youtu.be/omErwY59I8M
+- https://www.youtube.com/watch?v=omErwY59I8M
 Referenced Tracks:
 - Sunsetter
 Commentary: |-
@@ -494,16 +513,17 @@ Commentary: |-
     Ultimately, while I never went on to focus on music as a career or even a steady hobby, some of my best times were making music and I wanted to write something for the send-off to CANMT. Sunsetter, both for the name and the feeling it's evoked in me ever since hearing the lyrics, felt like a perfect choice.
     Starting out, I made a quiet, relaxed track, where I tried to capture a little of the nostalgia I was feeling. Until then I hadn't realized how long it had been since I had made anything, but in the end the style is pretty similar to stuff I'd made before. So I hope you enjoy my little contribution to the final album, Suset [sic]
 
-    <i>Jonah "Sanctferum" Paley|[[artist:jonah-sanctferum-paley|Sanctferum]]:</i> (Artist)
+    <i>Sanctferum:</i> (Artist)
     I made this for a non-existant cool and new version of [[track:pendulum]] from ColoUrs and Mayhem Universe B, that would have been called "pantaloon". But the actual track doesn't exist and never will. I wanted it on an album regardless so I decided that it would make decent track art for Sunset. Y'know, the sun has set on dabe's life and now he is dead, that kind of thing. The Cool and New Music Team is also dead so it sort of fits, right? ...Right? (Right.)
 ---
 Track: lecuid SMASH
+Bandcamp Track ID: 636234578
 Artists:
 - WHATISLOSTINTHEMINES
 Duration: 03:20
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/lecuid-smash
-- https://youtu.be/nKtJu3dDkDs
+- https://www.youtube.com/watch?v=nKtJu3dDkDs
 Referenced Tracks:
 - Liquid Negrocity
 Commentary: |-
@@ -511,6 +531,7 @@ Commentary: |-
     This was originally an experiment to create a full song using only midi instrumentation, and without any additional effects. Didn't come out as badly as I expected it to!
 ---
 Track: Rex Hubertus Magnus
+Bandcamp Track ID: 321076614
 Artists:
 - MrCheeze
 Cover Artists:
@@ -520,7 +541,7 @@ Art Tags:
 Duration: 03:01
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/rex-hubertus-magnus
-- https://youtu.be/xspzg_tTJME
+- https://www.youtube.com/watch?v=xspzg_tTJME
 Referenced Tracks:
 - Rex Mille Geromius
 Commentary: |-
@@ -577,12 +598,13 @@ Commentary: |-
     [Music plays. CLIP and VQGAN exit]
 ---
 Track: 'Learn With Caliborn (Typing Adventure) 3: Consonant Conquest'
+Bandcamp Track ID: 2488683272
 Artists:
 - Interrobang
 Duration: 04:22
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/learn-with-caliborn-typing-adventure-3-consonant-conquest
-- https://youtu.be/PBnJ9EHj9uw
+- https://www.youtube.com/watch?v=PBnJ9EHj9uw
 Referenced Tracks:
 - Constant Conquest
 Commentary: |-
@@ -590,6 +612,7 @@ Commentary: |-
     Going by title, this is the final installment in a trilogy of tracks - koba's "Learn with Caliborn - Typing Adventure" off of Cool and New Volume 2, and my own "Enter with Caliborn - Destruction Adventure" from Cool and New Homestuck Volume 2. For those unfamiliar, these tracks were at least in part based off of the "Boss Battle" theme from a Pokemon-themed typing game. However, that theme appears nowhere in this track. Why, then, should I call it what I'm calling it? Simple - I couldn't think of anything better, and Sanctferum threw had the idea for the current title. Lets switch gears to the track itself. I'm a big fan of Bowman's "Constant Conquest" from the Cherubim album, and doing a remix of it was something that was rolling around in my head for a while. The first half is an almost ambient remix of the original, employing some techniques I'd wanted to experiment with for a while as well. Each instrument in the percussion section is on a loop of a different length, resulting in an ever-changing "beat" under the track's melody. The second and final section is maybe a bit more straightforward, and I think I did an okay job spiritually replicating the incredible drop present in Bowman's original. Anyway, I'm glad the song turned out the way it did, and to me, its a good way to go out in terms of Homestuck Fanmusic.
 ---
 Track: Broken World
+Bandcamp Track ID: 2555931623
 Artists:
 - Kusoro
 Cover Artists:
@@ -601,23 +624,25 @@ Art Tags:
 Duration: 02:36
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/broken-world
-- https://youtu.be/U4nyPQwQSKQ
+- https://www.youtube.com/watch?v=U4nyPQwQSKQ
 Commentary: |-
     <i>J. Serket:</i> (Artist)
     When I listened to "Broken world" for the first time, out of context, I immediately thought of a glitching land, I then had the idea of an image of skaia ravaged by graphic bugs. so I create the image by assembling and modifying items retrieved from a public homestuck resource folder.
 ---
 Track: Battle with an Enhanced Imp(rov)
+Bandcamp Track ID: 2943047279
 Artists:
 - cctv
 Duration: 03:47
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/battle-with-an-enhanced-imp-rov
-- https://youtu.be/24cPhnQWlKg
+- https://www.youtube.com/watch?v=24cPhnQWlKg
 Commentary: |-
     <i>cctv:</i> (Composer)
     Your run-of-the-mill improv. Recorded this a while ago and intended to flesh it out somewhat later in a daw but ran out of time. Compositionally-wise, as it is currently, it ain't that impressive, and not too dissimilar to other things I've recorded. Intended to be a somewhat silly song, but the concept seemed solid.
 ---
 Track: the baby is 3
+Bandcamp Track ID: 2211633862
 Artists:
 - Ray Mike
 Cover Artists:
@@ -625,7 +650,7 @@ Cover Artists:
 Duration: 01:22
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/the-baby-is-3
-- https://youtu.be/PEvdqMjmswo
+- https://www.youtube.com/watch?v=PEvdqMjmswo
 Referenced Tracks:
 - A Baby Legend - The Baby is 2
 Commentary: |-
@@ -641,13 +666,14 @@ Commentary: |-
     In the album stream, this commentary unfortunately wasn't accurate.
 ---
 Track: Verve
+Bandcamp Track ID: 1373701119
 Artists:
 - Ray Mike
 - cctv
 Duration: 01:23
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/verve
-- https://youtu.be/T-cBccrJ5t0
+- https://www.youtube.com/watch?v=T-cBccrJ5t0
 Referenced Tracks:
 - wwg2 ver. 2 (Piano Improv)
 Commentary: |-
@@ -655,12 +681,13 @@ Commentary: |-
     Not going to lie, most of this was rad's work. I've always liked his style of music and about a year ago I contacted him and asked if he was willing to collab with me on something. He accepted and transformed the 20 second very basic 2 instrument starter into this masterpiece.
 ---
 Track: Davesprite Chiptune
+Bandcamp Track ID: 2148045326
 Artists:
 - salex_r3kt
 Duration: 03:54
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/davesprite-chiptune
-- https://youtu.be/uP0XvPxbNCQ
+- https://www.youtube.com/watch?v=uP0XvPxbNCQ
 Referenced Tracks:
 - Davesprite
 Commentary: |-
@@ -668,6 +695,7 @@ Commentary: |-
     actually made it back 2019, but never really released it because i didn't work on it that much, and finished it after two years basically. I always wanted to remix/cover Davesprite's theme, by Toby Fox, and there was a moment in my life when i forgot how to master, so I was working with chiptunes. didn't really remember how to master properly, but at least learned more about chiptunes haha
 ---
 Track: Crystal Finale
+Bandcamp Track ID: 2319526395
 Artists:
 - Noisemaker
 Cover Artists:
@@ -678,7 +706,7 @@ Art Tags:
 Duration: 03:15
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/crystal-finale
-- https://youtu.be/Bkp-Y6yf6t4
+- https://www.youtube.com/watch?v=Bkp-Y6yf6t4
 Referenced Tracks:
 - Crystalanthemums
 - track:MeGaLoVania
@@ -693,12 +721,13 @@ Commentary: |-
     Just to be clear, Makin's track art was originally intended for [[track:aggrieve-knightcore-mix]]. It ended up being used for this track instead.
 ---
 Track: While it Lasted
+Bandcamp Track ID: 4019951107
 Artists:
 - Ragzilla
 Duration: 05:27
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/while-it-lasted
-- https://youtu.be/wUGGnEAVt4I
+- https://www.youtube.com/watch?v=wUGGnEAVt4I
 Referenced Tracks:
 - Is this a chord progression?
 - RollerCoaster Tycoon Theme
@@ -730,12 +759,13 @@ Commentary: |-
     Part 2/2. While it lasted is a song I spent a long time getting just right. Wow there are a lot of versions of this song haha. I wanted to capture nostalgia and the feeling of freedom. the first part of the song is a slower, more sad nostalgic feeling. Its meant to capture a feeling of "man, I'm gonna miss doing this. I'm going to miss listening to these." The beginning has some RCT samples, which makes me smile and be sad at the same time. The RCT joke is one of my favorites from CANWC, and is the reason I got hooked on it in the first place. The RCT crowd sample is meant to represent all the people who have read and listened to CANMT/CANWC over the years, ready for one last sendoff. The tempo of the song picks up, and the chords get happier. A drum kicks in that makes the listener think "Hey, it'll all be okay." Then, each following verse between drops has multiple refrences to other iconic music from CANWC. This is meant to represent the listener going back and remember the good times they had laughing, and listening to the music from this project. It all comes together in a dancy, happy, but nostalgic tone. The very last section of the song has the "listener" rewind the CANWC tape, turn off the lights and shut the door on the whole project, to come back to, and listen and laugh again another day.
 ---
 Track: Final Phantasm
+Bandcamp Track ID: 1979924592
 Artists:
 - Pipko Fanfare
 Duration: 03:56
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/final-phantasm
-- https://youtu.be/QMZbkM9hk4E
+- https://www.youtube.com/watch?v=QMZbkM9hk4E
 Referenced Tracks:
 - Penumbra Phantasm
 - Moshi Moshi?
@@ -750,12 +780,13 @@ Commentary: |-
 Track: Epilogue
 Directory: epilogue-canmt
 Always Reference By Directory: true
+Bandcamp Track ID: 368257310
 Artists:
 - Cecily Renns
 Duration: 04:58
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/epilogue
-- https://youtu.be/z-U3doEX0MQ
+- https://www.youtube.com/watch?v=z-U3doEX0MQ
 Referenced Tracks:
 - Cascante
 - Homestuck Anthem
@@ -775,10 +806,11 @@ Lyrics: |-
     Isn't it strange the way you make your friends cry?
     I'm starting to think I'm probably right.
 ---
-Section: Bonus Tracks
+Aside Section: Bonus tracks
 ---
 Track: --BONUS TRACKS--
 Directory: bonus-tracks-cool-and-new-volume-3
+Bandcamp Track ID: 603724709
 Artists:
 - MrCheeze
 Cover Artists:
@@ -791,7 +823,7 @@ Referenced Artworks:
 Duration: 00:18
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/bonus-tracks
-- https://youtu.be/LMjqlRvwKss
+- https://www.youtube.com/watch?v=LMjqlRvwKss
 Referenced Tracks:
 - Sburban Jungle (Brief Mix)
 Sampled Tracks:
@@ -802,17 +834,19 @@ Commentary: |-
     From concentrate - Add 2-4 cups water and stir.
 ---
 Track: Adrenaline (Piano Improv)
+Bandcamp Track ID: 786576972
 Artists:
 - cctv
 Duration: 04:11
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/adrenaline-piano-improv
-- https://youtu.be/_nsfxLOgraY
+- https://www.youtube.com/watch?v=_nsfxLOgraY
 Commentary: |-
     <i>cctv:</i> (Composer)
     Same story as for [[track:assess-piano-improv]], I wish I could say more but that's really it
 ---
 Track: Doctr (feat.)
+Bandcamp Track ID: 2886201669
 Artists:
 - Ragzilla
 Cover Artists:
@@ -820,7 +854,7 @@ Cover Artists:
 Duration: 00:54
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/doctr-feat
-- https://youtu.be/IffZIAeAWSc
+- https://www.youtube.com/watch?v=IffZIAeAWSc
 Referenced Tracks:
 - Doctor
 Commentary: |-
@@ -831,23 +865,25 @@ Commentary: |-
     Its a dumb rendition of ragzilla and myself parodying the Homestuck Vol. 1 art.
 ---
 Track: Assess (Piano Improv)
+Bandcamp Track ID: 305576224
 Artists:
 - cctv
 Duration: 04:29
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/assess-piano-improv
-- https://youtu.be/Vb3UOeW0QhE
+- https://www.youtube.com/watch?v=Vb3UOeW0QhE
 Commentary: |-
     <i>cctv:</i> (Composer)
     Another rough draft (I make a lot of these). Had an idea, and a relatively cool ostinato, so decided to record. Didn't really have a plan for this song to really be for a particular moment in the comic, but I figured it might be used somewhere.
 ---
 Track: It Was Nice
+Bandcamp Track ID: 1945941528
 Artists:
 - Ragzilla
 Duration: 00:56
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/it-was-nice
-- https://youtu.be/_x1uHMn4g24
+- https://www.youtube.com/watch?v=_x1uHMn4g24
 Referenced Tracks:
 - Conclude
 - Can't Help Falling In Love
@@ -872,33 +908,36 @@ Commentary: |-
     Part 1/2. It was nice is a mix of the homestuck music and a bojack horseman sample. I adore the themes of this one. I handpicked the quotes to perfectly describe the feeling I felt writing the last songs I would for this project. The first quote details the feeling of "its okay for things to come to an end." It's a feeling we shouldn't be afraid of. The second quote is my favorite example of how even if this music is stupid, it can mean a lot to someone, even in the dumbest ways. Maybe the songwiters didn't put that much thought into the jokes, or the feeling that came with them, but a listener can get an entire new experience out of it. and even if things are coming to an end, hey, it was nice while it lasted, right?
 ---
 Track: wwg2 ver. 2 (Piano Improv)
+Bandcamp Track ID: 2077940868
 Artists:
 - cctv
 Duration: 02:18
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/wwg2-ver-2-piano-improv
-- https://youtu.be/9cqpOykLjjI
+- https://www.youtube.com/watch?v=9cqpOykLjjI
 Commentary: |-
     <i>cctv:</i> (Composer)
     Had this idea on the back burner for a long time, never got round to doing it. An early version appears on the album Leak 08-7 (Late Ones), and a later remixed version was used as the basis for [[track:verve]]
 ---
 Track: RCT 2 theme reimagined as a JRPG boss battle except its not finished
+Bandcamp Track ID: 1462700432
 Artists:
 - Interrobang
 Duration: 02:33
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/rct-2-theme-reimagined-as-a-jrpg-boss-battle-except-its-not-finished
-- https://youtu.be/IzNwDPG_C9g
+- https://www.youtube.com/watch?v=IzNwDPG_C9g
 Referenced Tracks:
 - RollerCoaster Tycoon 2 Theme
 ---
 Track: Legends (Piano Improv)
+Bandcamp Track ID: 2418612329
 Artists:
 - cctv
 Duration: 04:28
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/legends-piano-improv
-- https://youtu.be/4UeEGUgKmnA
+- https://www.youtube.com/watch?v=4UeEGUgKmnA
 Referenced Tracks:
 - Crystalanthemums
 - Rex Duodecim Angelus
@@ -907,6 +946,7 @@ Commentary: |-
     Had major plans for this song but again ran out of time. Maybe one day I might come back to this, has a better foundation than the battle song. Intended for heroic/nostalgic moments in the comic, would also have added maybe hecka motifs in there too
 ---
 Track: Don't Enter the Jungle
+Bandcamp Track ID: 2292704710
 Artists:
 - tempest2k
 Cover Artists:
@@ -916,7 +956,7 @@ Art Tags:
 Duration: 02:09
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/dont-enter-the-jungle
-- https://youtu.be/YGEZpfD2dQQ
+- https://www.youtube.com/watch?v=YGEZpfD2dQQ
 Referenced Tracks:
 - Don't
 - Sburban Jungle
@@ -928,12 +968,13 @@ Commentary: |-
     Fun fact: did you know that years ago the roleplaying website teased something called Skaia.io? Little is known about it, but it was planned to be an immersive tabletop roleplaying experience for Homestuck and SBURB itself. Some beta testers were let in, but to my knowledge rarely any of them are active in the community anymore or have divulged what the experience was like. It was cancelled because of its scope. I can't cite a source here because I got this information directly from the main developer on the project in the now-deleted MSPARP Discord server. (Different from the MXRP Discord server.)
 ---
 Track: You Don't Remember Me (Piano Improv)
+Bandcamp Track ID: 3584518503
 Artists:
 - cctv
 Duration: 03:40
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/you-dont-remember-me-piano-improv
-- https://youtu.be/4TuzH4OANgw
+- https://www.youtube.com/watch?v=4TuzH4OANgw
 Referenced Tracks:
 - Do You Remem8er Me
 Commentary: |-
@@ -941,6 +982,7 @@ Commentary: |-
     Another rough draft of something that never turned out to be. Intended for the moment when rose realises that she's enhanced, not everything else corrupted.
 ---
 Track: Trailer (Five Years)
+Bandcamp Track ID: 127283280
 Artists:
 - Interrobang
 Contributors:
@@ -948,7 +990,7 @@ Contributors:
 Duration: 02:27
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/trailer-five-years
-- https://youtu.be/LXbJ4aPkbIE
+- https://www.youtube.com/watch?v=LXbJ4aPkbIE
 Referenced Tracks:
 - Five Years
 Lyrics: |-
@@ -958,12 +1000,13 @@ Lyrics: |-
     We've got five years, that's all we've got
 ---
 Track: Motif Mixture (Piano Improv)
+Bandcamp Track ID: 1553259368
 Artists:
 - cctv
 Duration: 05:17
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/motif-mixture-piano-improv
-- https://youtu.be/riLvroRYQgM
+- https://www.youtube.com/watch?v=riLvroRYQgM
 Referenced Tracks:
 - Merry-Go-Round of Life
 - Crystalanthemums

@@ -1,7 +1,7 @@
 Album: CYBER CITY SOUND PAK
 Artists:
 - Cristata
-- hywell
+- Cristata (as hywell)
 Date: August 4, 2023
 Date Added: August 18, 2023
 URLs:
@@ -15,7 +15,10 @@ Groups:
 Cover Art File Extension: png
 Banner File Extension: png
 Banner Dimensions: 1100x180
-Wallpaper Style: 'opacity: 0.8;'
+Banner Style: |-
+    --short-banner-alignment: 10%;
+Wallpaper Style: |-
+    opacity: 0.8;
 Banner Artists:
 - Cristata
 - Niklink (edits for wiki)
@@ -33,7 +36,7 @@ Commentary: |-
 
     CYBER CITY SOUND PAK! TELL YOUR \[[friends and family sale going on now!]]
 
-    BUY NOW >>\[[hyperlink blocked]]<<
+    BUY NOW >>\[[hyperlink blocked]]\<<
 
     \[[hyperlink blocked]]
 
@@ -52,9 +55,8 @@ Additional Files:
   Files:
   - CCSP-MSPFA-BANNER.gif
 ---
-Section: Main album
----
 Track: ARE YOU LOST II
+Bandcamp Track ID: 908961659
 Duration: 4:20
 URLs:
 - https://cristata.bandcamp.com/track/are-you-lost-ii
@@ -70,6 +72,7 @@ Commentary: |-
     Merry Christmas
 ---
 Track: WELCOME TO THE CITY (Snow Squall Warning) 
+Bandcamp Track ID: 2156731534
 Duration: 4:33
 URLs:
 - https://cristata.bandcamp.com/track/welcome-to-the-city-snow-squall-warning
@@ -87,6 +90,7 @@ Commentary: |-
     spaghetti tonight
 ---
 Track: SMART RACE (Cristata Vs Hywell Mix)
+Bandcamp Track ID: 3001983214
 Duration: 5:14
 URLs:
 - https://cristata.bandcamp.com/track/smart-race-cristata-vs-hywell-mix
@@ -97,6 +101,7 @@ Referenced Tracks:
 - Snowy
 ---
 Track: ATTACK OF THE KILLER QUEEN (CORE Mix)
+Bandcamp Track ID: 790317873
 Duration: 6:03
 URLs:
 - https://cristata.bandcamp.com/track/attack-of-the-killer-queen-core-mix
@@ -113,6 +118,7 @@ Commentary: |-
     <p style="font-family:'MS Sans Serif', 'Tahoma', sans-serif"><b>CLAIM YOUR FREE GAMECLAM 3 NOW !!!!!</b>
 ---
 Track: BIG SHOT (1997 Remix)
+Bandcamp Track ID: 2474393339
 Duration: 7:32
 URLs:
 - https://cristata.bandcamp.com/track/big-shot-1997-remix
@@ -144,11 +150,12 @@ Directory: interlude-elsewhere-in-another-time-and-space-it-pours-ft-cozmia
 Additional Names:
 - Name: Interlude - Elsewhere, in Another Time and Space, it Pours (ft Cozmia)
   Annotation: normalized
+Bandcamp Track ID: 3186273358
 Duration: 4:02
 Artists:
 - Cristata
-- hywell
-- Cozmia
+- Cristata (as hywell)
+- Cristata (as Cozmia, featuring)
 URLs:
 - https://cristata.bandcamp.com/track/elsewhere-in-another-time-and-space-it-pours-ft-cozmia
 - https://www.youtube.com/watch?v=5UGFDfU0lvM
@@ -157,6 +164,7 @@ Referenced Tracks:
 - Penumbra Phantasm
 ---
 Track: WORLD REVOLVING (1997 Edit)
+Bandcamp Track ID: 2029706232
 Duration: 4:27
 URLs:
 - https://cristata.bandcamp.com/track/world-revolving-1997-edit
@@ -182,6 +190,7 @@ Lyrics: |-
     (BYE BYE!)
 ---
 Track: SCARLET FOREST (Lotus Mix)
+Bandcamp Track ID: 1712348357
 Duration: 7:35
 URLs:
 - https://cristata.bandcamp.com/track/scarlet-forest-lotus-mix
@@ -196,6 +205,7 @@ Commentary: |-
     <big><b>[redacted]</b></big>
 ---
 Track: FIELD OF HOPES AND DREAMS (Flare Mix)
+Bandcamp Track ID: 2365650685
 Duration: 10:25
 URLs:
 - https://cristata.bandcamp.com/track/field-of-hopes-and-dreams-flare-mix
@@ -210,13 +220,14 @@ Sampled Tracks:
 Track: BEFORE THE STORY
 Suffix Directory: true
 Always Reference By Directory: true
+Bandcamp Track ID: 3726403284
 Duration: 7:48
 URLs:
 - https://cristata.bandcamp.com/track/before-the-story
 Referenced Tracks:
 - track:before-the-story
 ---
-Section: Bonus track
+Aside Section: Bonus track
 ---
 Track: DISCONTECTED, UNREACHABLE
 Duration: 6:08

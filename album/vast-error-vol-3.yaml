@@ -1,4 +1,5 @@
 Album: Vast Error Vol. 3
+Directory Suffix: vast-error
 Date: December 18, 2017
 Date Added: October 25, 2023
 URLs:
@@ -8,106 +9,171 @@ Cover Artists:
 - Joyfulldreams
 Cover Art File Extension: png
 Track Art File Extension: png
+Art Tags:
+- Jentha (Vast Error)
+- Sova (Vast Error)
+- Serpaz (Vast Error)
+- Calder (Vast Error)
+- Occeus (Vast Error)
+- Ellsee (Vast Error)
 Color: '#DE6F0A'
 Groups:
 - Deconreconstruction
 - Fandom
 ---
 Track: Sunrise
-Directory: sunrise-vast-error
+Suffix Directory: true
 Artists:
 - Kal-la-kal-la
 Duration: 03:18
 URLs:
 - https://vasterror.bandcamp.com/track/sunrise-2
+- https://www.youtube.com/watch?v=JJTTPHC_Mk4
+- https://soundcloud.com/kal-la-kal-la/sunrise
 ---
 Track: Vast Error
 Artists:
 - dbnet18
 Cover Artists:
 - Joyfulldreams
+Art Tags:
+- Arcjec (Vast Error)
+- Taz (Vast Error)
+- Laivan (Vast Error)
+- Ellsee (Vast Error)
+- Murrit (Vast Error)
+- Jentha (Vast Error)
+- Dismas (Vast Error)
+- Calder (Vast Error)
+- Serpaz (Vast Error)
+- Albion (Vast Error)
+- Sova (Vast Error)
+- Occeus (Vast Error)
 Duration: 04:08
 URLs:
 - https://vasterror.bandcamp.com/track/vast-error-2
+- https://www.youtube.com/watch?v=AljxRuDv2H8
 ---
 Track: Six By Six
 Artists:
-- Nicholas Nakano
+- Viridian
 Cover Artists:
-- groeuf
+- griffinwayne
+Art Tags:
+- Arcjec (Vast Error)
+- Taz (Vast Error)
+- Laivan (Vast Error)
+- Ellsee (Vast Error)
+- Murrit (Vast Error)
+- Jentha (Vast Error)
+- Dismas (Vast Error)
+- Calder (Vast Error)
+- Serpaz (Vast Error)
+- Albion (Vast Error)
+- Sova (Vast Error)
+- Occeus (Vast Error)
 Referenced Tracks:
 - Curtain Call
 Duration: 02:48
 URLs:
 - https://vasterror.bandcamp.com/track/six-by-six-2
+- https://www.youtube.com/watch?v=A9K8JMWva78
+- https://soundcloud.com/viridian01/six-by-six
 ---
 Track: Blood Right
 Artists:
 - psithurist
 Cover Artists:
 - pavizi
+Art Tags:
+- Ellsee (Vast Error)
 Duration: 03:35
 Referenced Tracks:
 - The Sweet Science
 URLs:
 - https://vasterror.bandcamp.com/track/blood-right-2
+- https://www.youtube.com/watch?v=Tu5C0ZjnBW0
 ---
 Track: Cosmic Significance
 Artists:
 - Circlejourney
-Cover Artists:
-- Unknown Artist
+Track Artwork:  # unique to this release
+  Artists:
+  - Vast Error
+  Tags:
+  - Incipisphere (Vast Error)
+  - Derse (Vast Error)
+  - Repiton (Vast Error)
+  - Prospit (Vast Error)
 Duration: 03:53
 URLs:
 - https://vasterror.bandcamp.com/track/cosmic-significance-2
+- https://www.youtube.com/watch?v=vIwjo9De9uY
+- https://soundcloud.com/circlejourney/cosmic-significance
 ---
 Track: Oversaturated
-Directory: oversaturated-vast-error
+Suffix Directory: true
 Always Reference By Directory: true
 Artists:
 - pragmaticNihilist
 Cover Artists:
 - razzberrysheep
+Art Tags:
+- Calder (Vast Error)
 Duration: 04:27
 URLs:
 - https://vasterror.bandcamp.com/track/oversaturated-2
+- https://www.youtube.com/watch?v=t1Q3e_WK4zU
 ---
 Track: Alone In The Rain
 Artists:
 - pragmaticNihilist
 Cover Artists:
 - tamyarts
+Art Tags:
+- Sova (Vast Error)
+- Albion (Vast Error)
 Duration: 03:53
 URLs:
 - https://vasterror.bandcamp.com/track/alone-in-the-rain-2
+- https://www.youtube.com/watch?v=WzubecPr_u0
 ---
 Track: Poetic
-Directory: poetic-vast-error
+Suffix Directory: true
 Always Reference By Directory: true
 Artists:
 - Wheals
 Cover Artists:
-- groeuf
+- griffinwayne
+Art Tags:
+- Sova (Vast Error)
 Duration: 02:07
 URLs:
 - https://vasterror.bandcamp.com/track/poetic-2
+- https://www.youtube.com/watch?v=T7I3AEkaj0w
 ---
 Track: Zehanpuryu
 Artists:
 - dbnet18
 Cover Artists:
 - Chumi
+Art Tags:
+- Arcjec (Vast Error)
+- Zehanpuryu (Vast Error)
 Referenced Tracks:
 - A New World
 Duration: 02:25
 URLs:
 - https://vasterror.bandcamp.com/track/zehanpuryu-2
+- https://www.youtube.com/watch?v=XK_5j3ENMig
 ---
 Track: Something Worth Doing
 Artists:
 - Ian Kraemer
 Cover Artists:
 - SilentNeptune
+Art Tags:
+- Taz (Vast Error)
 Duration: 02:25
 URLs:
 - https://archive.org/details/VastError_Volume3/10+Something+Worth+Doing.mp3
@@ -117,19 +183,35 @@ Artists:
 - SplitSuns
 Cover Artists:
 - Calicorn
+Art Tags:
+- White Noise (Vast Error)
+- The Static (Vast Error)
 # Sampled Tracks:
 # - SFX from FEZ
 Duration: 03:20
 URLs:
 - https://vasterror.bandcamp.com/track/commercial-break-2
+- https://www.youtube.com/watch?v=Ky2eb6IU6FY
+- https://soundcloud.com/splitsuns/commercial-break
+Commentary: |-
+    <i>SplitSuns:</i> ([SoundCloud description](https://soundcloud.com/splitsuns/commercial-break), 12/19/2017)
+
+    This is my track for the Vast Error Music Team's third album. If you haven't read Vast Error yet, it's a webcomic stylized like Homestuck but with some major differences in worldbuilding that really set it apart from your traditional fan-comic fare. I'm very lucky to have been given the opportunity to make a track for this project! Expect more Vast Error-related content from me in the future...
+
+    Fun fact: I sampled one of the endings to FEZ at the end of the track to help bring home the effect of the instruments decaying into static. I think it turned out well. Hopefully I can do content more directly related to FEZ soon...
 ---
-Track: 'Beyond the Wall (Intermission)'
-Directory: beyond-the-wall
+Track: 'INTERMISSION: Beyond The Wall'
+Additional Names:
+- Name: >-
+    Beyond the Wall (Intermission)
+  Annotation: >-
+    album download
 Artists:
 - Rnd
 Duration: 03:13
 URLs:
 - https://vasterror.bandcamp.com/track/intermission-beyond-the-wall-2
+- https://www.youtube.com/watch?v=d5OA5rErTrY
 ---
 Track: Third Eye
 Artists:
@@ -137,59 +219,102 @@ Artists:
 Cover Artists:
 - Sparaze
 Art Tags:
+- Occeus (Vast Error)
 - 'cw: eye horror'
 Referenced Tracks:
-- 'Beyond the Wall (Intermission)'
+- 'INTERMISSION: Beyond The Wall'
 Duration: 02:25
 URLs:
 - https://vasterror.bandcamp.com/track/third-eye-2
+- https://www.youtube.com/watch?v=KWhk4g6e8P4
 ---
 Track: Paint The Town Black
 Artists:
 - pragmaticNihilist
 Cover Artists:
 - Selan Pike
+Art Tags:
+- The Dead Shufflers (Vast Error)
 Duration: 02:59
 URLs:
 - https://vasterror.bandcamp.com/track/paint-the-town-black-2
+- https://www.youtube.com/watch?v=eEPBY1JRCaw
+- https://soundcloud.com/pragmaticnihilist/paint-the-town-black
 ---
 Track: Scarred For Life
 Artists:
-- Nicholas Nakano
+- Viridian
 Cover Artists:
 - Aeritus
+Art Tags:
+- Dismas (Vast Error)
+- Dismas's lusus (Vast Error)
 Duration: 02:30
 URLs:
 - https://vasterror.bandcamp.com/track/scarred-for-life-2
+- https://www.youtube.com/watch?v=SDAcd2EKr-Q
+- https://soundcloud.com/viridian01/scarred-for-life
 ---
 Track: J-Jitterbug
 Artists:
 - Wheals
 Cover Artists:
 - Chumi
+Art Tags:
+- Jentha (Vast Error)
+# - Furby (this is not an important character. I just wanted to note that there is a furby here.)  -via t2k [just for yaml]
 Duration: 02:00
 URLs:
 - https://vasterror.bandcamp.com/track/j-jitterbug-2
+- https://www.youtube.com/watch?v=1y5ExG8_JAo
+---
+Track: Clamor
+Suffix Directory: true
+Always Reference By Directory: true
+Artists:
+- Husr
+Cover Artists:
+- Xagave
+Art Tags:
+- Arcjec (Vast Error)
+- Arcjec's lusus (Vast Error)
+Duration: 1:53
+URLs:
+- https://vasterror.bandcamp.com/track/clamor-2
+- https://www.youtube.com/watch?v=tud7cfzOCTA
+- https://soundcloud.com/user-371879520/clamor
+Commentary: |-
+    <i>Husr:</i> ([SoundCloud description](https://soundcloud.com/user-371879520/clamor), 1/7/2018))
+
+    Back to something with more frenetic intensity after a series of more subdued tracks
+Referenced Tracks:
+- Sortir
 ---
 Track: Mother Of The Stars
 Artists:
 - dbnet18
 Cover Artists:
 - Chumi
+Art Tags:
+- Albion (Vast Error)
+- The Exemplar (Vast Error)
 Referenced Tracks:
 - Starry Night
 - Star Children
 Duration: 02:26
 URLs:
 - https://vasterror.bandcamp.com/track/mother-of-the-stars-2
+- https://www.youtube.com/watch?v=kZoPBQb2p1k
 ---
 Track: Particle
-Directory: particle-vast-error
+Suffix Directory: true
 Always Reference By Directory: true
 Artists:
 - Ian Kraemer
 Cover Artists:
 - YoItsCro
+Art Tags:
+- Albion (Vast Error)
 Duration: 03:54
 URLs:
 - https://archive.org/details/VastError_Volume3/19+Particle.mp3
@@ -199,26 +324,47 @@ Artists:
 - Rnd
 Cover Artists:
 - Cosmic
+Art Tags: # I think this is supposed to be somewhere on Repiton but I have no idea what it's actually depicting  -via t2k [just for yaml]
 Duration: 02:24
 URLs:
 - https://vasterror.bandcamp.com/track/invigorated-wasteland-2
+- https://www.youtube.com/watch?v=C_6imRUinSc
 ---
 Track: Song For The Lost
 Artists:
 - dbnet18
 Cover Artists:
 - Radical Dude 42
+Art Tags:
+- Scathing Sharper (Vast Error)
+- Judge (Vast Error)
+- Vigilant Protector (Vast Error)
+- Exonerated Executor (Vast Error)
 Duration: 01:40
 URLs:
 - https://vasterror.bandcamp.com/track/song-for-the-lost-2
+- https://www.youtube.com/watch?v=_U6wWqgqht0
 ---
 Track: Time
-Directory: time-vast-error
+Suffix Directory: true
 Always Reference By Directory: true
 Artists:
 - Ian Kraemer
 Cover Artists:
 - Sam Garcia
+Art Tags:
+- Arcjec (Vast Error)
+- Taz (Vast Error)
+- Laivan (Vast Error)
+- Ellsee (Vast Error)
+- Murrit (Vast Error)
+- Jentha (Vast Error)
+- Dismas (Vast Error)
+- Calder (Vast Error)
+- Serpaz (Vast Error)
+- Albion (Vast Error)
+- Sova (Vast Error)
+- Occeus (Vast Error)
 Duration: 04:29
 URLs:
 - https://archive.org/details/VastError_Volume3/22+Time.mp3
@@ -228,15 +374,36 @@ Artists:
 - Rnd
 Cover Artists:
 - Ephemerald
+Art Tags:
+- Laivan (Vast Error)
+- White Noise (Vast Error)
+- The Static (Vast Error)
+Referenced Tracks:
+- Sickly Green Glow [Demo]
 Duration: 02:42
 URLs:
 - https://vasterror.bandcamp.com/track/sickly-green-glow-2
+- https://www.youtube.com/watch?v=S8vCPm07-iA
 ---
 Track: Ultima Hoc Fatum
 Artists:
 - Veritas Unae
 Cover Artists:
 - Circlejourney
+Art Tags:
+- Arcjec (Vast Error)
+- Taz (Vast Error)
+- Laivan (Vast Error)
+- Ellsee (Vast Error)
+- Murrit (Vast Error)
+- Jentha (Vast Error)
+- Dismas (Vast Error)
+- Calder (Vast Error)
+- Serpaz (Vast Error)
+- Albion (Vast Error)
+- Sova (Vast Error)
+- Occeus (Vast Error)
+- White Noise (Vast Error)
 Referenced Tracks:
 - Waltz In The Static Void
 - track:revelations-vast-error
@@ -246,7 +413,7 @@ Referenced Tracks:
 - Curtain Call (psithurist's "the game isn't sgrub" remix)
 - A New World
 - Razzmatazz
-- Code Red and Existential Dread
+- Code Red And Existential Dread
 - Starry Night
 - Sortir
 - Cosmic Significance
@@ -257,11 +424,12 @@ Referenced Tracks:
 Duration: 06:09
 URLs:
 - https://vasterror.bandcamp.com/track/ultima-hoc-fatum-2
+- https://www.youtube.com/watch?v=XRu_e_XNv_g
 ---
-Section: Bonus track
+Aside Section: Bonus track
 ---
 Track: Gone
-Directory: gone-vast-error
+Suffix Directory: true
 Additional Names:
 - Name: >-
     BONUS: Gone
@@ -272,3 +440,4 @@ Artists:
 Duration: 02:34
 URLs:
 - https://vasterror.bandcamp.com/track/gone
+- https://www.youtube.com/watch?v=IVJ9vl8EiH4

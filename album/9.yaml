@@ -20,6 +20,8 @@ Banner Artists:
 - Makin (edits for wiki)
 Banner Dimensions: 1100x216
 Banner File Extension: png
+Banner Style: |-
+    --short-banner-alignment: 85%;
 Wallpaper Artists:
 - Hadron
 - Makin (edits for wiki)
@@ -35,28 +37,29 @@ Additional Files:
 - Title: Album Booklet
   Files:
   - 9booklet.pdf
+Music Videos:
+- Title: Volume 9 Trailers (playlist)
+  Directory: trailers
+  URL: https://www.youtube.com/playlist?list=PL0JVq5p3x9EidV4gshpgQ-1VtImRPTnhJ
+- Title: Community listening stream with chat
+  Directory: community-listening-stream
+  URL: https://www.youtube.com/watch?v=iJ0v2oxxpzM
 Commentary: |-
     <i>Cool and New Music Team:</i>
     9
 
-    ([Album trailers](https://www.youtube.com/playlist?list=PL0JVq5p3x9EidV4gshpgQ-1VtImRPTnhJ))
-
-    <i>Discfortune:</i> (Rando)
+    <i>Cryptanark:</i> (Rando)
     tldr everyone on our art team is amazing
 
-    <i>nights:</i> (Cover Artist)
+    <i>Nights:</i> (Cover Artist)
     I drew the right half of this cover. Read [[group:oceanfalls|oceanfalls]]
 
     <i>Makin:</i> (Wiki editor, 11/20/2024)
     The album artwork references the cover art for [[artist:gorillaz]]'s "Humanz".
-    <img src="media/misc/humanz.jpg" width="150">
-
-    <i>Ngame:</i>
-    ([Community listening stream w/ chat](https://www.youtube.com/watch?v=iJ0v2oxxpzM))
----
-Section: Main album
+    <img src="media/misc/references/humanz.jpg" width="150">
 ---
 Track: 'Intro: I Turned My Daddy On'
+Bandcamp Track ID: 159330647
 Artists:
 - Makin
 Cover Artists:
@@ -69,7 +72,7 @@ Art Tags:
 Duration: 00:24
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/intro-i-turned-my-daddy-on
-- https://youtu.be/oT3t9ZKBIMQ
+- https://www.youtube.com/watch?v=oT3t9ZKBIMQ
 Referenced Tracks:
 - 'Intro: I Switched My Robot Off'
 Sampled Tracks:
@@ -90,13 +93,14 @@ Commentary: |-
     Play Moonbase Alpha and listen to Humanz to understand the true power of this meme track. WE HAVE... LIFDOFF.
     [https://www.youtube.com/watch?v=Hv6RbEOlqRo](https://www.youtube.com/watch?v=Hv6RbEOlqRo)
 
-    <i>Discfortune:</i> (Artist)
+    <i>Cryptanark:</i> (Artist)
     9
 ---
 Track: Spacetime Starstriker
 Directory: spacetime-starstriker
+Bandcamp Track ID: 698126779
 Artists:
-- Discfortune
+- Cryptanark
 Cover Artists:
 - artist:avocado-canmt
 Art Tags:
@@ -104,7 +108,7 @@ Art Tags:
 Duration: 02:18
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/spacetime-starstriker
-- https://youtu.be/i8iyq3ubvfM
+- https://www.youtube.com/watch?v=i8iyq3ubvfM
 Referenced Tracks:
 - Doctor
 - Gaia Queen
@@ -130,12 +134,13 @@ Lyrics: |-
 
     D-D-D-D-DO IT!
 Commentary: |-
-    <i>Discfortune:</i> (Composer)
-    Okay so when I make songs I usually start out with a dumb gimmick and then I haphazardly flesh it out to an acceptable point (ex. with 72.0x SHOWDOWN COMBO it was the name, with [[track:tick|Tick]] and [[track:tock|Tock]] it was the songs being able to be layered and panned, and with [[track:ringleader-canmt|Ringleader]] it was the time signature). Here I sort of started out with that--I was buying Dr. Pepper for a meme at the grocery store when an 11/8 tune came into my mind and I decided to run with it. It was pretty standard, and as usual I made progress rather slowly. The idea was to slowly build up time signatures to reflect the song building up in intensity and soundscape thickness (you might be able to pick out the song going from 11/8, to 12/8, to 13/4, to 14/8, to 4/4). Then later that week [[artist:cecily-renns|JohnJRenns]] gave a whole spiel on how people take too long to make songs for the sake of making them "the best ever" and that in order to improve we should be maximizing speed over quality to gain experience in retrospect. At first I said "okay that's a good idea maybe I'll do that" but then I thought to myself "no, f*** that, I'm going to do whatever the hell I want with this dumb song, it doesn't even need a gimmick". So I did that, and it took a long time, and it was a little bit tiring, but it was fun. I'll probably do this more often: just having fun.
+    <i>Cryptanark:</i> (Composer)
+    Okay so when I make songs I usually start out with a dumb gimmick and then I haphazardly flesh it out to an acceptable point (ex. with 72.0x SHOWDOWN COMBO it was the name, with [[Tick]] and [[Tock]] it was the songs being able to be layered and panned, and with [[track:ringleader-canmt|Ringleader]] it was the time signature). Here I sort of started out with that--I was buying Dr. Pepper for a meme at the grocery store when an 11/8 tune came into my mind and I decided to run with it. It was pretty standard, and as usual I made progress rather slowly. The idea was to slowly build up time signatures to reflect the song building up in intensity and soundscape thickness (you might be able to pick out the song going from 11/8, to 12/8, to 13/4, to 14/8, to 4/4). Then later that week [[artist:cecily-renns|JohnJRenns]] gave a whole spiel on how people take too long to make songs for the sake of making them "the best ever" and that in order to improve we should be maximizing speed over quality to gain experience in retrospect. At first I said "okay that's a good idea maybe I'll do that" but then I thought to myself "no, f*** that, I'm going to do whatever the hell I want with this dumb song, it doesn't even need a gimmick". So I did that, and it took a long time, and it was a little bit tiring, but it was fun. I'll probably do this more often: just having fun.
     The song uses a lot of synths, which is relatively new to me. But it was interesting to get a little bit more room to work with, EQ-wise. Also, my motif spacing was really weird. There's this one section before the piano Aggrieve where I vomited out like 3 or 4 motifs because I realized I wasn't being canwc-relevant enough. Probably the hardest part of making the song was the length. In general, it's really hard for me to make anything longer than 2 minutes because I hate looping/repeating sections.
-    At the end of the day I guess the song was supposed to serve as the next in a long line of "songs that Crypt made to experiment with new genres"" but I think Spacetime Starstriker sounds too much like a more realized form of [[track:light-at-the-end-of-the-tunnel|Light at the End of the Tunnel]] from [[album:call-and-new-2-locomotif|Train Game]]. But hey, it got me to listen to more electronic music, which I almost never do outside of Homestuck. If I never release my solo album, imagine this as track three. Well, have fun with the rest of the album. It's probably our best one. Don't let [[artist:makin|Makin]] tell you otherwise. MEME
+    At the end of the day I guess the song was supposed to serve as the next in a long line of "songs that Crypt made to experiment with new genres"" but I think Spacetime Starstriker sounds too much like a more realized form of [[Light at the End of the Tunnel]] from [[album:call-and-new-2-locomotif|Train Game]]. But hey, it got me to listen to more electronic music, which I almost never do outside of Homestuck. If I never release my solo album, imagine this as track three. Well, have fun with the rest of the album. It's probably our best one. Don't let [[artist:makin|Makin]] tell you otherwise. MEME
 ---
 Track: Harlecoaster (Not Voul. 1 Mix)
+Bandcamp Track ID: 3926087007
 Artists:
 - Commander Cello
 Cover Artists:
@@ -144,7 +149,7 @@ Cover Art File Extension: gif
 Duration: 01:00
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/harlecoaster-not-voul-1-mix
-- https://youtu.be/8a0nPBVw-ks
+- https://www.youtube.com/watch?v=8a0nPBVw-ks
 Referenced Tracks:
 - Harlequin
 - RollerCoaster Tycoon Theme
@@ -156,6 +161,7 @@ Commentary: |-
     Wait, this was for canwc? whoops
 ---
 Track: Secretz Barz
+Bandcamp Track ID: 2527421879
 Artists:
 - SplitSuns
 Cover Artists:
@@ -167,7 +173,7 @@ Art Tags:
 Duration: 03:09
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/secretz-barz
-- https://youtu.be/7g_XImFalv0
+- https://www.youtube.com/watch?v=7g_XImFalv0
 Referenced Tracks:
 - Saturnz Barz
 - track:old-secret
@@ -181,7 +187,7 @@ Sampled Tracks:
 - Explore
 - track:carne-vale
 - Bowman's Credit Score
-# - Your Bed
+- Your Bed
 Commentary: |-
     <i>SplitSuns:</i> (Composer)
     Back in April, [[artist:gorillaz|Gorillaz]] were getting ready to release their new album Humanz. With some coaxing from CaNMT members, I decided to create a mashup for the YouTube channel that would combine the Gorillaz track "Saturnz Barz" with the various trailer music we've heard so far in Hiveswap. Part of the song was set to go with a Hiveswap trailer as a [[artist:siivagunner|SiivaGunner]]-esque bait and switch, and the whole song would be uploaded as a Gorillaz rip. While initially successful, the latter rip was actually striked off of the channel, and the former video was privated to avoid another strike. I later released in on my SoundCloud and am now releasing it on 9 so that you all can hear it once more! As for the song itself, I stuck true to Saturnz Barz' original structure and made sure the Hiveswap music went well with the stops and skips in the song. I also snuck some other Homestuck music in there to make the rip more dynamic. Enjoy!
@@ -191,9 +197,10 @@ Commentary: |-
 
     <i>Makin:</i> (Wiki editor, 11/20/2024)
     As mentioned, the track art references the cover art for [[artist:gorillaz]]'s "Humanz".
-    <img src="media/misc/humanz.jpg" width="150">
+    <img src="media/misc/references/humanz.jpg" width="150">
 ---
 Track: A Basketball Calamity
+Bandcamp Track ID: 3225691526
 Artists:
 - ft-rj
 Cover Artists:
@@ -205,7 +212,7 @@ Art Tags:
 Duration: 03:48
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/a-basketball-calamity
-- https://youtu.be/xrNCetRwDyg
+- https://www.youtube.com/watch?v=xrNCetRwDyg
 Referenced Tracks:
 - Space Jam
 Commentary: |-
@@ -219,8 +226,9 @@ Commentary: |-
     (The theory turned out to be true, and this song is used in the comic to confirm it, congrats!)
 ---
 Track: The Souns of Justis
+Bandcamp Track ID: 243641841
 Artists:
-- Nicholas Nakano
+- Viridian
 Cover Artists:
 - artist:avocado-canmt
 Art Tags:
@@ -234,7 +242,7 @@ Sampled Tracks:
 - The Souns of Justis (Full)
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/the-souns-of-justis
-- https://youtu.be/RYHjrWeiEfw
+- https://www.youtube.com/watch?v=RYHjrWeiEfw
 Lyrics: |-
     (Stop! You violated the law.)
 
@@ -242,7 +250,7 @@ Lyrics: |-
 
     (There is nowhere to run, Jhon Egbret.)
 Commentary: |-
-    <i>Nicholas Nakano:</i> (Composer)
+    <i>Viridian:</i> (Composer)
     because making a femorafreack song was a good idea
 
     <i>artist:avocado-canmt:</i> (Artist)
@@ -250,14 +258,15 @@ Commentary: |-
 ---
 Track: uooɔʎ┴ ɹǝʇsɐoɔɹǝlloɹ (Trap remix)
 Directory: rollercoaster-tycoon-trap-remix
+Bandcamp Track ID: 2766896500
 Artists:
 - Shwan
 Cover Artists:
-- VulkanShawl
+- pktgrillao
 Duration: 01:20
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/uoo-s-o-llo-trap-remix
-- https://youtu.be/u2b2uNSJy4w
+- https://www.youtube.com/watch?v=u2b2uNSJy4w
 Referenced Tracks:
 - RollerCoaster Tycoon Theme
 Sampled Tracks:
@@ -266,13 +275,14 @@ Commentary: |-
     <i>Shwan:</i> (Composer)
     Its not an actual Trap remix but ya know, it has the elements. Also inversion is fun
 
-    <i>VulkanShawl:</i> (Artist)
+    <i>pktgrillao:</i> (Artist)
     you probably not noticed that i simply use an art when RCT is used in a song, also trap nation shit and SIX FLAGS.
     <img src="media/misc/Simple-roller-coaster-clipart.jpg" width="150">
 ---
 Track: Stabby
 Directory: stabby-canmt
 Always Reference By Directory: true
+Bandcamp Track ID: 148448256
 Artists:
 - Rom M
 Cover Artists:
@@ -283,7 +293,7 @@ Art Tags:
 Duration: 02:19
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/stabby
-- https://youtu.be/vJ1QukP1sa4
+- https://www.youtube.com/watch?v=vJ1QukP1sa4
 Referenced Tracks:
 - Backbone
 - Liquid Negrocity
@@ -297,16 +307,17 @@ Commentary: |-
     The track art is basically a blatant reference to Backbone's track art, in which Papyrus (brother of Sans Undertale) is wearing Sans' jacket and has a crazed expression, presumably because something something bad times. I decided to allude to this by drawing Jack Noir wearing the outfit of Spades Slick (or, Sleck, I guess), with basically the same pose and expression. Since the original image was meant to convey an Undertale battle screen (which is in deliberate black-and-white) I started with a white outline on a black background, only adding sparing splashes of color, then going with grey shading. Overall I'm pretty happy with how it turned out. (And what are you talking about, the minimalistic approach definitely isn't because I was pressed for time. It was purely a stylistic choice.) To those who are wondering why Jack has a sword instead of a knife, it looks cooler.
 ---
 Track: 'WANTED: Jack el Negro. REWARD: $720'
+Bandcamp Track ID: 3080783334
 Artists:
 - WarxTron
 Cover Artists:
-- Nicholas Nakano
+- Viridian
 Art Tags:
-- Jack Noir
+- Spades Slick
 Duration: 02:26
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/wanted-jack-el-negro-reward-720
-- https://youtu.be/C3kOzGRO_Uk
+- https://www.youtube.com/watch?v=C3kOzGRO_Uk
 Referenced Tracks:
 - Liquid Negrocity
 - The Ballad of Jack Noir
@@ -314,10 +325,11 @@ Commentary: |-
     <i>WarxTron:</i> (Composer)
     I made this as a random idea a few months ago when i was bored and i decided to finish it.
 
-    <i>Nicholas Nakano:</i> (Artist)
+    <i>Viridian:</i> (Artist)
     I like the dramatic showdown motif
 ---
 Track: Echo Chamber
+Bandcamp Track ID: 3522126300
 Artists:
 - SplitSuns
 Cover Artists:
@@ -327,7 +339,7 @@ Art Tags:
 Duration: 02:33
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/echo-chamber
-- https://youtu.be/4k71rZKpPuw
+- https://www.youtube.com/watch?v=4k71rZKpPuw
 Referenced Tracks:
 - Doctor
 - Ugly Story
@@ -374,8 +386,9 @@ Lyrics: |-
     Where have you been...
 ---
 Track: Intentional Unintentional Touhou
+Bandcamp Track ID: 2365851123
 Artists:
-- Nicholas Nakano
+- Viridian
 Cover Artists:
 - Shadok
 Art Tags:
@@ -384,7 +397,7 @@ Art Tags:
 Duration: 01:47
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/intentional-unintentional-touhou
-- https://youtu.be/zihcLQi8IXc
+- https://www.youtube.com/watch?v=zihcLQi8IXc
 Referenced Tracks:
 - track:unintentional-touhou
 - Penumbra Phantasm
@@ -392,10 +405,11 @@ Commentary: |-
     <i>Shadok:</i> (Artist)
     i never played touhou aaaaa
 
-    <i>Nicholas Nakano:</i> (Composer)
+    <i>Viridian:</i> (Composer)
     i havent either :v
 ---
 Track: Moonwasher
+Bandcamp Track ID: 649647589
 Artists:
 - Difarem
 Cover Artists:
@@ -407,7 +421,7 @@ Art Tags:
 Duration: 03:08
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/moonwasher
-- https://youtu.be/LtYfgewBVQY
+- https://www.youtube.com/watch?v=LtYfgewBVQY
 Referenced Tracks:
 - track:moonsetter
 - Bad Apple!!
@@ -436,6 +450,7 @@ Commentary: |-
     i had no clue what to do for this, so i was like "washer. washing machine." and threw in the dumb jokes that were in it in a goddamn washing machine shittily in paint.net and mouse. enjoy.
 ---
 Track: 'Rose: Escape'
+Bandcamp Track ID: 2741899451
 Artists:
 - meems
 Cover Artists:
@@ -451,7 +466,7 @@ Art Tags:
 Duration: 01:50
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/rose-escape
-- https://youtu.be/ZTaVeMS1jcE
+- https://www.youtube.com/watch?v=ZTaVeMS1jcE
 Referenced Tracks:
 - Black Rose / Green Sun
 Commentary: |-
@@ -491,7 +506,7 @@ Commentary: |-
     <i>meems:</i> (Composer)
     I'm not surprised
 
-    <i>Discfortune:</i> (Rando)
+    <i>Cryptanark:</i> (Rando)
     AM I TOO LATE TO JOIN THE PARTY
 
     <i>Difarem:</i> (Being)
@@ -505,6 +520,7 @@ Commentary: |-
 ---
 Track: Starsetter
 Directory: starsetter-canmt
+Bandcamp Track ID: 194425171
 Artists:
 - WarxTron
 Cover Artists:
@@ -514,7 +530,7 @@ Art Tags:
 Duration: 02:18
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/starsetter
-- https://youtu.be/DSpCAx81Haw
+- https://www.youtube.com/watch?v=DSpCAx81Haw
 Referenced Tracks:
 - Sburban Jungle
 Commentary: |-
@@ -525,6 +541,7 @@ Commentary: |-
     The song name is Starsetter, and i instantly thought in jhon putting stars in the middle of the sky. Fucking creative isnt it?
 ---
 Track: uprising turnways
+Bandcamp Track ID: 3717424384
 Artists:
 - ft-rj
 - Kusoro
@@ -535,7 +552,7 @@ Art Tags:
 Duration: 02:54
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/uprising-turnways
-- https://youtu.be/KEjL-4ahMsQ
+- https://www.youtube.com/watch?v=KEjL-4ahMsQ
 Referenced Tracks:
 - Upward Movement (Dave Owns)
 - The Will to Fight (Original Mix) [Denizen Strife]
@@ -560,6 +577,7 @@ Commentary: |-
     Hecka Jef going up stairs. What more do you want. (becauase he warned himself.... about the STAIRS... he dose not FALL..... dummy.)
 ---
 Track: Opening Night
+Bandcamp Track ID: 870720997
 Artists:
 - Double Hats Eyewear
 Cover Artists:
@@ -576,7 +594,7 @@ Sampled Tracks:
 - casino night
 Commentary: |-
     <i>Double Hats Eyewear:</i> (Composer)
-     DO NOT LET THE CHILDS RIDE
+    DO NOT LET THE CHILDS RIDE
 
     <i>Double Hats Eyewear:</i> (Artist)
     It's a fiend.
@@ -601,6 +619,7 @@ Lyrics: |-
     (THANKS FOR RIDING.)
 ---
 Track: you have got to be SHITTONG me (temp title)
+Bandcamp Track ID: 3774637951
 Artists:
 - Noisemaker
 Cover Artists:
@@ -613,7 +632,7 @@ Art Tags:
 Duration: 05:59
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/you-have-got-to-be-shittong-me-temp-title
-- https://youtu.be/kyheJf7VG64
+- https://www.youtube.com/watch?v=kyheJf7VG64
 Referenced Tracks:
 - RollerCoaster Tycoon Theme
 - Let the Squiddles Sleep (End Theme)
@@ -643,6 +662,7 @@ Commentary: |-
     I actually redrew the rose at the bottom right but then it turned out to be unnecessary. Whoops. Guns are hard to draw from weird angles. Also, stop reading this and marvel at Noisemaker's amazing musical skills.
 ---
 Track: Two master classes, a knife enthusiast, and a green dude walk into a bar.
+Bandcamp Track ID: 3152845730
 Artists:
 - WHATISLOSTINTHEMINES
 Cover Artists:
@@ -655,7 +675,7 @@ Art Tags:
 Duration: 05:44
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/two-master-classes-a-knife-enthusiast-and-a-green-dude-walk-into-a-bar
-- https://youtu.be/pc6adq7_KaM
+- https://www.youtube.com/watch?v=pc6adq7_KaM
 Referenced Tracks:
 - Tick
 - English
@@ -674,6 +694,7 @@ Commentary: |-
     This piece took me over a month to make and actually changed me as a person. It took me on a wild ride of self-doubt, procrastination, inspiration and perseverance. That sounds really dramatic but drawing this deadass had me experience a series of emotions and events that were perhaps the most life changing moments in the years I have lived. Basically, this piece actually fucked my shit up. But I am really glad with how it turned out and honestly would do it all again. I hope I gave Mines' song justice because it's so fun and was what I listened to when adding the finishing touches to this piece. This whole experience rocked my world and I will forever love this song because of it. This is very emotional perhaps it's because I'm writing this at 2am. I've written "this piece" too much.
 ---
 Track: feeling cool and new
+Bandcamp Track ID: 257594532
 Artists:
 - artist:kobacat
 Cover Artists:
@@ -683,7 +704,7 @@ Art Tags:
 Duration: 02:18
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/feeling-cool-and-new
-- https://youtu.be/R927KxNExsY
+- https://www.youtube.com/watch?v=R927KxNExsY
 Referenced Tracks:
 - saoidfisd
 - Cool and New Music Team
@@ -716,6 +737,7 @@ Commentary: |-
 ---
 Track: what redbone would sound like if michael bowman was explaining his credit score while spinning two fidget spinners in opposite hands, and sans and ness were battling outside the bathroom
 Directory: what-redbone-would-sound-like
+Bandcamp Track ID: 806427155
 Artists:
 - yazshu
 Cover Artists:
@@ -726,7 +748,7 @@ Art Tags:
 Duration: 00:56
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/what-redbone-would-sound-like-if-michael-bowman-was-explaining-his-credit-score-while-spinning-two-fidget-spinners-in-opposite-hands-and-sans-and-ness-were-battling-outside-the-bathroom
-- https://youtu.be/vhoyvDX2E0k
+- https://www.youtube.com/watch?v=vhoyvDX2E0k
 Referenced Tracks:
 - Redbone
 Sampled Tracks:
@@ -745,9 +767,10 @@ Commentary: |-
 
     <i>Makin:</i> (Wiki editor, 11/20/2024)
     This track art references the album art for [[artist:childish-gambino]]'s "Awaken, My Love!".
-    <img src="media/misc/awaken-my-love.jpg" width="150">
+    <img src="media/misc/references/awaken-my-love.jpg" width="150">
 ---
 Track: ShOwOteim
+Bandcamp Track ID: 3222362864
 Artists:
 - Shwan
 Cover Artists:
@@ -758,7 +781,7 @@ Art Tags:
 Duration: 02:35
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/showoteim
-- https://youtu.be/5OqjnKyQpME
+- https://www.youtube.com/watch?v=5OqjnKyQpME
 Referenced Tracks:
 - Showtime (Original Mix)
 - Sburban Jungle
@@ -770,6 +793,7 @@ Commentary: |-
     Credit where credit is due. Thank you to Wheals for changing my original art to have the OwO face. Everybody give a round of applause for Wheals.
 ---
 Track: Furry Monarch
+Bandcamp Track ID: 3252464482
 Artists:
 - Wights End
 Cover Artists:
@@ -780,7 +804,7 @@ Art Tags:
 Duration: 01:54
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/furry-monarch
-- https://youtu.be/f01gDafKeCs
+- https://www.youtube.com/watch?v=f01gDafKeCs
 Commentary: |-
     <i>Wights End:</i> (Composer)
     This was originally a song I made to practice piano because I was having trouble finding songs I wanted to play at a difficulty that I could attempt. A few people told me to add instruments to it, so it turned into the orchestral composition that it is today. I'm extremely happy with the mixing, and I really like how the song changes keys. The melody is sort of boring though due to the purpose for which it was originally made.
@@ -789,6 +813,7 @@ Commentary: |-
     I wanted to try something different so here it is
 ---
 Track: Catched Being Naughty (Punishm8ant Time)
+Bandcamp Track ID: 1671299727
 Artists:
 - Frost Carter
 Cover Artists:
@@ -800,7 +825,7 @@ Art Tags:
 Duration: 02:30
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/catched-being-naughty-punishm8ant-time
-- https://youtu.be/0_HWvFSQ8kI
+- https://www.youtube.com/watch?v=0_HWvFSQ8kI
 Referenced Tracks:
 - track:MeGaLoVania
 - Liquid Negrocity
@@ -814,8 +839,9 @@ Commentary: |-
     What is a man? A miserable pile of serkets. This is why you should never let me draw art from scratch and with a deadline, tracing is cooler and newer.
 ---
 Track: Of Orchids and Roses
+Bandcamp Track ID: 3315922808
 Artists:
-- Nicholas Nakano
+- Viridian
 Cover Artists:
 - Scarodactyl
 Art Tags:
@@ -828,13 +854,13 @@ Cover Art File Extension: jpg
 Duration: 03:16
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/of-orchids-and-roses
-- https://youtu.be/QoqPTHs8imo
+- https://www.youtube.com/watch?v=QoqPTHs8imo
 Referenced Tracks:
 - Of Orchids and Roses (Full)
 Sampled Tracks:
 - Of Orchids and Roses (Full)
 Commentary: |-
-    <i>Nicholas Nakano:</i> (Composer)
+    <i>Viridian:</i> (Composer)
     I heard y'all like accordion (also holy fuck i want to make this song better to match the art for this)
 
     <i>Scarodactyl:</i> (Artist)
@@ -844,6 +870,7 @@ Commentary: |-
     I like how this one turned out.  Special thanks to Xamag for drawing The Definitive Rose (You Know the One).
 ---
 Track: Through Corruption
+Bandcamp Track ID: 1829519662
 Artists:
 - Kusoro
 Cover Artists:
@@ -855,7 +882,7 @@ Art Tags:
 Duration: 01:35
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/through-corruption
-- https://youtu.be/xrpM_5lh2cI
+- https://www.youtube.com/watch?v=xrpM_5lh2cI
 Commentary: |-
     <i>Kusoro:</i> (Composer)
     I tried to make a song that sounds corrupted without being discordant and unpleasant to listen to
@@ -865,6 +892,7 @@ Commentary: |-
     Okay but seriously, I thought it would be fun to make trackart that mixes corruption with non-corruption, and I found that the easiest way to do that was to export a low resolution JPEG and overlay that over the original image, and then erase the center. I did this with three different layers of JPEG compression.
 ---
 Track: o's sekret spageti
+Bandcamp Track ID: 1364614819
 Artists:
 - TirantBacon
 - Grace Medley
@@ -875,7 +903,7 @@ Art Tags:
 Duration: 04:40
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/os-sekret-spageti
-- https://youtu.be/wcv8V3rZY48
+- https://www.youtube.com/watch?v=wcv8V3rZY48
 Referenced Tracks:
 - Lose Yourself
 - track:transcend-canmt
@@ -912,7 +940,7 @@ Commentary: |-
 
     <i>Makin:</i> (Wiki editor, 11/20/2024)
     As mentioned, this references the album art for the soundtrack of the movie "8 Mile".
-    <img src="media/misc/8-mile-soundtrack.jpg" width="150">
+    <img src="media/misc/references/8-mile-soundtrack.jpg" width="150">
 Lyrics: |-
     Look
     If you had one shot or one opportunity
@@ -1014,6 +1042,7 @@ Lyrics: |-
     Ghetti
 ---
 Track: MoonScreamer
+Bandcamp Track ID: 1256229765
 Artists:
 - XenoZane
 Cover Artists:
@@ -1026,7 +1055,7 @@ Cover Art File Extension: jpg
 Duration: 00:55
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/moonscreamer
-- https://youtu.be/1jCCNxZM3JE
+- https://www.youtube.com/watch?v=1jCCNxZM3JE
 Referenced Tracks:
 - track:moonsetter
 - AAAAAAAAAAAAAAAAAAAAA
@@ -1040,6 +1069,7 @@ Commentary: |-
     <b>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA</b>
 ---
 Track: Moshi Finds a NES
+Bandcamp Track ID: 3850827459
 Artists:
 - cookiefonster
 Cover Artists:
@@ -1050,7 +1080,7 @@ Art Tags:
 Duration: 02:11
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/moshi-finds-a-nes
-- https://youtu.be/tbONgMs_o0M
+- https://www.youtube.com/watch?v=tbONgMs_o0M
 Referenced Tracks:
 - track:moshi-moshi
 - track:dialup
@@ -1071,6 +1101,7 @@ Commentary: |-
     I ended up replacing Eggman with Fat Vrasky, which was what was intended from the original outline. One final note of commentary is that I drew both Eggman and Vrasky deliberately using only colors that the NES could display, to make it as authentic as possible. Alright, now I'm done, I swear!
 ---
 Track: GrimdAAAAARk
+Bandcamp Track ID: 3600324233
 Artists:
 - MrCheeze
 Cover Artists:
@@ -1082,7 +1113,7 @@ Art Tags:
 Duration: 01:20
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/grimdaaaaark
-- https://youtu.be/FcbGMN3fQ1U
+- https://www.youtube.com/watch?v=FcbGMN3fQ1U
 Referenced Tracks:
 - At The Price of Oblivion
 - AAAAAAAAAAAAAAAAAAAAA
@@ -1096,17 +1127,18 @@ Commentary: |-
     [https://www.youtube.com/watch?v=Oa5KCTqwXDg&t=6s](https://www.youtube.com/watch?v=Oa5KCTqwXDg&t=6s)
 ---
 Track: Cool and New Jungle
+Bandcamp Track ID: 2756521692
 Artists:
 - Difarem
 Cover Artists:
-- groeuf
+- griffinwayne
 Art Tags:
 - Jhon
 - Crocodiles (consort)
 Duration: 04:09
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/cool-and-new-jungle
-- https://youtu.be/-35N2HANrPE
+- https://www.youtube.com/watch?v=-35N2HANrPE
 Referenced Tracks:
 - track:redial-bomberman-hero
 - Sburban Jungle
@@ -1122,12 +1154,13 @@ Sampled Tracks:
 - track:redial-bomberman-hero
 Commentary: |-
     <i>Difarem:</i> (Composer)
-    I'm not really pleased with how this one turned out, especially the ending. It was originally concieved as a corresponding jungle for [[artist:mrcheeze|MrCheeze's]] [[track:cool-and-new-countdown|Cool and New Countdown]], from [[album:call-and-new|call and new]].
+    I'm not really pleased with how this one turned out, especially the ending. It was originally concieved as a corresponding jungle for [[artist:mrcheeze|MrCheeze's]] [[Cool and New Countdown]], from [[album:call-and-new|call and new]].
 
-    <i>groeuf:</i> (Artist)
+    <i>griffinwayne:</i> (Artist)
     sounded like some mission impossible shit. idk ive got nothing
 ---
 Track: Jaed Chaos
+Bandcamp Track ID: 1126276320
 Artists:
 - TirantBacon
 Cover Artists:
@@ -1141,7 +1174,7 @@ Art Tags:
 Duration: 02:42
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/jaed-chaos
-- https://youtu.be/bwIp0EY5hvo
+- https://www.youtube.com/watch?v=bwIp0EY5hvo
 Referenced Tracks:
 - Gaia Queen
 - Gardener
@@ -1155,6 +1188,7 @@ Commentary: |-
     There was supposed to be no light effect after reading some reviews by judges i added cool and new effects
 ---
 Track: Andrew Hussie's Wild Ride
+Bandcamp Track ID: 2942231277
 Artists:
 - Pipko Fanfare
 Cover Artists:
@@ -1167,7 +1201,7 @@ Art Tags:
 Duration: 03:41
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/andrew-hussies-wild-ride
-- https://youtu.be/1R_hq38q92I
+- https://www.youtube.com/watch?v=1R_hq38q92I
 Referenced Tracks:
 - Flare
 - track:old-secret
@@ -1186,6 +1220,7 @@ Commentary: |-
     euuuuuu
 ---
 Track: The Ultimate "O"down
+Bandcamp Track ID: 3620062236
 Artists:
 - SplitSuns
 Cover Artists:
@@ -1196,7 +1231,7 @@ Art Tags:
 Duration: 04:03
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/the-ultimate-odown
-- https://youtu.be/te31ubMShyY
+- https://www.youtube.com/watch?v=te31ubMShyY
 Referenced Tracks:
 - The Ultimate Showdown of Ultimate Destiny
 - GameBro (Original 1990 Mix)
@@ -1311,6 +1346,7 @@ Commentary: |-
     Split asked me sing and I said yes so now I am a lord bow down to me
 ---
 Track: Moshi Moshi Moshi Moshi Moshi Moshi Moshi Moshi Moshi
+Bandcamp Track ID: 759605940
 Artists:
 - WHATISLOSTINTHEMINES
 Cover Artists:
@@ -1320,14 +1356,14 @@ Art Tags:
 Duration: 00:50
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/moshi-moshi-moshi-moshi-moshi-moshi-moshi-moshi-moshi
-- https://youtu.be/J2RIYXkr9Ww
+- https://www.youtube.com/watch?v=J2RIYXkr9Ww
 Referenced Tracks:
 - track:moshi-moshi
 Sampled Tracks:
 - track:moshi-moshi
 Commentary: |-
     <i>WHATISLOSTINTHEMINES:</i> (Composer)
-    I'm so fucking sick of [[track:moshi-moshi|Moshi Moshi]]
+    I'm so fucking sick of [[Moshi Moshi]]
 
     <i>Wheals:</i> (Someone, Somewhere)
     they're good melodies bront
@@ -1339,8 +1375,9 @@ Commentary: |-
     im not entirely sure what i was trying to depict here but making that background was hard so appriciate it
 ---
 Track: Of Bork and Yifs
+Bandcamp Track ID: 1230199042
 Artists:
-- Nicholas Nakano
+- Viridian
 Cover Artists:
 - olkiswerve
 Art Tags:
@@ -1349,7 +1386,7 @@ Art Tags:
 Duration: 04:29
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/of-bork-and-yifs
-- https://youtu.be/GH-NsEyzQKE
+- https://www.youtube.com/watch?v=GH-NsEyzQKE
 Referenced Tracks:
 - Dogsong
 - Courser
@@ -1361,13 +1398,14 @@ Referenced Tracks:
 - Atomic Bonsai
 - track:frost-vol6
 Commentary: |-
-    <i>Nicholas Nakano:</i> (Composer)
-    This originally started as a sequel to [[track:of-orchids-and-roses|Of Orchids and Roses]]. I wanted to remix Mutiny, it was incredibly necessary. It is also probably the only reason this song exists. I also wanted to experiment with slightly more discordant and offputting compositions.
+    <i>Viridian:</i> (Composer)
+    This originally started as a sequel to [[Of Orchids and Roses]]. I wanted to remix Mutiny, it was incredibly necessary. It is also probably the only reason this song exists. I also wanted to experiment with slightly more discordant and offputting compositions.
 
     <i>olkiswerve:</i> (Artist)
     please listen to the phenomenal "still bummed" album by the bandcamp artist "nouns". it's fucking incredible and I love it. link at [https://nounss.bandcamp.com/album/still-bummed](https://nounss.bandcamp.com/album/still-bummed)
 ---
 Track: jaeded
+Bandcamp Track ID: 3632734251
 Artists:
 - pizzagremlin
 Cover Artists:
@@ -1379,7 +1417,7 @@ Art Tags:
 Duration: 02:58
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/jaeded
-- https://youtu.be/u23LGQnWlIQ
+- https://www.youtube.com/watch?v=u23LGQnWlIQ
 Commentary: |-
     <i>pizzagremlin:</i> (Composer)
     man im just gonna be honest i think this turned out alright even if it was way too long at first but all i really want to do right now is get back to rpg maker fes so what im trying to say is watch out for my newset jam "game" the lever boy coming soon. okay i should probably add something else. um. shamisens sound nice so i used those and also theyre a jaed instrument.
@@ -1388,6 +1426,7 @@ Commentary: |-
     To be honest, I've long wanted to make some art with the scene of Jaed announcing her newly royal status. At first I've contemplated the thought of making an another photo/art combination, but decided to practice with perspective instead.
 ---
 Track: Moshi Meets An Orchestra
+Bandcamp Track ID: 2568683225
 Artists:
 - Kusoro
 Cover Artists:
@@ -1397,7 +1436,7 @@ Art Tags:
 Duration: 02:18
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/moshi-meets-an-orchestra
-- https://youtu.be/C21ediWzx-I
+- https://www.youtube.com/watch?v=C21ediWzx-I
 Referenced Tracks:
 - track:moshi-moshi
 Commentary: |-
@@ -1408,6 +1447,7 @@ Commentary: |-
     Call and new is my favorite AU
 ---
 Track: please kill me remastered vol 9 edition
+Bandcamp Track ID: 3103913395
 Artists:
 - yazshu
 Cover Artists:
@@ -1415,7 +1455,7 @@ Cover Artists:
 Duration: 01:12
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/please-kill-me-remastered-vol-9-edition
-- https://youtu.be/ON9wK6fLLs0
+- https://www.youtube.com/watch?v=ON9wK6fLLs0
 Referenced Tracks:
 - please kill me.
 Sampled Tracks:
@@ -1462,6 +1502,7 @@ Commentary: |-
     i just took the peanut from the original please kill me and used it as a brush and then added motion blur
 ---
 Track: Corrupted Collision
+Bandcamp Track ID: 1956777593
 Artists:
 - ft-rj
 Cover Artists:
@@ -1472,7 +1513,7 @@ Art Tags:
 Duration: 03:35
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/corrupted-collision
-- https://youtu.be/OoCMgXQFKRc
+- https://www.youtube.com/watch?v=OoCMgXQFKRc
 Referenced Tracks:
 - Rex Mille Geromius
 - Rex Duodecim Angelus
@@ -1485,7 +1526,7 @@ Commentary: |-
     I started off trying to make a parody of [[track:oppa-toby-style|OTS]] but using [[artist:cookiefonster|cookie's]] Rex Mille Geromius motif which is quite beautiful in itself. I then lost track and started making chaotic bullshit. I think it turned out well. (I haven't made a decent song since I made this, and it was 5 weeks ago, please help)
 
     <i>Makin:</i> (Artist)
-    This was originally for [[track:the-souns-of-justis|The Souns of Justis]], but someone forgot to mention they had already done art for it, so I moved the art to something with femora's elitemotif. I painstakingly composed "justice must be a serve" using the Wub Machine DAW (Digital Audio Wubstation). Too advanced for most people. Don't even look it up.
+    This was originally for [[The Souns of Justis]], but someone forgot to mention they had already done art for it, so I moved the art to something with femora's elitemotif. I painstakingly composed "justice must be a serve" using the Wub Machine DAW (Digital Audio Wubstation). Too advanced for most people. Don't even look it up.
 
     <i>ft-rj:</i> (Composer)
     what the fuck is an elitemotif
@@ -1494,6 +1535,7 @@ Commentary: |-
     oh and also I traced this from a john wick poster
 ---
 Track: Boss Battle Against European Doctor Pepper
+Bandcamp Track ID: 2561237237
 Artists:
 - Squarewave
 Cover Artists:
@@ -1504,7 +1546,7 @@ Cover Art File Extension: jpg
 Duration: 01:14
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/boss-battle-against-european-doctor-pepper
-- https://youtu.be/hXC2x9CiCQw
+- https://www.youtube.com/watch?v=hXC2x9CiCQw
 Referenced Tracks:
 - track:boss-battle-pokemon-typing-adventure
 - track:dr-pepper
@@ -1518,6 +1560,7 @@ Commentary: |-
 Track: Endure
 Directory: endure-canmt
 Always Reference By Directory: true
+Bandcamp Track ID: 1434143663
 Artists:
 - Pipko Fanfare
 Cover Artists:
@@ -1530,7 +1573,7 @@ Art Tags:
 Duration: 02:59
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/endure
-- https://youtu.be/ibhkwt0i2f8
+- https://www.youtube.com/watch?v=ibhkwt0i2f8
 Commentary: |-
     <i>Pipko Fanfare:</i> (Composer)
     holy shit i finally wrote something original?! well not THAT original - for a while, the working title of this track was "unintentional toby".
@@ -1539,6 +1582,7 @@ Commentary: |-
     [[artist:pipko-fanfare|dC]] said that she was invisioning a horde fight for this song, and the first horde that I thought of was the prospitian guards when Jef was escaping from jail and Jaed had just used her Red Miles.
 ---
 Track: Unite Synchronization (Revised Edition)
+Bandcamp Track ID: 2221170300
 Artists:
 - ft-rj
 Cover Artists:
@@ -1548,7 +1592,7 @@ Art Tags:
 Duration: 02:52
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/unite-synchronization-revised-edition
-- https://youtu.be/mJh85Yl9n-A
+- https://www.youtube.com/watch?v=mJh85Yl9n-A
 Referenced Tracks:
 - Unite Synchronization
 - The Next Episode (Radio Edit)
@@ -1710,6 +1754,7 @@ Commentary: |-
 ---
 Track: Sunrise
 Directory: sunrise-9
+Bandcamp Track ID: 1100728875
 Artists:
 - Kusoro
 Cover Artists:
@@ -1721,7 +1766,7 @@ Art Tags:
 Duration: 03:14
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/sunrise
-- https://youtu.be/NR0ox5SbNQw
+- https://www.youtube.com/watch?v=NR0ox5SbNQw
 Referenced Tracks:
 - Sunsetter
 - Skaian Summoning
@@ -1734,11 +1779,12 @@ Commentary: |-
     I had fun messing with synths and then suddenly sunsetter happened
 
     <i>XenoZane:</i> (Artist)
-    im not an artist but its fun to mess with some of gimp's default brushes.  if that jhon looks good its because he was basically traced from the [[track:conclude|conclude]] art.
+    im not an artist but its fun to mess with some of gimp's default brushes.  if that jhon looks good its because he was basically traced from the [[conclude]] art.
 Lyrics: |-
     [Nonsense Vocaloid syllables]
 ---
 Track: Fly Me To The Elevator
+Bandcamp Track ID: 722588364
 Artists:
 - webdiings
 Cover Artists:
@@ -1750,7 +1796,7 @@ Referenced Artworks:
 Duration: 00:51
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/fly-me-to-the-elevator
-- https://youtu.be/XZN-EyUV2ic
+- https://www.youtube.com/watch?v=XZN-EyUV2ic
 Referenced Tracks:
 - Fly Me To The Elevator (Full)
 Sampled Tracks:
@@ -1763,6 +1809,7 @@ Commentary: |-
     eva memes
 ---
 Track: Admiring The Nexus
+Bandcamp Track ID: 1820993167
 Artists:
 - Ragzilla
 Cover Artists:
@@ -1770,7 +1817,7 @@ Cover Artists:
 Duration: 00:49
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/admiring-the-nexus
-- https://youtu.be/Sfcllah2YcM
+- https://www.youtube.com/watch?v=Sfcllah2YcM
 Commentary: |-
     <i>Ragzilla:</i> (Composer)
     I like space.
@@ -1779,6 +1826,7 @@ Commentary: |-
     I have no idea who schroder is but DAMN those are some cool wheals
 ---
 Track: The Elation of Elevation
+Bandcamp Track ID: 1120853153
 Artists:
 - NyashAlex
 Cover Artists:
@@ -1789,7 +1837,7 @@ Art Tags:
 Duration: 03:07
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/the-elation-of-elevation
-- https://youtu.be/WLTYhgkwWHA
+- https://www.youtube.com/watch?v=WLTYhgkwWHA
 Referenced Tracks:
 - Aggrieve
 - track:frost-vol6
@@ -1808,6 +1856,7 @@ Commentary: |-
     um.
 ---
 Track: Despoiled Dunes
+Bandcamp Track ID: 1747716276
 Artists:
 - Wights End
 Cover Artists:
@@ -1819,7 +1868,7 @@ Art Tags:
 Duration: 02:09
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/despoiled-dunes
-- https://youtu.be/tNpDT7_MOKc
+- https://www.youtube.com/watch?v=tNpDT7_MOKc
 Commentary: |-
     <i>Wights End:</i> (Composer)
     I was learning about how arabic and other traditional eastern music varies from the modern western music that I'm so used to hearing. I decided to try and take what I was learning and apply it to a wanderers themed song. I never actually used any of what I learned other than how it's supposed to sound and what types of instruments are used. I wanted to use a legitimate Maqam (a word use for a type of eastern music scale) but they were so complex and had too many rules for me to keep track of, so I didn't bother.
@@ -1828,6 +1877,7 @@ Commentary: |-
     i was like "hey, [[album:the-wanderers|wanderers]] chiptune-y thing!!! cool!!!!" and made this. i also realized that i completely fucking forgot basically all the exiles in canwc, so i basically just threw wv, pm, and the big man because i remembered them existing at some point in time as exiles. enjoy.
 ---
 Track: Creatrix
+Bandcamp Track ID: 2552838892
 Artists:
 - Cerulean
 Cover Artists:
@@ -1837,7 +1887,7 @@ Art Tags:
 Duration: 02:09
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/creatrix
-- https://youtu.be/4eUbbCr5AZU
+- https://www.youtube.com/watch?v=4eUbbCr5AZU
 Referenced Tracks:
 - Science Blaster
 - Flare
@@ -1853,6 +1903,7 @@ Commentary: |-
     oooooooooooooooooooooooooooooring.
 ---
 Track: STRIPE!!!!
+Bandcamp Track ID: 556270861
 Artists:
 - pizzagremlin
 Cover Artists:
@@ -1863,7 +1914,7 @@ Art Tags:
 Duration: 02:05
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/stripe
-- https://youtu.be/0tpHR_1z9x4
+- https://www.youtube.com/watch?v=0tpHR_1z9x4
 Commentary: |-
     <i>pizzagremlin:</i> (Composer)
     everyone keeps saying this is like pokemon but i dont see it
@@ -1872,6 +1923,7 @@ Commentary: |-
     I hope they see the pokemon now
 ---
 Track: it's Toby, somewhere ...
+Bandcamp Track ID: 1258722022
 Artists:
 - Shwan
 Cover Artists:
@@ -1881,7 +1933,7 @@ Art Tags:
 Duration: 02:32
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/its-toby-somewhere
-- https://youtu.be/Jt4XnGd0kUw
+- https://www.youtube.com/watch?v=Jt4XnGd0kUw
 Referenced Tracks:
 - It's Raining Somewhere Else
 - White
@@ -1896,6 +1948,7 @@ Commentary: |-
     <img src="media/misc/fat-husky-diagonal.png" width="144">
 ---
 Track: Break Battle
+Bandcamp Track ID: 3606919156
 Artists:
 - TirantBacon
 Cover Artists:
@@ -1906,7 +1959,7 @@ Art Tags:
 Duration: 01:23
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/break-battle
-- https://youtu.be/IpqScyeaSwk
+- https://www.youtube.com/watch?v=IpqScyeaSwk
 Commentary: |-
     <i>TirantBacon:</i> (Composer)
     I initially sang this song, improvising from the top of my head with random melodies being reached from my brain. While I was improvising I was recording it all in edison, and through whatever I came up with I transcribed all the good parts into a structured sequence. It's not the most "efficient" method of making music, but it certainly leads to interesting results :P
@@ -1919,6 +1972,7 @@ Commentary: |-
     i then got the wonderful idea to turn it into a strife scene so i made jhon commit a very bad crime of dadde reversel and i think it really shocked vrasky so hard, especially with the barrage of hams and whatnot
 ---
 Track: out of time
+Bandcamp Track ID: 1448631201
 Artists:
 - Kusoro
 Cover Artists:
@@ -1930,7 +1984,7 @@ Art Tags:
 Duration: 01:05
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/out-of-time
-- https://youtu.be/zZ5fNJs4N-s
+- https://www.youtube.com/watch?v=zZ5fNJs4N-s
 Referenced Tracks:
 - timeshit
 Commentary: |-
@@ -1941,6 +1995,7 @@ Commentary: |-
     When I first heard this song, it reminded me a lot of Metroid, so I decided to base the art on the final portion of Super Metroid where Samus has to escape from Zebes in a limited amount of time. I also wanted to draw some actual track art though so I ended up doing a pixel art image with the super metroid UI at the top. I really like the way Jef came out, but the image as a whole doesn't look that great due to poor balancing of the elements in the frame. Unfortunately I don't think I can fix that without completely redoing the image.
 ---
 Track: Clockwork Melodica
+Bandcamp Track ID: 1166915097
 Artists:
 - Legitimoose
 Cover Artists:
@@ -1950,7 +2005,7 @@ Art Tags:
 Duration: 00:35
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/clockwork-melodica
-- https://youtu.be/KYGSBPqrmmo
+- https://www.youtube.com/watch?v=KYGSBPqrmmo
 Referenced Tracks:
 - Clockwork Melody
 Commentary: |-
@@ -1961,6 +2016,7 @@ Commentary: |-
     Jhon is really pouring his soul into that melodica.
 ---
 Track: Cool and New Funky Beat (Feat. Devious)
+Bandcamp Track ID: 3828750955
 Artists:
 - Rom M
 Cover Artists:
@@ -1972,7 +2028,7 @@ Art Tags:
 Duration: 02:28
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/cool-and-new-funky-beat-feat-devious
-- https://youtu.be/9ORGhG0BZsg
+- https://www.youtube.com/watch?v=9ORGhG0BZsg
 Commentary: |-
     <i>Rom M:</i> (Composer)
     Alright, so a long time ago in april, I composed a little loop in the Phone version of FL, now, the loop was awfully off beat. So I took it to the computer, bam. song.
@@ -1984,8 +2040,9 @@ Commentary: |-
     <img src="media/misc/cool-and-new-funky-beat-muscles.png" width="300">
 ---
 Track: Momi (Piano)
+Bandcamp Track ID: 2399941147
 Artists:
-- Nicholas Nakano
+- Viridian
 Cover Artists:
 - yazshu
 Art Tags:
@@ -1995,18 +2052,19 @@ Art Tags:
 Duration: 02:50
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/momi-piano
-- https://youtu.be/Ky20KK2kdWI
+- https://www.youtube.com/watch?v=Ky20KK2kdWI
 Referenced Tracks:
 - 'Main Theme (The Legend of Zelda: Breath of the Wild)'
 - Mother
 Commentary: |-
-    <i>Nicholas Nakano:</i> (Composer)
+    <i>Viridian:</i> (Composer)
     it's not snowman for the last fucking time AAAAAAAAAAaaaaaaaa
 
     <i>yazshu:</i> (Artist)
     buenos dias
 ---
 Track: I Miss You
+Bandcamp Track ID: 2642509535
 Artists:
 - Kusoro
 Cover Artists:
@@ -2014,7 +2072,7 @@ Cover Artists:
 Duration: 04:15
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/i-miss-you
-- https://youtu.be/D-pwsecrBqw
+- https://www.youtube.com/watch?v=D-pwsecrBqw
 Commentary: |-
     <i>Kusoro:</i> (Composer)
     I challenged myself to make a song out of every earthbound soundfont sample and lost my sanity around 3 minutes in
@@ -2023,6 +2081,7 @@ Commentary: |-
     simple painting of the wrong character
 ---
 Track: This song was made 30 seconds after the deadline so please have s*x with me.
+Bandcamp Track ID: 2474758956
 Artists:
 - WHATISLOSTINTHEMINES
 Cover Artists:
@@ -2030,7 +2089,7 @@ Cover Artists:
 Duration: 00:15
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/this-song-was-made-30-seconds-after-the-deadline-so-please-have-s-x-with-me
-- https://youtu.be/PSykVxUZjME
+- https://www.youtube.com/watch?v=PSykVxUZjME
 Commentary: |-
     <i>WHATISLOSTINTHEMINES:</i> (Composer)
     :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^) :^)
@@ -2042,6 +2101,7 @@ Commentary: |-
     ok so its 30 seconds after the deadline and clearly whatis is getting his s*x on judging by those underwear
 ---
 Track: 24x SHOWDOWN COMBO
+Bandcamp Track ID: 391653050
 Artists:
 - Wheals
 Cover Artists:
@@ -2074,7 +2134,7 @@ Art Tags:
 Duration: 04:10
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/24x-showdown-combo
-- https://youtu.be/4a3S8cI9EKc
+- https://www.youtube.com/watch?v=4a3S8cI9EKc
 Referenced Tracks:
 - -3x piano solo
 - Derse Dreamers
@@ -2090,6 +2150,7 @@ Commentary: |-
     Wheals' idea for this art was to make CANWC versions of scenes in every flash each song plays in, so I painstakingly redrew (read: pasted together images and poorly retraced) 24 different scenes from Homestuck, except for a few flashes that had an exact CANWC equivalent where I just stole a screenshot from the flash. Even though I barely actually drew anything (I can't draw to save my life), I'm legitimately proud of this art. Making a Fresh Jimmy version of the FreshJamz logo has to be my best accomplishment yet.
 ---
 Track: Nobody kn"O"ws
+Bandcamp Track ID: 1657806811
 Artists:
 - Ragzilla
 Cover Artists:
@@ -2099,7 +2160,7 @@ Art Tags:
 Duration: 03:58
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/nobody-knows
-- https://youtu.be/G-A5xTtf2YU
+- https://www.youtube.com/watch?v=G-A5xTtf2YU
 Commentary: |-
     <i>Ragzilla:</i> (Composer)
     I wanted to get like a Hotline Miami 80s theme for this one, with a mix of some modern sounds. I called it nobody knows because it sounds like a level in a game where you finally reveal like a big character or something, and thet last like 5 seconds you finally get to see the character.
@@ -2110,6 +2171,7 @@ Commentary: |-
 Track: Downwards
 Directory: downwards-canmt
 Always Reference By Directory: true
+Bandcamp Track ID: 1354359398
 Artists:
 - StarlightCalliope
 Cover Artists:
@@ -2120,7 +2182,7 @@ Art Tags:
 Duration: 04:35
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/downwards
-- https://youtu.be/FhtrQuWxfk0
+- https://www.youtube.com/watch?v=FhtrQuWxfk0
 Referenced Tracks:
 - Upward Movement (Dave Owns)
 - End of the world
@@ -2185,11 +2247,12 @@ Commentary: |-
     <i>StarlightCalliope:</i> (Composer)
     Dear god, where do I even start talking about this song? As I’m pretty darn sure you can tell based on both the title, theme, and general feel of the song, this song is intended to be a, “Descend-like,” medley for Cool and New Webcomic. It’s taken a long time to finish working on, (300 hours and work on it since January!!), but I am honestly really proud of how this song turned out. In the song, I referenced... about 44 different songs? Primarily songs released by this very Cool and New Music Team, with a decent bit of songs coming from the Homestuck Music Team, and one reference to a song from the, “[[album:weird-puzzle-tunes|Weird Puzzle Tunes]],” album.
 
-    I think one of my favourite things about this, at least in terms of composing, was setting up specific musical ideas/motifs (and that’s the regular use of the term motif, not leitmotif/reference you fricks) and capitalizing on those ideas/motifs throughout the song. One of the most key ideas to the song as a whole, that’s rather integral to it feeling as fast as it does in certain sections, is the use of 32nd notes during portions using Synths. This is first set up during the Moshi Moshi section, and I used this repeatedly in the song both as a way to build tension and keep the listener engaged, and to add an extra bit of cohesivness to the piece as a whole. Repeating references/ideas is another method I used. Such as ending the song the same way it started, with this weird synthy thing from Final Fantasy 6 that has a bunch of delay on it playing a chord. I started the song using an E Minor chord using that thing, and ended the song on a big resolution using an E Major chord. Another example of this was through starting the song off using the same clocks that were used in [[track:cascante|Cascante]], and ending the song with those same clocks. (Albiet, it’s the end of the main part of the song, before the [[Penumbra Phantasm|Penumbra]]-esque bit on the piano with the Horrorterror noises.)
+    I think one of my favourite things about this, at least in terms of composing, was setting up specific musical ideas/motifs (and that’s the regular use of the term motif, not leitmotif/reference you fricks) and capitalizing on those ideas/motifs throughout the song. One of the most key ideas to the song as a whole, that’s rather integral to it feeling as fast as it does in certain sections, is the use of 32nd notes during portions using Synths. This is first set up during the Moshi Moshi section, and I used this repeatedly in the song both as a way to build tension and keep the listener engaged, and to add an extra bit of cohesivness to the piece as a whole. Repeating references/ideas is another method I used. Such as ending the song the same way it started, with this weird synthy thing from Final Fantasy 6 that has a bunch of delay on it playing a chord. I started the song using an E Minor chord using that thing, and ended the song on a big resolution using an E Major chord. Another example of this was through starting the song off using the same clocks that were used in [[Cascante]], and ending the song with those same clocks. (Albiet, it’s the end of the main part of the song, before the [[Penumbra Phantasm|Penumbra]]-esque bit on the piano with the Horrorterror noises.)
 
     Honestly, this track is by and far the song that I’ve put the most effort into out of everything that I’ve tried to make thus far, and I really am proud of it. Although, I do feel like the mixing is a tad lacklustre and there’s literally no mastering. I suppose this shows that I probably should try to improve in terms of Production, though according to a decent portion of the team I am fairly good at Composition, as based on this piece. Really, I am happy with it, and I’m glad to have finally made a song for a main album, as this is my first time doing so. I really hope you folks enjoy the song as much as I enjoyed composing it! :)
 ---
 Track: Nakkin' Ned's Nice Naks
+Bandcamp Track ID: 3365546817
 Artists:
 - Interrobang
 Contributors:
@@ -2197,13 +2260,13 @@ Contributors:
 - cookiefonster (vocals)
 - Cerulean (vocals)
 - ostrichlittledungeon (vocals)
-- Nicholas Nakano (vocals)
+- Viridian (vocals)
 - WHATISLOSTINTHEMINES (vocals)
 - GoomFloops (vocals)
 - pizzagremlin (vocals)
 - Makin (vocals)
 - ft-rj (vocals)
-- Discfortune (vocals)
+- Cryptanark (vocals)
 - Cecily Renns (vocal)
 Cover Artists:
 - Makin
@@ -2212,7 +2275,7 @@ Art Tags:
 Duration: 02:22
 URLs:
 - https://coolandnewwebcomic.bandcamp.com/track/nakkin-neds-nice-naks
-- https://youtu.be/_-ssv7Ngr9A
+- https://www.youtube.com/watch?v=_-ssv7Ngr9A
 Referenced Tracks:
 - Roustabout (Bassnectar Remix)
 - Buy NAK Sell DOOF
@@ -2225,7 +2288,7 @@ Lyrics: |-
     (MONEYYYYY) (Here we go, money talks) (HERE COMES THE MONEY)
     (UH OH, DID SOMEONE SAY KNAAAAAAAAAAAA...)
 Commentary: |-
-    <i>Discfortune:</i> (Vocalist)
+    <i>Cryptanark:</i> (Vocalist)
     Nak
 
     <i>ft-rj:</i> (Vocalist)
@@ -2237,14 +2300,14 @@ Commentary: |-
     <i>Interrobang:</i> (Composer)
     I actually made quite a few songs between [[album:v8lume|volumes 8]] and 9, but the ones that werent used in [[album:intermishin|Intermishin]] or [[album:jpeg|JPEG]] had the weird problem of getting onto [[album:lofam4|LOFAM]], and werent that CANWC related anyway, so I decided to just revoke them from this project. In their place, I wanted something that was firmly rooted in CANWC, and what bette than a song about everyone’s favorite Act 4 walkaround character, Nakkin’ Ned? Many of the parts of this song were taken from the Bassnectar remix of Beats Antique’s “Roustabout” (go listen to it), and many of the other elements were fittingly inspired by Genesis Frog’s “Buy NAK Sell DOOF”. Thanks to everyone who supplied me with naks (I had so many i didnt even have to record myself), and especially those who went above and beyond, namely [[artist:ft-rj|underscore’s]] UN Owen Was Her? naks and [[artist:cecily-renns|JohnJRenns’]] nak soundfont. Naknaknaknak!
 ---
-Section: Bonus Tracks
+Aside Section: Bonus tracks
 ---
 Track: Of Orchids and Roses (Full)
 Artists:
-- Nicholas Nakano
+- Viridian
 Duration: 05:09
 URLs:
-- https://youtu.be/SOD_MoqZWkc
+- https://www.youtube.com/watch?v=SOD_MoqZWkc
 Referenced Tracks:
 - Aggrieve
 - Endless Climb
@@ -2254,16 +2317,16 @@ Referenced Tracks:
 ---
 Track: The Souns of Justis (Full)
 Artists:
-- Nicholas Nakano
+- Viridian
 Duration: 03:37
 URLs:
-- https://youtu.be/HpCPoz_4xM0
+- https://www.youtube.com/watch?v=HpCPoz_4xM0
 Referenced Tracks:
 - Versus
 - Terezi's Theme
 - justice must be a serve
 - Heir Conditioning
-- Pursuit - Corner the Culprit
+- Pursuit - Corner the Culprit (DS)
 # Sampled Tracks:
 # - oblivion guards
 Lyrics: |-
@@ -2278,7 +2341,7 @@ Artists:
 - webdiings
 Duration: 01:42
 URLs:
-- https://youtu.be/TT7Ta0cEgUo
+- https://www.youtube.com/watch?v=TT7Ta0cEgUo
 Referenced Tracks:
 - Fly Me To The Moon
 - Elevatorstuck
