@@ -1664,6 +1664,7 @@ Changes: |-
     <details><summary><b>Toggle Name & Directorylog</b> (general changes)</summary>
     - fixed [[track:intermission-on-repeat]] using album download name, "On Repeat (Intermission)", instead of Bandcamp name (thanks, Lilith!)
     - fixed [[track:intermission-beyond-the-wall]] using album download name, "Beyond the Wall (Intermission)", instead of Bandcamp name (thanks, Lilith!)
+    - fixed [[track:i-dont-even-do-the-music-anymore-thank-god]] being named "I Guess I Do Other Stuff Now Too" (thanks to an emailer and Whisper!)
     - fixed [[track:cats-toby-fox]] being named "Cats" (thanks, Erase, Lan!)
     - fixed [[track:catscratch]] being named "Catscratch" (capitalized; thanks, Lan!)
     - fixed [[track:do-the-homestuck-demo]] being named "Do the Homestuck" (thanks, Lan!)
@@ -1693,6 +1694,7 @@ Changes: |-
     - changed directory of [[track:fire-forget-induction]] from `fire-forget` to `fire-forget-induction`
     - changed directory of [[track:audacity]] from `audacity-svix` to `audacity`
     - changed directory of [[track:scientific-method]] from `scientific-method-omegalodon` to `scientific-method`
+    - changed directory of [[track:i-dont-even-do-the-music-anymore-thank-god]] from `i-guess-i-do-other-stuff-now-too` to `i-dont-even-do-the-music-anymore-thank-god`
     - changed directories of all tracks across [[album:deltarune-ch1-ost]] and [[album:deltarune-ch2-ost]] to be suffixed `-ch1` and `-ch2` respectively; previous directories now used across [[album:deltarune-soundtrack]]
     - changed directory of [[track:familiar-unbeatable-demo-tapes]] from `familiar-unbeatable` to `familiar-unbeatable-demo-tapes`
     - changed directory of [[track:waiting-unbeatable-demo-tapes]] from `waiting-unbeatable` to `waiting-unbeatable-demo-tapes`
