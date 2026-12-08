@@ -10,6 +10,14 @@ URLs:
 - https://music.apple.com/album/bittersweet/1590580437
 Cover Artists:
 - REVERIEQUE
+Art Tags:
+- Jamie Paige
+- Bird (Jamie Paige)
+- Cat (Jamie Paige)
+- Jellyfish (Jamie Paige)
+- Pony (Jamie Paige)
+- Shrimp (Jamie Paige)
+- Snake (Jamie Paige)
 Color: '#ea3386'
 Groups:
 - Jamie Paige
@@ -166,9 +174,12 @@ URLs:
 - https://www.youtube.com/watch?v=JrBOCt4D7FM
 - https://open.spotify.com/track/1gDoymD0iff6FTMmuxIEpp
 - https://music.apple.com/album/asemic-speech-feat-telebasher/1590580437?i=1590580440
-Cover Artists:
-- REVERIEQUE
-Cover Art File Extension: png
+Track Artwork:
+  Artists:
+  - REVERIEQUE
+  File Extension: png
+  Tags:
+  - Jamie Paige
 Lyrics: |-
     (Fuck, what am I?)
 
