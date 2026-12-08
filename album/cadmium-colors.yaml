@@ -11,11 +11,22 @@ URLs:
 - https://music.apple.com/album/cadmium-colors-single/1759251259
 Cover Artists:
 - REVERIEQUE
+Cover Artwork:
+- {}
+- Label: Crying variant
+  Directory: crying
+  Attach Above: true
+  Source: >-
+    [Tumblr](https://reverieque.tumblr.com/post/782571574620536832/cadmium-colours-extra-versions-where-shes-crying)
+- Label: Smiling variant
+  Directory: smiling
+  Attach Above: true
+  Source: >-
+    [Tumblr](https://reverieque.tumblr.com/post/782571574620536832/cadmium-colours-extra-versions-where-shes-crying)
 Color: '#f88008'
 Groups:
 - Jamie Paige
 - Beyond
-Cover Art File Extension: jpg
 Wallpaper File Extension: png
 Wallpaper Artists:
 - REVERIEQUE
