@@ -97,7 +97,8 @@ Exclude From Other Group Album Summaries: true
 Description: |-
     Organizational "albums" for grouping tracks that have been referenced by other tracks or featured in flashes and games. Though these aren't real album releases, they contain lots of interesting music and media that have become part of Homestuck's musical landscape!
 ---
-Category: Fan-musician groups
+Category: Fanmusic Groups
+Collapse Groups In Album Sidebars: true
 Color: '#ffec14'
 ---
 Group: Casual Sunday
@@ -286,7 +287,8 @@ Series:
   - 'Bee-forus: Seatbelt Safebee'
   - 『H☯MESTUCK VAP☯RWAVE 2016 RUH-RUH-RUH-ＲＥＭＩＸ』アンドレア・ヒューシー・グーグル翻訳
 ---
-Category: Solo musicians
+Category: Solo Musicians
+Collapse Groups In Album Sidebars: true
 Exclude Groups From Other Group Album Summaries: true
 Color: '#fc9003'
 ---
@@ -542,7 +544,6 @@ Series:
   - Gate
   - x over y
   - Haruspex OST
-  - Flowers of Evil
   - Electricity
   - Chips & Bits vol. 1
   - What a Shame!
@@ -881,6 +882,7 @@ Series:
   - made up yume nikkis
 - Name: More miscellanenous material
   Albums:
+  - album:halloween-hammering
   - album:unused-undertale-songs
   - album:deltarune-status-update-sept-2022
   - album:deltarune-ch3-status-update
@@ -979,8 +981,9 @@ Series:
 Description: |-
     Death/black metal artist known under many aliases, with their "Highblood" project being entirely focused on Homestuck's purple caste.
 ---
-Category: Fandom projects
+Category: Fandom Projects
 Use Groups For Dividing Reference Lists: true
+Collapse Groups In Album Sidebars: true
 Color: '#c466ff'
 ---
 Group: Act Omega
@@ -1223,8 +1226,9 @@ Description: |-
     <hr class="split">
     Mainly based on the MSPA conjunction tumblr based fan-adventures "Malbent" and "Glitchedstuck".
 ---
-Category: Projects beyond Homestuck
+Category: Projects Beyond Homestuck
 Use Groups For Dividing Reference Lists: true
+Collapse Groups In Album Sidebars: true
 Color: '#32c7fe'
 ---
 Group: Oceanfalls
@@ -1352,7 +1356,9 @@ Series:
   - album:deltarune-ch2-rejected-tracks
   - album:undertale-deltarune-newsletter-winter-2025
 ---
-Category: Video game franchises
+Category: Video Game Franchises
+Use Groups For Dividing Reference Lists: true
+Collapse Groups In Album Sidebars: true
 Exclude Groups From Other Group Album Summaries: true
 Color: '#f5fc8e'
 ---

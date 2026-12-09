@@ -25,8 +25,6 @@ Commentary: |-
     Mindmix versions are actually remakes & remixes of unused OST tracks i did since 2020, also with some mixes of my other projects like solo one.
     Includes some bonus tracks that would not appear ingame.
 ---
-Section: Main album
----
 Track: Main Menu Theme
 Suffix Directory: true
 Bandcamp Track ID: 1437630785
@@ -147,16 +145,11 @@ Duration: 01:58
 URLs:
 - https://dvojka.bandcamp.com/track/silly-billy
 ---
-Section: Bonus tracks
+Aside Section: Bonus tracks
 ---
 Track: Deliverance
 Suffix Directory: true
 Always Reference By Directory: true
-Additional Names:
-- Name: >-
-    Deliverance (BONUS)
-  Annotation: >-
-    [Bandcamp](https://dvojka.bandcamp.com/track/deliverance-bonus)
 Bandcamp Track ID: 1790486100
 Duration: 03:23
 Referenced Tracks:
@@ -165,22 +158,12 @@ URLs:
 - https://dvojka.bandcamp.com/track/deliverance-bonus
 ---
 Track: Grey Flags of Horizon
-Additional Names:
-- Name: >-
-    Grey Flags of Horizon (BONUS)
-  Annotation: >-
-    [Bandcamp](https://dvojka.bandcamp.com/track/grey-flags-of-horizon-bonus)
 Bandcamp Track ID: 1354996836
 Duration: 03:33
 URLs:
 - https://dvojka.bandcamp.com/track/grey-flags-of-horizon-bonus
 ---
 Track: RPE
-Additional Names:
-- Name: >-
-    RPE (BONUS)
-  Annotation: >-
-    [Bandcamp](https://dvojka.bandcamp.com/track/rpe-bonus)
 Bandcamp Track ID: 2895791713
 Duration: 02:20
 URLs:

@@ -136,8 +136,6 @@ Wallpaper Style: 'opacity: 0.75;'
 Wallpaper File Extension: png
 Track Art File Extension: png
 ---
-Section: Main album
----
 Track: Crustacean
 Bandcamp Track ID: 1640340697
 Duration: 1:31
@@ -737,9 +735,9 @@ Commentary: |-
 
     is there anything i can do to change your mind?
 ---
-Section: Bonus tracks
+Aside Section: Bonus tracks
 Description: >-
-    [[track:the-thirteenth-hour]], [[track:theme]], and [[track:walls-covered-in-blood-dx]] were "super-secret hidden bonus tracks" on Bandcamp. The remaining bonus tracks were listenable online.
+    [[track:the-thirteenth-hour]], [[track:theme]], and [[track:walls-covered-in-blood-dx]] are "super-secret hidden bonus tracks" on Bandcamp, exclusive to the album download.
 ---
 Track: The Thirteenth Hour
 Duration: 2:10
@@ -809,11 +807,6 @@ Commentary: |-
     (The track art anthology for Alternia didn't include a fanart for this track.)
 ---
 Track: Spider's Claw
-Additional Names:
-- Name: >-
-    Spider's Claw (Bonus)
-  Annotation: >-
-    [Bandcamp](https://homestuck.bandcamp.com/track/spiders-claw-bonus)
 Bandcamp Track ID: 423084504
 Duration: 0:37
 URLs:
@@ -860,13 +853,14 @@ Commentary: |-
     I'm also sure she has a different track if you fight her as a boss. Why don't you think about what that would sound like instead, little boy?
 
     bluh bluh mwuh mwuh
+
+    <i>Toby Fox:</i> ([Q&A with Toby Fox](https://homestuckreplay.com/post/801498796973539328/qa-with-toby-fox-november-2010), 11/24/2010-11/28/2010)
+
+    > Is Spider’s Claw as it is in the Alterniabound OST finished, or can we look forward with glee to a slightly longer one in an eventual later album? It’s only one of the best songs ever, so inquiring minds want to know. (Literally plural on the 'minds’ part, other fans put me up to asking this as well.)
+
+    I will be extending Spider’s Claw again when there is a good opportunity for it, even if it takes until, like, the last album and someone to play live guitar. It is definitely one of the best 30 seconds I’ve ever made.
 ---
 Track: Staring
-Additional Names:
-- Name: >-
-    Staring (Bonus)
-  Annotation: >-
-    [Bandcamp](https://homestuck.bandcamp.com/track/staring-bonus)
 Bandcamp Track ID: 272189309
 Duration: 1:21
 URLs:
@@ -908,11 +902,6 @@ Commentary: |-
     This track is kind of hilarious in retrospect, after seeing what Equius has become. He really needs a nice manly abusive wifebeaterly wrestling theme with a lot of highfalutin' harpsichord sensibilities, you know what I mean? I do. Watch out.
 ---
 Track: Keepers
-Additional Names:
-- Name: >-
-    Keepers (Bonus)
-  Annotation: >-
-    [Bandcamp](https://homestuck.bandcamp.com/track/keepers-bonus)
 Bandcamp Track ID: 824475154
 Duration: 1:55
 URLs:
@@ -958,9 +947,6 @@ Commentary: |-
     (I also told my mom that. She believed me.)
 ---
 Track: Theme
-Additional Names:
-- Name: Theme (Bonus)
-  Annotation: album download
 Duration: 1:28
 URLs:
 - https://www.youtube.com/watch?v=S2Pr-_j0qcc
@@ -1006,9 +992,6 @@ Commentary: |-
     the sad story of some kids. Made when I was rather inexperienced and I didn't put too much effort into this arrangement, but is still my favorite theme I've written. arranged rather fantasically later by Beatfox as [["Alternia."]]
 ---
 Track: Walls Covered in Blood DX
-Additional Names:
-- Name: Walls Covered in Blood DX (Bonus)
-  Annotation: album download
 Duration: 2:01
 URLs:
 - https://www.youtube.com/watch?v=WPqca-NWV2k

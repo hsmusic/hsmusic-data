@@ -21,8 +21,6 @@ Groups:
 - Deconreconstruction
 - Fandom
 ---
-Section: Main album
----
 Track: Sunrise
 Suffix Directory: true
 Artists:
@@ -428,15 +426,10 @@ URLs:
 - https://vasterror.bandcamp.com/track/ultima-hoc-fatum-2
 - https://www.youtube.com/watch?v=XRu_e_XNv_g
 ---
-Section: Bonus track
+Aside Section: Bonus track
 ---
 Track: Gone
 Suffix Directory: true
-Additional Names:
-- Name: >-
-    BONUS: Gone
-  Annotation: >-
-    [Bandcamp](https://web.archive.org/web/20190323171648/https://vasterror.bandcamp.com/album/vast-error-vol-3)
 Artists:
 - WHATISLOSTINTHEMINES
 Duration: 02:34

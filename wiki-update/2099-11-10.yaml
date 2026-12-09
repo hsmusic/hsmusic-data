@@ -5,12 +5,7 @@ Date: November 10, 2099
 ---
 Section: site changes
 Changes: |-
-    - added basic support for styling albums as "singles"
-        - gets rid of the album page completely (which redirects to the first track)
-        - hides the track list, if the single only has one track, and cuts the "track list" heading if it has two or more
-        - hides the track name in the nav bar, if the single only has one track
-        - presents groups in their full view in the sidebar and nav bar
-        - essentially a custom presentation, so these are still treated like any other album within various parts of the wiki, pending progressively tighter integration
+    - added support for styling albums as singles, replacing the `/album/` page with a redirect to the first track; tuning presentation within the track pages, in [[listing:albums/by-tracks|"Albums - by Tracks"]] and [[listing:tracks/with-multiple-releases|"Tracks - with Multiple Releases"]], in "also released as a single" lines, and in search results; and marking singles filterable in the [[group-gallery:fandom]] and [[group-gallery:beyond]] gallery pages
     - added "music videos" feature, which covers music videos of course, with support also for lyric videos, live performances, etc; currently applied across [[group:michael-guy-bowman]] discography, [[group:canmt]] discography, community listening streams, album trailers, and various tracks all around the wiki
     - added "by series" view to group gallery pages, which presents albums within their series instead of a single chronological grid; "by date" remains the default view
     - added "previously featured tracks" field for flashes, which lists tracks that were at a previous time in the flash, but aren't any longer; generally used for removed and replaced material, like in [[flash:338]]
@@ -23,6 +18,21 @@ Changes: |-
         - added support for rotating tiles, which follow a sequence of album week by week, and randomized tiles, which randomly show a different album each week
         - at the moment split about half between team albums and solo releases; the album pool is set by hand, so it'll definitely vary with later updates
     - reworked [[update-index:-|the changelog]] to be one page per update, grouped per main update
+    - revised the search feature, across the board:
+        - added buttons to filter sidebar search results by kind (ex. tracks, albums, artists); chosen filter is preserved between consecutive searches; typing the kind you're looking for, e.g. searching "toby artist", still works too
+        - added a link in the search box to return to where you started your search, regardless if you've since navigated further
+        - added [[media:misc/changelog/search-track-scope-headings.png|headings]] to label each scope of tracks and releases (mainly [[group:official]], [[group:fandom]], and [[group:beyond]], but also some particular albums like [[album:unreleased-tracks]] and [[album:more-from-the-music-team]])
+        - added [[media:misc/changelog/search-kind-dividing-lines.png|dividing lines]] between different kinds of results; all artists, then all groups, then all art tags, then all flashes, then all tracks and releases
+        - added "attached search results" so tracks show [[media:misc/changelog/attached-results-karkat-flash.png|the Homestuck flashes they're used in]], and "archetype" art tags show [[media:misc/changelog/attached-results-damara-tag.png|all the tags they group together]]
+        - made the search database generally not mandate typing out the *entire* word (so "crystal" has [[media:misc/changelog/search-forward-fuzz.png|a lot more matches]]) - unless you enclose those words in quotation marks, which also checks [[media:misc/changelog/search-verbatim-word-order1.png|word]] [[media:misc/changelog/search-verbatim-word-order2.png|order]]
+        - made the search database *only* index on names (and only primary names at that - no additional names or artist aliases anymore), discarding previous hard-coded "interesting field combinations" which matched combinations such as name + art tags, name + artists, name + groups, but made the overall order of results unpredictable
+        - made the search database include secondary releases (generally rereleases) whose names differ from the main release, so searching "Predomination" comes up with results now
+        - made the search box disambiguate multiple tracks with the same name by showing which album each is from, e.g. [[track:light-vol5]] from [[album:homestuck-vol-5]] vs [[track:light-medium]] from [[album:medium]]
+    - revised the presentation of groups on album and track pages:
+        - besides the main [[group:official]], [[group:fandom]], [[group:beyond]] groups, all groups now appear as a collapsed element in the sidebar, fully colorized to draw attention and shorter as to not take as much room and overcrowd the album's own individual presentation ([[media:misc/changelog/groups-in-album-sidebar-old.png|old]], [[media:misc/changelog/groups-in-album-sidebar-new.png|new]])
+        - clicking anywhere in the bar for the main group [[media:misc/changelog/group-in-album-sidebar-expanded.png|expands]] or collapses it as well as any attached series; expanded, these show the usual details, including description, visit links, and release chronology
+        - navigating between pages (besides the homepage) leaves expanded group boxes open, so it's easy to follow chronology or hop between albums and the group page
+        - old "conjoined" appearance for groups on track page, where all groups were put in one sidebar box, is removed and replaced with just showing the regular interactive group boxes; on track pages all groups, including Official Discography, Fandom, Beyond, are collapsed, and appear beneath the track list, now following a divider line ([[media:misc/changelog/groups-in-track-sidebar-old.png|old]], [[media:misc/changelog/groups-in-track-sidebar-new.png|new]])
     - revised the presentation of credits on artist info pages:
         - annotations, meaning an artist's specific contribution, are now shown always at the end of the line, following a "—"
         - the "with other artists" stretch of text has been completely removed, since it typically just confused credited roles, and the most detailed information is always available on the track page
@@ -64,16 +74,6 @@ Changes: |-
     - added "referencing sources" section for track pages, which works the same as crediting sources, and includes citations or conversations which contextualize a track's listed references and samples
     - added "Needs Lyrics" field, and a corresponding [[listing:tracks/needing-lyrics|Tracks - which need Lyrics]] listing
     - added support to hide an album's duration, which makes that duration and the album's track count disappear most places, and excludes the album from the [[listing:albums/by-tracks|"Albums - by Tracks"]] and [[listing:albums/by-duration|"Albums - by Duration"]] listings
-    - added buttons to filter sidebar search results by kind (ex. tracks, albums, artists); chosen filter is preserved between consecutive searches; typing the kind you're looking for, e.g. searching "toby artist", still works too
-    - added "attached search results" so tracks show [[media:misc/changelog/attached-results-karkat-flash.png|the Homestuck flashes they're used in]], and "archetype" art tags show [[media:misc/changelog/attached-results-damara-tag.png|all the tags they group together]]
-    - added a link in the search box to return to where you started your search, regardless if you've since navigated further
-    - made the search database generally not mandate typing out the *entire* word (so "crystal" has [[media:misc/changelog/search-forward-fuzz.png|a lot more matches]]), unless you enclose those words in quotation marks... which is not *quite* the way 'verbatim' search is meant to work, but pretty close
-    - made the search database guess reasonably at group information for artists, so you can search "james official" and get three results (versus 15 or so for just "james"), or just the first letter or two of an artist's name, like "desynced r"
-    - made the search database include additional names, so searching "blind justice" comes up with results now
-    - made the search database include secondary releases (generally rereleases) whose names differ from the main release, so searching "Predomination" comes up with results now
-    - made the search database generally bring releases from [[group:official]] above releases from [[group:fandom]], [[group:fandom]] above [[group:beyond]], etc, provided the search results are matched for the same reasons
-    - made the search database show simple, name-only matches at the very top, instead of the bottom, and removed almost all "fancy" combinations of matchable metadata, so search results are usually much more predictable and sensible
-    - made the search box disambiguate multiple tracks with the same name by showing which album each is from, e.g. [[track:light-vol5]] from [[album:homestuck-vol-5]] vs [[track:light-medium]] from [[album:medium]]
     - added [[media:misc/changelog/art-tag-show-more.png|"show more"]] control on art tag info pages, showing a tag's "grandchildren" beyond the tags that directly fall under it
     - added tooltips to the "also released on" line on track info pages, so you can see how much earlier or later the other releases came, and know if the track is named differently between releases
     - made reference lists swap out tracks for an alternate release of the same track within the album you're currently viewing, ex. you can jump between [[track:showtime-piano-refrain-vol-1-4]] and [[track:showtime-original-mix-vol-1-4]] while staying in [[album:homestuck-vol-1-4]], now
@@ -136,12 +136,14 @@ Changes: |-
     - added [[album:cascade]] by [[group:tensei]]! (thanks, ruby, Jebb, Lan!)
     - added [[album:de-novo]] by [[artist:viixyz]]! (thanks, Jebb, Lan!)
     - added [[album:hs-bc-a1]] by [[artist:guffy]]! (thanks, <<Guffy:album data, presentation, track references, additional review>>, <<Lan:data review>>, plus <<ruby:track referencing help>>!)
-    - added [[album:tape-one]]! (thanks, Jebb, Madziko!)
+    - added [[album:tape-one]]! (thanks, Jebb, Madziko, LuCD!)
     - added [[album:perfectly-generic-album-chaoticcomposer]] by [[artist:chaoticcomposer]]! (thanks, Jebb, Lan!)
     - added [[album:in-absence-and-absolute-single]] by [[artist:spad3s]]! (thanks, Jebb!)
-    - added [[album:femcelstuck]] by [[artist:femcelbassmentdweller]]! (thanks, Jebb!)
     - added [[album:d-strider-vol-1]] and [[album:d-strider-vol-1-instrumentals]]! (thanks, Jebb!)
+    - added [[album:femcelstuck]] by [[artist:femcelbassmentdweller]]! (thanks, Jebb!)
+    - added [[album:fibrocystic-luetic-colectomy-of-yuri-goregorin]] by [[artist:flcoy]]! (thanks, Lan, LuCD!)
     - added [[album:at-the-mouse-and-the-lion]] by [[artist:gabriel-nezovic]]! (thanks, Lilith!)
+    - added [[album:halloween-hammering]] by [[group:toby-fox]]! (thanks, erase, Lan!)
     - added [[album:stray-cat-walkabout]] by [[artist:catboss]]! (thanks, Lilith!)
     - added [[album:make-music-throw-music]]! (thanks, Lilith!)
     - added [[album:discordia]] by [[group:james-dever]]! (thanks, Jebb!)
@@ -344,6 +346,7 @@ Section: other additions
 Changes: |-
     <!-- flash additions -->
     - added [[flash-act:beyond-canon]] flashes (thanks, vriska, Lan!)
+    - added [[flash-act:sburb-exe]] flashes (thanks, Lan, LuCD!)
     - added [[flash-act:vast-error]] flashes (thanks, Lilith!)
     - added [[flash:6943]] (thanks, Meulanie, Lavender!)
     - added [[flash:7823]] (thanks, AirPrime, Lilith!)
@@ -402,6 +405,7 @@ Changes: |-
     - added 2011 portfolio commentary to [[track:black]], [[track:sunsetter]], [[track:theme]], [[track:a-tender-moment]], [[track:karkats-theme]], [[track:darling-kanaya]], [[track:eridans-theme]], [[track:killed-by-br8k-spider]], [[track:catapult-capuchin]], [[track:earthsea-borealis]], [[track:mayor-maynot]], [[track:judgment-day]], [[track:do-the-homestuck-demo]], and [[track:lets-read-a-webcomic]] (thanks to an emailer and Lan!)
     - added Tumblr commentary ([[artist:toby-fox]], 2013) to [[track:sunsetter]] (thanks, Erase, Lan!)
     - added Tumblr commentary ([[date:12/4/2011]]) to [[track:frost-vol6]] (thanks, Lan!)
+    - added Q&A commentary (November 2010) to [[track:umbral-ultimatum]], [[track:atomyk-ebonpyre]], [[track:black]], [[track:descend]], [[track:spiders-claw]], [[track:gaia-queen]], [[album:homestuck-vol-5]], [[album:the-felt]], [[album:the-baby-is-you]], and [[track:penumbra-phantasm]] (thanks, Alice, Celeste, Lavender, Lan!)
     - added Tumblr commentary ([[artist:kendle-iulus]]) to [[track:riches-to-ruins-movements-i-and-ii]] (thanks, Lilith!)
     - added Tumblr commentary ([[artist:splatterfilm]]) to [[track:violet-prince]] (thanks, Lilith!)
     - added Tumblr commentary ([[artist:elisa-mccabe]], [[date:1/18/2012]]) to [[track:emerald-terror]] (thanks, Lilith!)
@@ -418,6 +422,7 @@ Changes: |-
     - added Tumblr commentary ([[date:5/26/2011]]) to [[track:three-in-the-morning-aftermath]] (thanks, Mixolydian, Lan!)
     - added Tumblr commentary ([[artist:clark-powell]], [[artist:marcy-nabors]], [[artist:thomas-ferkol]]) to [track:lancer]] (thanks, Lilith, Lan!)
     - added Tumblr commentary ([[artist:nick-tucker]]) to [[track:noirscape]] (thanks, Lilith!)
+    - added Tumblr commentary ([[date:4/13/2021]], [[date:11/15/2014]], [[date:9/15/2016]]) to [[album:one-year-older]], [[track:unlabeled]], and [[track:flying-car]] (thanks, GameEymen, Killian, Lan!)
     - added Tumblr commentary across [[album:play-the-rain]] (thanks, Lilith, Lan!)
     - added Tumblr commentary to [[track:sburban-genesis-lofam2]] ([[album:lofam2]]) (thanks, Lilith, Lan!)
     - added Tumblr commentary ([[artist:toby-fox]]) to [[album:cherubim]] (thanks, Mixolydian, Lan!)
@@ -473,6 +478,7 @@ Changes: |-
     <!-- background additions -->
     - added background to [[album:waiting-for-the-night-svix-mix]] (thanks, Jebb!)
     <!-- additional name additions -->
+    - removed additional names for bonus tracks ("(BONUS)", "[Bonus]", "(Bonus)" etc) across the wiki (thanks, Lan, Coral!)
     - added Japanese-release additional names across [[group:undertale-and-deltarune]] as well as [[artist:pokemon]] album releases (thanks, ruby!)
     - added additional names to tracks: (thanks, Lan, Jackie, Whisper, Lilith!)
         - across [[album:cookiefonsters-2016-famitracker-covers]] (Bandcamp, YouTube, SoundCloud)
@@ -505,6 +511,7 @@ Changes: |-
     - added FL Studio files by [[artist:pascal-van-den-bos]] to [[track:liquid-negrocity]], [[track:black]], [[track:savior-of-the-waking-world]], [[track:versus]], [[track:descend]], and [[track:MeGaLoVania]] (thanks, Pascal, Lan!)
     - added FL Studio files by [[artist:erase]] to [[track:versus]]! (thanks, Erase, Lan!)
     - added isolated stem and FL Studio files by [[artist:marigoldmusicgal]] to [[track:mspar-remember]] (thanks, MarigoldMusicGal, Lan, Coral!)
+    - added FL Studio files by [[artist:funnyusername]] to [[track:mspar-remember]] (thanks, funnyusername, Lavender, Lan)
     - added FL Studio files by [[artist:pascal-van-den-bos]] and [[artist:michael-frank]] to [[track:double-midnight]] (thanks, Pascal, Lan!)
     <!-- lyric additions -->
     - added booklet lyrics to [[track:eridans-theme]] (moved from artist commentary; thanks, Lan!)
@@ -810,6 +817,7 @@ Changes: |-
     - fixed [[track:720413]] ([[album:play-the-rain]] and [[album:lofam3]]) not referencing [[track:720413-2-4-2013]] (WIP; thanks, Lilith, Lan!)
     - fixed [[track:wanderers-vigil]] ([[album:play-the-rain]]) not referencing [[track:wanderers-vigil-6-25-2012]] (WIP; thanks, Lilith, Lan!)
     - fixed [[track:stalemate-play-the-rain]] ([[album:play-the-rain]]) not referencing [[track:stalemate-8-6-2012]] (WIP; thanks, Lilith, Lan!)
+    - fixed [[track:psychedelic-psychodelic]] not referencing [[track:vodka-mutiny]] (thanks, Ivy, Lan, Mixolydian!)
     - fixed [[track:irradiated-lofam2]] ([[album:lofam2]] and [[album:shenanigans-mspa]]) not referencing [[track:irradiated-original]] (original SoundCloud release; thanks, Lan, Lilith!)
     - fixed [[track:rise-of-the-denizens]] not sampling [[track:upward-movement-dave-owns]] in addition to referencing it, and referencing [[track:cascade]] instead of sampling [[track:savior-of-the-dreaming-dead-cascade-cut]] (thanks, Makin, Lan!)
     - fixed [[track:sburban-genesis-lofam2]] ([[album:lofam2]]) being listed as a rerelease of [[track:sburban-genesis]] ([[album:play-the-rain]]), instead of referencing it (thanks, Lan!)
@@ -1658,6 +1666,7 @@ Changes: |-
     <details><summary><b>Toggle Name & Directorylog</b> (general changes)</summary>
     - fixed [[track:intermission-on-repeat]] using album download name, "On Repeat (Intermission)", instead of Bandcamp name (thanks, Lilith!)
     - fixed [[track:intermission-beyond-the-wall]] using album download name, "Beyond the Wall (Intermission)", instead of Bandcamp name (thanks, Lilith!)
+    - fixed [[track:i-dont-even-do-the-music-anymore-thank-god]] being named "I Guess I Do Other Stuff Now Too" (thanks to an emailer and Whisper!)
     - fixed [[track:cats-toby-fox]] being named "Cats" (thanks, Erase, Lan!)
     - fixed [[track:catscratch]] being named "Catscratch" (capitalized; thanks, Lan!)
     - fixed [[track:do-the-homestuck-demo]] being named "Do the Homestuck" (thanks, Lan!)
@@ -1687,6 +1696,7 @@ Changes: |-
     - changed directory of [[track:fire-forget-induction]] from `fire-forget` to `fire-forget-induction`
     - changed directory of [[track:audacity]] from `audacity-svix` to `audacity`
     - changed directory of [[track:scientific-method]] from `scientific-method-omegalodon` to `scientific-method`
+    - changed directory of [[track:i-dont-even-do-the-music-anymore-thank-god]] from `i-guess-i-do-other-stuff-now-too` to `i-dont-even-do-the-music-anymore-thank-god`
     - changed directories of all tracks across [[album:deltarune-ch1-ost]] and [[album:deltarune-ch2-ost]] to be suffixed `-ch1` and `-ch2` respectively; previous directories now used across [[album:deltarune-soundtrack]]
     - changed directory of [[track:familiar-unbeatable-demo-tapes]] from `familiar-unbeatable` to `familiar-unbeatable-demo-tapes`
     - changed directory of [[track:waiting-unbeatable-demo-tapes]] from `waiting-unbeatable` to `waiting-unbeatable-demo-tapes`

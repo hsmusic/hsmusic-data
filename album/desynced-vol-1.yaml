@@ -24,8 +24,6 @@ Groups:
 - Desynced
 - Fandom
 ---
-Section: Main album
----
 Track: Sunrise
 Suffix Directory: true
 Bandcamp Track ID: 853524158
@@ -603,14 +601,9 @@ Commentary: |-
 
     [[track:the-beginning-of-something-really-excellent|Because it's just the beginning of something of something really excellent.]]
 ---
-Section: Bonus tracks
+Aside Section: Bonus tracks
 ---
 Track: Daughter (PX Tone)
-Additional Names:
-- Name: >-
-    [BONUS] Daughter (PX Tone)
-  Annotation: >-
-    [Bandcamp](https://desynced.bandcamp.com/track/bonus-daughter-px-tone)
 Artists:
 - Rowyn Berlan
 Duration: 2:18
@@ -627,11 +620,6 @@ Referenced Tracks:
 - track:daughter-desynced
 ---
 Track: Happy Anthem
-Additional Names:
-- Name: >-
-    [BONUS] Happy Anthem
-  Annotation: >-
-    [Bandcamp](https://desynced.bandcamp.com/track/bonus-happy-anthem)
 Artists:
 - Levc
 Duration: 1:32
