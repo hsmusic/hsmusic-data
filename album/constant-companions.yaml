@@ -691,11 +691,9 @@ Sampled Tracks:
 #- 'Think (About It)'
 - IllnessCraft
 - the patterns of clouds
-Cover Artists:
-- BEARVAMPS
-Art Tags:
-- GUMI (I Wish That I Could Fall)
-Cover Art File Extension: png
+Track Artwork:
+  Reuse From: album:i-wish-that-i-could-fall  # single
+  File Extension: png
 Music Videos:
 - Date: October 5, 2024
   URL: https://www.youtube.com/watch?v=FftLImzl1-k
@@ -890,17 +888,13 @@ Cover Artists:
 Art Tags:
   - Kasane Teto (Synthesizer V)
 Track Artwork:
-- {}
+- Reuse From: album:cadmium-colors
 - Label: Crying variant
   Directory: crying
-  Attach Above: true
-  Source: >-
-    [Tumblr](https://reverieque.tumblr.com/post/782571574620536832/cadmium-colours-extra-versions-where-shes-crying)
+  Reuse From: album:cadmium-colors
 - Label: Smiling variant
   Directory: smiling
-  Attach Above: true
-  Source: >-
-    [Tumblr](https://reverieque.tumblr.com/post/782571574620536832/cadmium-colours-extra-versions-where-shes-crying)
+  Reuse From: album:cadmium-colors
 Music Videos:
 - Date: July 27, 2024
   URL: https://www.youtube.com/watch?v=1U6qefKcOrg
