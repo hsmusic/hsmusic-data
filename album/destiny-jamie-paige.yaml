@@ -1,4 +1,5 @@
 Album: Destiny
+Directory: destiny-jamie-paige
 Style: single
 Artists:
 - Jamie Paige
@@ -19,6 +20,8 @@ Groups:
 Cover Art File Extension: png
 ---
 Track: Destiny
+Directory: destiny-jamie-paige
+Always Reference By Directory: true
 Contributors:
 - Marcy Nabors (mastering)
 Duration: 4:24
@@ -152,7 +155,7 @@ URLs:
 - https://open.spotify.com/track/56Tp8WEFsYWj0BYkqyGS2w
 - https://music.apple.com/album/destiny-marcy-nabors-remix/1444562186?i=1444562190
 Referenced Tracks:
-- Destiny
+- track:destiny-jamie-paige
 Lyrics: |-
     <i>penultimateApogee:</i> (wiki lyrics)
 
