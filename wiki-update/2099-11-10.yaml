@@ -480,7 +480,7 @@ Changes: |-
     <!-- additional name additions -->
     - removed additional names for bonus tracks ("(BONUS)", "[Bonus]", "(Bonus)" etc) across the wiki (thanks, Lan, Coral!)
     - added Japanese-release additional names across [[group:undertale-and-deltarune]] as well as [[artist:pokemon]] album releases (thanks, ruby!)
-    - added additional names to tracks: (thanks, Lan, Jackie, Whisper, Lilith!)
+    - added additional names to tracks: (thanks, Lan, Jackie, Whisper, Lilith, bit!)
         - across [[album:cookiefonsters-2016-famitracker-covers]] (Bandcamp, YouTube, SoundCloud)
         - across [[group:touhou-project]] (Japanese, streaming)
         - [[track:squiddle-march]] and [[track:dord-waltz]] (SoundCloud)
@@ -499,6 +499,7 @@ Changes: |-
         - [[track:mx-misery]] and [[track:analemma]] (YouTube)
         - [[track:coronal-mass-ejection-beta]] (SoundCloud)
         - [[track:oh-where-are-my-manners]] (normalized)
+        - [[track:automated-answering-service]] (digital distribution)
         - [[track:memorialisation]] and [[track:shipwreck-time-and-tide]] (Bandcamp)
         - [[track:old-world]] and [[track:losing-heart]] (Bandcamp)
         - [[track:christmas-time-is-here-lo-fi]] (Bandcamp, Spotify)
@@ -861,6 +862,17 @@ Changes: |-
     - fixed [[track:into-the-haunted-place]] referencing [[track:english]] (thanks, Lilith!)
     - fixed [[track:coulrocide]] not referencing [[track:jupiter-jebb]] (thanks, Jebb, Lilith!)
     - fixed [[track:endless-ocean]] not referencing [[track:vertigo]] (thanks, Lan!)
+    - added references across [[group:jamie-paige]] discography (thanks, bit!)
+        - fixed [[track:decree-anew-again]] not sampling [[track:ding-ios]]
+        - fixed [[track:autumn-every-day]] not referencing [[track:decree-anew-again]]
+        - fixed [[track:hold-me-tightly]] not referencing [[track:song-for-jijo]]
+        - fixed [[track:second-hello]] not referencing [[track:secret-girlfriend]] (and sampling it too), [[track:autumn-every-day]] and [[track:fiction-bittersweet]]
+        - fixed [[track:paisley-patterns]] not referencing [[track:second-hello]] and [[track:autumn-every-day]]
+        - fixed [[track:greatsword-love-as-fire]] not referencing [[track:second-hello]]
+        - fixed [[track:ballroom-bittersweet]] not referencing [[track:fiction-bittersweet]] and [[track:second-hello]]
+        - fixed [[track:close-bittersweet]] not referencing and sampling [[track:destiny-jamie-paige]]
+        - fixed [[track:encore-jamie-paige]] not referencing [[track:grand-restore]], nor sampling [[track:illnesscraft]] and [[track:defective-jerma985]]
+        - fixed [[track:ebichahan]] not referencing [[track:nothing-with-you]], nor sampling [[track:illnesscraft]]
     - fixed various [[album:induction]]-related references (thanks, Lilith!)
         - fixed [[track:verisimilitude-induction]] not referencing [[track:verisimilitude-original]] (original single)
         - fixed [[track:it-really-doesnt-matter]] not referencing [[track:it-really-doesnt-matter-original]] (original single)
@@ -943,6 +955,10 @@ Changes: |-
     - changed track credits across [[album:chaos-sisters-original-soundtrack]] to credit [[artist:tukeart]] as Tuukka Saarenketo
     - changed [[track:the-adventure-continues-for-horizon-heights-act-1]], [[track:before-the-sequel-title-screen]], and [[track:breakfast-time-for-horizon-heights-boss-act-phase-2]] to credit "franchise" artist [[artist:sonic-the-hedgehog-fanmedia]] instead of [[artist:sonic-the-hedgehog]] (thanks, Lan, ruby, Cello!)
     <!-- crediting fixes -->
+    - revised credits across [[group:jamie-paige]] discography (thanks, bit!)
+        - replaced regular artist or contributor credits with featuring credits on [[track:adelaide-delays]], [[track:grand-restore]], [[track:its-2013-again]], [[track:bizarre-love-triangle]], [[track:pass-autumn-every-day]], [[track:gentle-heart]], [[track:asemic-speech]], [[track:ballroom-bittersweet]], [[track:close-bittersweet]]
+        - revised vocal synth credited names and roles on [[track:grand-restore]], [[track:its-2013-again]], [[track:gentle-heart]], [[track:asemic-speech]], [[track:nothing-with-you]], [[track:gummyworm]], [[track:ally-bittersweet]], [[track:ballroom-bittersweet]], [[track:fiction-bittersweet]], [[track:encore-jamie-paige]]
+        - added mastering credits across [[album:autumn-every-day]] and [[album:bittersweet]]
     - fixed [[track:squiddle-samba]] not crediting [[artist:tavia-morra]] for additional vocals (thanks, Bowman, Coral!)
     - fixed [[track:mayor-maynot]] not crediting [[artist:toby-fox]] for vocals (thanks, Lan!)
     - fixed [[track:ocean-stars-falling]] crediting [[artist:tavia-morra]] with a blank contributor credit, rather than for additional vocals (thanks, Bowman, Coral!)
@@ -980,6 +996,7 @@ Changes: |-
 Section: art tag additions & fixes
 Changes: |-
     - added art tags across [[group:deconrecon]] discography (thanks, t2k, koba, Coral, Lilith, Lan, penultimateApogee, Celeste!)
+    - added art tags across [[group:jamie-paige]] discography (thanks, bit!)
     - restructured or reorganized various tags:
         - sorted lists of media-specific classification tags under general [[tag:location-classifications]] (such as [[tag:astronomical-bodies]] and [[tag:lands-in-the-medium]]) alphabetically (thanks, Lan!)
         - split old "Locations in the Medium" tag into [[tag:locations-in-the-incipisphere]] and descendant [[tag:lands-in-the-medium]] (thanks, Coral, Celeste, Lan!)
@@ -1708,6 +1725,7 @@ Changes: |-
     - changed directory of [[track:worn-out-tapes-unbeatable-demo-tapes]] from `worn-out-tapes` to `worn-out-tapes-unbeatable-demo-tapes`
     - changed directory of [[track:mirror-unbeatable-demo-tapes]] from `mirror-unbeatable` to `mirror-unbeatable-demo-tapes`
     - changed directory of [[track:forever-now-unbeatable-demo-tapes]] from `forever-now` to `forever-now-unbeatable-demo-tapes`
+    - changed directory of [[track:bittersweet]] from `bittersweet-jamie-paige` to `bittersweet`
     - changed directory of [[track:congratulations-your-pokemon-evolved-pokemon-sword-shield]] from `congratulations-your-pokemon-evolved` to `congratulations-your-pokemon-evolved-pokemon-sword-shield`
     - changed directory of [[track:boutique-pokemon-sword-shield]] from `boutique` to `boutique-pokemon-sword-shield`
     - changed directory of [[track:route-10-pokemon-sword-shield]] from `route-10` to `route-10-pokemon-sword-shield`
